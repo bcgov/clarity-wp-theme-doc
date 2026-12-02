@@ -88,6 +88,10 @@ export default defineConfig({
           {
             "text": "Icons",
             "link": "/icons"
+          },
+          {
+            "text": "Sources",
+            "link": "/sources"
           }
         ]
       },
@@ -97,19 +101,6 @@ export default defineConfig({
           {
             "text": "Maintaining the theme",
             "link": "/developers"
-          }
-        ]
-      },
-      {
-        "text": "For reviewers",
-        "items": [
-          {
-            "text": "Question tracker",
-            "link": "https://claude.ai/artifact/PkfhWfF6god6bbortkL6kr"
-          },
-          {
-            "text": "Sources",
-            "link": "/sources"
           }
         ]
       }
