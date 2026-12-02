@@ -142,7 +142,7 @@ The page needs at least 2 H2 headings, and **Show a contents list for this page*
 :::
 
 ::: details A link to a section stopped working
-Each section's address comes from its heading text. If you change the heading, the old address stops working. This is in the [question tracker](https://claude.ai/artifact/PkfhWfF6god6bbortkL6kr). <span class="src src-theme">Theme</span>
+Each section's address comes from its heading text. If you change the heading, the old address stops working. <span class="src src-theme">Theme</span>
 :::
 
 ## Section pages and Guide contents {#section-pages}
