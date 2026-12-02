@@ -18,6 +18,10 @@ export default defineConfig({
         "link": "/"
       },
       {
+        "text": "About Clarity and this guide",
+        "link": "/about"
+      },
+      {
         "text": "Patterns",
         "items": [
           {
