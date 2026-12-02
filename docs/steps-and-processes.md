@@ -1,7 +1,3 @@
----
-title: "Steps and processes"
----
-
 # Steps and processes
 
 Numbered steps people follow in order. All four patterns are the same block with a different layout.
@@ -37,7 +33,7 @@ Numbered steps in order. Choose a layout and whether each step shows a number or
 
 ### What you can change {#st-change}
 
-<div class="table-wrap"><table class="change"><thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead><tbody><tr><th scope="row">Layout</th><td>Simple, connected, boxed or horizontal</td><td><span class="ui">Steps</span> in the block settings, then <span class="ui">Layout</span> <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Markers</th><td>Numbers or icons</td><td><span class="ui">Steps</span> in the block settings, then <span class="ui">Markers</span> <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Steps</th><td>Add, duplicate, move or remove</td><td><span class="ui">Add step</span>, or <span class="ui">Item actions</span> in the toolbar <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Icons</th><td>Any <a href="./icons.html">theme icon</a></td><td>Select an icon, then <span class="ui">Change icon</span> in the toolbar <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Step content</th><td>Paragraphs, lists, links</td><td>Type in each step</td></tr></tbody></table></div>
+<div class="table-wrap"><table class="change"><thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead><tbody><tr><th scope="row">Layout</th><td>Simple, connected, boxed or horizontal</td><td><span class="ui">Steps</span> in the block settings, then <span class="ui">Layout</span> <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Markers</th><td>Numbers or icons</td><td><span class="ui">Steps</span> in the block settings, then <span class="ui">Markers</span> <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Steps</th><td>Add, duplicate, move or remove</td><td><span class="ui">Add step</span>, or the buttons at the bottom of each step <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Icons</th><td>Any <a href="./icons.html">theme icon</a></td><td>Select an icon, then <span class="ui">Change icon</span> in the toolbar <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Step content</th><td>Paragraphs, lists, links</td><td>Type in each step</td></tr></tbody></table></div>
 
 ### How to {#st-how}
 
@@ -67,10 +63,9 @@ Numbered steps in order. Choose a layout and whether each step shows a number or
 :::
 
 ::: details Move, duplicate or remove a step
-1. Select the step's heading or text, then **Select parent block** in the toolbar until the whole step is selected
-2. Select **Item actions** in the toolbar
-3. Choose **Move up**, **Move down**, **Duplicate** or **Remove…**
-4. If you chose to remove it, select **Remove item** to confirm
+1. Click any text in the step
+2. At the bottom of the step, select **Move up**, **Move down**, **Duplicate** or **Remove…**. These buttons show while you're working in that step
+3. If you chose to remove it, select **Remove item** to confirm
 :::
 
 ::: details Add a list

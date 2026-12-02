@@ -1,7 +1,3 @@
----
-title: "Tabs and accordions"
----
-
 # Tabs and accordions
 
 Patterns that hide some content until people open it.
@@ -36,7 +32,7 @@ Panels that open and close. A group adds Expand all and Collapse all.
 
 ### What you can change {#ac-change}
 
-<div class="table-wrap"><table class="change"><thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead><tbody><tr><th scope="row">Panels</th><td>Add, duplicate, move or remove</td><td><span class="ui">Add accordion panel</span>, or <span class="ui">Item actions</span> in the toolbar <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Panel title</th><td>Any short text</td><td>Click the title and type</td></tr><tr><th scope="row">Panel content</th><td>Paragraphs, lists, links</td><td>Open the panel and type</td></tr><tr><th scope="row">Expand all and Collapse all</th><td>Shown in groups only</td><td>Set by the theme <span class="src src-theme">Theme</span></td></tr></tbody></table></div>
+<div class="table-wrap"><table class="change"><thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead><tbody><tr><th scope="row">Panels</th><td>Add, duplicate, move or remove</td><td><span class="ui">Add accordion panel</span>, or the buttons at the bottom of each panel <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Panel title</th><td>Any short text</td><td>Click the title and type</td></tr><tr><th scope="row">Panel content</th><td>Paragraphs, lists, links</td><td>Open the panel and type</td></tr><tr><th scope="row">Expand all and Collapse all</th><td>Shown in groups only</td><td>Set by the theme <span class="src src-theme">Theme</span></td></tr></tbody></table></div>
 
 ### How to {#ac-how}
 
@@ -59,10 +55,9 @@ You can change this pattern into one of the others and keep your content. See [S
 :::
 
 ::: details Move, duplicate or remove a panel
-1. Select the panel's heading or text, then **Select parent block** in the toolbar until the whole panel is selected
-2. Select **Item actions** in the toolbar
-3. Choose **Move up**, **Move down**, **Duplicate** or **Remove…**
-4. If you chose to remove it, select **Remove item** to confirm
+1. Click any text in the panel
+2. At the bottom of the panel, select **Move up**, **Move down**, **Duplicate** or **Remove…**. These buttons show while you're working in that panel
+3. If you chose to remove it, select **Remove item** to confirm
 :::
 
 ::: details Add a list
@@ -117,7 +112,7 @@ Tabs that show different content for each group of people. Choose underlined or 
 
 ### What you can change {#at-change}
 
-<div class="table-wrap"><table class="change"><thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead><tbody><tr><th scope="row">Tab appearance</th><td>Underlined or framed</td><td><span class="ui">Audience tabs</span> in the block settings <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Tabs</th><td>Add, move or remove</td><td><span class="ui">Add tab</span>, or <span class="ui">Item actions</span> in the toolbar <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Tab label</th><td>Any short text</td><td>Edit the tab label above each tab's content</td></tr><tr><th scope="row">Tab label heading</th><td>H2 to H6</td><td>Select the tab, then <span class="ui">Heading level</span> in the block settings <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Tab group label</th><td>Any short text</td><td><span class="ui">Audience tabs</span> in the block settings <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Tab content</th><td>Any blocks or patterns</td><td>Type or insert below the tab label</td></tr></tbody></table></div>
+<div class="table-wrap"><table class="change"><thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead><tbody><tr><th scope="row">Tab appearance</th><td>Underlined or framed</td><td><span class="ui">Audience tabs</span> in the block settings <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Tabs</th><td>Add, move or remove</td><td><span class="ui">Add tab</span>, or the buttons at the bottom of each tab's content <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Tab label</th><td>Any short text</td><td>Edit the tab label above each tab's content</td></tr><tr><th scope="row">Tab label heading</th><td>H2 to H6</td><td>Select the tab, then <span class="ui">Heading level</span> in the block settings <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Tab group label</th><td>Any short text</td><td><span class="ui">Audience tabs</span> in the block settings <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Tab content</th><td>Any blocks or patterns</td><td>Type or insert below the tab label</td></tr></tbody></table></div>
 
 ### How to {#at-how}
 
@@ -151,10 +146,9 @@ You can change this pattern into one of the others and keep your content. See [S
 :::
 
 ::: details Move, duplicate or remove a tab
-1. Select the tab's heading or text, then **Select parent block** in the toolbar until the whole tab is selected
-2. Select **Item actions** in the toolbar
-3. Choose **Move up**, **Move down**, **Duplicate** or **Remove…**
-4. If you chose to remove it, select **Remove item** to confirm
+1. Click any text in the tab
+2. At the bottom of the tab, select **Move up**, **Move down**, **Duplicate** or **Remove…**. These buttons show while you're working in that tab
+3. If you chose to remove it, select **Remove item** to confirm
 :::
 
 ::: details Remove the whole pattern
@@ -200,7 +194,7 @@ Tabs of image link cards. Each tab is a category of resources.
 
 ### What you can change {#rt-change}
 
-<div class="table-wrap"><table class="change"><thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead><tbody><tr><th scope="row">Tabs</th><td>Add, move or remove</td><td><span class="ui">Add tab</span>, or <span class="ui">Item actions</span> in the toolbar <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Tab name</th><td>Any short text</td><td>Edit the group heading</td></tr><tr><th scope="row">Tab name heading</th><td>H2 to H6</td><td>Select the group, then <span class="ui">Heading level</span> in the block settings <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Cards</th><td>Add, duplicate, move or remove</td><td><span class="ui">Add card</span>, or <span class="ui">Item actions</span> in the toolbar <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Tab group label</th><td>Any short text</td><td><span class="ui">Resource tabs</span> in the block settings <span class="src src-theme">Theme</span></td></tr></tbody></table></div>
+<div class="table-wrap"><table class="change"><thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead><tbody><tr><th scope="row">Tabs</th><td>Add, move or remove</td><td><span class="ui">Add tab</span>, or the buttons at the bottom of each tab's content <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Tab name</th><td>Any short text</td><td>Edit the group heading</td></tr><tr><th scope="row">Tab name heading</th><td>H2 to H6</td><td>Select the group, then <span class="ui">Heading level</span> in the block settings <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Cards</th><td>Add, duplicate, move or remove</td><td><span class="ui">Add card</span>, or <span class="ui">Item actions</span> in the toolbar <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Tab group label</th><td>Any short text</td><td><span class="ui">Resource tabs</span> in the block settings <span class="src src-theme">Theme</span></td></tr></tbody></table></div>
 
 ### How to {#rt-how}
 
@@ -284,7 +278,7 @@ Turn an accordion, tabs or icon summaries into one of the others without retypin
 
 ::: details Add, move or remove a section
 1. Select **Add section** below the last section to add one
-2. To move or remove one, select it, then **Section controls** in the toolbar
+2. To move, duplicate or remove one, click any text in it. Then use **Move up**, **Move down**, **Duplicate** or **Remove…** at the bottom of the section
 :::
 
 ::: details Change a section's heading level, icon or open state
@@ -296,7 +290,13 @@ Turn an accordion, tabs or icon summaries into one of the others without retypin
 ### Fixes {#sl-fixes}
 
 ::: details Display as is greyed out
-The theme cannot switch this group safely. It may have extra content between the items, or locked items. Move the extra content above or below, then try again. <span class="src src-theme">Theme</span>
+You can see the setting, but the editor does not allow the change here. The group may be locked against removal, or this spot may not allow a Content sections block. Ask your site admin. <span class="src src-theme">Theme</span>
+:::
+
+::: details I cannot find Display as
+The theme hides the setting when it cannot switch the group safely. This happens when there is extra content between the items, like a paragraph between two panels. It also happens when items are locked, or when an icon summary has more than one icon or extra content. <span class="src src-theme">Theme</span>
+
+Move any extra content above or below the items. Then select the whole group, or the whole pattern, and look under **Content layout**.
 :::
 
 ::: details Every section shows open in the editor

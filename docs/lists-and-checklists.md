@@ -1,7 +1,3 @@
----
-title: "Lists and checklists"
----
-
 # Lists and checklists
 
 Lists with more structure than a plain bulleted list.
@@ -123,7 +119,7 @@ Items with an icon, heading, short intro and a two-column checklist.
 
 ::: details Move, duplicate or remove an item
 1. Select the item's heading or text, then **Select parent block** in the toolbar until the whole item is selected
-2. Select **Item actions** in the toolbar
+2. Select **Item actions** in the toolbar. It shows only when the whole item is selected
 3. Choose **Move up**, **Move down**, **Duplicate** or **Remove…**
 4. If you chose to remove it, select **Remove item** to confirm
 :::
@@ -196,7 +192,7 @@ A section heading and intro, with named bulleted lists side by side.
 
 ::: details Move, duplicate or remove a list
 1. Select the list's heading or text, then **Select parent block** in the toolbar until the whole list is selected
-2. Select **Item actions** in the toolbar
+2. Select **Item actions** in the toolbar. It shows only when the whole list is selected
 3. Choose **Move up**, **Move down**, **Duplicate** or **Remove…**
 4. If you chose to remove it, select **Remove item** to confirm
 :::

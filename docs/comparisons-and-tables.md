@@ -1,7 +1,3 @@
----
-title: "Comparisons and tables"
----
-
 # Comparisons and tables
 
 Patterns for comparing options and showing data.
@@ -35,7 +31,7 @@ Cards side by side, each describing an option. Starts with two. Show or hide ico
 
 ### What you can change {#cc-change}
 
-<div class="table-wrap"><table class="change"><thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead><tbody><tr><th scope="row">Icons</th><td>Show or hide</td><td><span class="ui">Pattern layout</span> in the block settings, then <span class="ui">Show icons</span> <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Header colour</th><td>Blue, green, red, yellow or grey, for each card</td><td>Select the card, then <span class="ui">Pattern layout</span> and <span class="ui">Header colour</span> <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Cards</th><td>Add, duplicate, move or remove</td><td><span class="ui">Add card</span>, or <span class="ui">Item actions</span> in the toolbar <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Card content</th><td>Paragraphs, subheadings, lists</td><td>Type in each card</td></tr></tbody></table></div>
+<div class="table-wrap"><table class="change"><thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead><tbody><tr><th scope="row">Icons</th><td>Show or hide, for all cards at once</td><td>Select the comparison group, not a card. Then <span class="ui">Pattern layout</span> and <span class="ui">Show icons</span> <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Header colour</th><td>Blue, green, red, yellow or grey, for each card</td><td>Select the card, then <span class="ui">Pattern layout</span> and <span class="ui">Header colour</span> <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Cards</th><td>Add, duplicate, move or remove</td><td><span class="ui">Add card</span>, or <span class="ui">Item actions</span> in the toolbar <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Card content</th><td>Paragraphs, subheadings, lists</td><td>Type in each card</td></tr></tbody></table></div>
 
 ### How to {#cc-how}
 
@@ -48,8 +44,9 @@ Cards side by side, each describing an option. Starts with two. Show or hide ico
 :::
 
 ::: details Show or hide icons
-1. Click any text in "Comparison cards", then select **Component settings** in the toolbar. The block settings open on the right
-2. Under **Pattern layout**, set **Show icons** to on or off
+1. Click the pattern's main heading, above the cards. Then select **Component settings** in the toolbar. This selects the comparison group, which holds the setting for all cards
+2. Under **Pattern layout**, turn **Show icons** on or off
+3. If you see **Header colour** instead, you selected one card. Select **Select parent block** once to select the group
 :::
 
 ::: details Change a card's header colour
@@ -66,7 +63,7 @@ Cards side by side, each describing an option. Starts with two. Show or hide ico
 
 ::: details Move, duplicate or remove a card
 1. Select the card's heading or text, then **Select parent block** in the toolbar until the whole card is selected
-2. Select **Item actions** in the toolbar
+2. Select **Item actions** in the toolbar. It shows only when the whole card is selected
 3. Choose **Move up**, **Move down**, **Duplicate** or **Remove…**
 4. If you chose to remove it, select **Remove item** to confirm
 :::
@@ -74,7 +71,7 @@ Cards side by side, each describing an option. Starts with two. Show or hide ico
 ::: details Add a subheading
 1. Click at the end of the last paragraph in the card, then press Enter
 2. Type "/heading" and press Enter
-3. In the toolbar, set the level one below the heading above it. For example, under an H2, choose H3
+3. In the toolbar, set the level one below the heading this part belongs to. For example, under an H3 card heading, choose H4
 :::
 
 ::: details Remove the whole pattern

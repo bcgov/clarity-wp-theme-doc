@@ -1,14 +1,10 @@
----
-title: "Keep patterns working"
----
-
 # Keep patterns working
 
 Patterns depend on their structure. A small change in the wrong place can break their layout or settings.
 
 ::: tip Do
 - Change text, links, icons and images inside a pattern
-- Use the pattern's own buttons, like **Add card** and **Item actions**, to add, move or remove items <span class="src src-theme">Theme</span>
+- Use the pattern's own buttons, like **Add card**, **Item actions** or **Move up**, to add, move or remove items <span class="src src-theme">Theme</span>
 - Use **Pattern layout** and other Block tab settings to change the layout <span class="src src-theme">Theme</span>
 - Check the page in **Preview** on desktop and mobile <span class="src src-rec">Recommendation</span>
 :::
@@ -51,5 +47,5 @@ You have a heading or paragraph selected. Select **Component settings** in the t
 :::
 
 ::: details An item will not move where I want it
-Use **Item actions** to move it up or down within its pattern. Items cannot move between patterns. <span class="src src-theme">Theme</span>
+Use **Item actions** in the toolbar, or the **Move up** and **Move down** buttons at the bottom of the item. Each pattern's How to section says which. Items cannot move between patterns. <span class="src src-theme">Theme</span>
 :::

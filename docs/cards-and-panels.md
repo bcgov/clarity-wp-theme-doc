@@ -1,7 +1,3 @@
----
-title: "Cards and panels"
----
-
 # Cards and panels
 
 Boxes that group content or lead people to other pages.
@@ -132,7 +128,7 @@ Small tiles with an icon and a short link. They give quick access to common task
 
 ::: details Move, duplicate or remove a tile
 1. Select the tile's heading or text, then **Select parent block** in the toolbar until the whole tile is selected
-2. Select **Item actions** in the toolbar
+2. Select **Item actions** in the toolbar. It shows only when the whole tile is selected
 3. Choose **Move up**, **Move down**, **Duplicate** or **Remove…**
 4. If you chose to remove it, select **Remove item** to confirm
 :::
@@ -221,7 +217,7 @@ Cards that each lead to one page, with a heading link and a short description. C
 
 ::: details Move, duplicate or remove a card
 1. Select the card's heading or text, then **Select parent block** in the toolbar until the whole card is selected
-2. Select **Item actions** in the toolbar
+2. Select **Item actions** in the toolbar. It shows only when the whole card is selected
 3. Choose **Move up**, **Move down**, **Duplicate** or **Remove…**
 4. If you chose to remove it, select **Remove item** to confirm
 :::
@@ -309,9 +305,15 @@ Cards that each introduce a topic, with a short list of links. Choose an icon or
 :::
 
 ::: details Change an icon
-1. Select the icon or image
+1. Select the icon in an icon card
 2. Select **Change icon** in the toolbar
 3. Pick an icon from the list. See [Icons](./icons.md) for ideas
+:::
+
+::: details Change an image
+1. Select the image
+2. Select **Replace** in the toolbar, then choose an image from the Media Library or upload one
+3. Open **Settings**, then the **Block** tab. Under **Alternative text**, describe what the image shows. Leave it blank if the heading already says it all
 :::
 
 ::: details Add a card
@@ -322,7 +324,7 @@ Cards that each introduce a topic, with a short list of links. Choose an icon or
 
 ::: details Move, duplicate or remove a card
 1. Select the card's heading or text, then **Select parent block** in the toolbar until the whole card is selected
-2. Select **Item actions** in the toolbar
+2. Select **Item actions** in the toolbar. It shows only when the whole card is selected
 3. Choose **Move up**, **Move down**, **Duplicate** or **Remove…**
 4. If you chose to remove it, select **Remove item** to confirm
 :::
@@ -411,7 +413,7 @@ Pale blue panels with an icon, heading, short text and one main link.
 
 ::: details Move, duplicate or remove a panel
 1. Select the panel's heading or text, then **Select parent block** in the toolbar until the whole panel is selected
-2. Select **Item actions** in the toolbar
+2. Select **Item actions** in the toolbar. It shows only when the whole panel is selected
 3. Choose **Move up**, **Move down**, **Duplicate** or **Remove…**
 4. If you chose to remove it, select **Remove item** to confirm
 :::
@@ -429,7 +431,7 @@ Put the link on its own line, with no other words on that line. <span class="src
 :::
 
 ::: details The Links panel asks me to link the heading
-Panels have their main link on the last line, so you can leave the heading unlinked.  <span class="src src-theme">Theme</span>
+Panels have their main link on the last line, so you can leave the heading unlinked. <span class="src src-theme">Theme</span>
 :::
 
 ::: details I cannot find Pattern layout in the settings

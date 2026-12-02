@@ -1,7 +1,3 @@
----
-title: "Page parts"
----
-
 # Page parts
 
 The theme adds these parts to pages. Most fill in from page settings, not from what you type on the page.
@@ -138,11 +134,13 @@ The list shows H2 headings only, and skips headings in accordion panels. Check t
 :::
 
 ::: details On this page is not showing
-The page needs at least 2 H2 headings, and **Show a contents list for this page** must be on. Navigation pages and guides never show it. <span class="src src-theme">Theme</span>
+The page needs at least 2 H2 headings, and **Show a contents list for this page** must be on. Guide chapters follow the same rule as other topic pages. Navigation pages never show it, and neither does the first page of a guide. <span class="src src-theme">Theme</span>
 :::
 
 ::: details A link to a section stopped working
-Each section's address comes from its heading text. If you change the heading, the old address stops working. <span class="src src-theme">Theme</span>
+If a heading has no HTML anchor, the theme makes its section address from the heading text, like #section-apply-online. Changing the heading text changes that address, so old links to it stop working. <span class="src src-theme">Theme</span>
+
+To keep an address the same, give the heading an HTML anchor. Select the heading, open **Advanced** in the **Block** tab, and type a short anchor in **HTML anchor**, like apply-online. The theme keeps it even if the heading text changes. Set it before you share links to the section. <span class="src src-theme">Theme</span>
 :::
 
 ## Section pages and Guide contents {#section-pages}

@@ -1,7 +1,3 @@
----
-title: "Text and columns"
----
-
 # Text and columns
 
 Patterns for headings and short blocks of text.
@@ -59,7 +55,7 @@ A section heading with an intro. It starts a new section of a page.
 ::: details Add a subheading
 1. Click at the end of the last paragraph below the heading, then press Enter
 2. Type "/heading" and press Enter
-3. In the toolbar, set the level one below the heading above it. For example, under an H2, choose H3
+3. In the toolbar, set the level one below the heading this part belongs to. For example, under an H2 section heading, choose H3
 :::
 
 ::: details Add a link
@@ -199,8 +195,8 @@ A few short points that people can read in any order. Each has an icon, heading 
 :::
 
 ::: details Move, duplicate or remove a point
-1. Select the point's heading, then **Select parent block** in the toolbar. The whole point is now selected
-2. Select **Item actions** in the toolbar
+1. Select the point's heading, then **Select parent block** in the toolbar. The first click selects only the heading and text. Keep selecting it until the whole point, with its icon, is outlined
+2. Select **Item actions** in the toolbar. It shows only when the whole point is selected
 3. Choose **Move up**, **Move down**, **Duplicate** or **Remove…**
 4. If you chose to remove it, select **Remove item** to confirm
 :::
@@ -288,7 +284,7 @@ A section heading and intro, with short summaries side by side.
 
 ::: details Move, duplicate or remove a summary
 1. Select the summary's heading, then **Select parent block** in the toolbar. The whole summary is now selected
-2. Select **Item actions** in the toolbar
+2. Select **Item actions** in the toolbar. It shows only when the whole summary is selected
 3. Choose **Move up**, **Move down**, **Duplicate** or **Remove…**
 4. If you chose to remove it, select **Remove item** to confirm
 :::

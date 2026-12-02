@@ -1,7 +1,3 @@
----
-title: "Links"
----
-
 # Links
 
 Groups of links to other pages, files and services.
@@ -67,7 +63,7 @@ A boxed list of links, each with a small icon. Show one or two columns.
 
 ::: details Move, duplicate or remove a link
 1. Select the link's heading or text, then **Select parent block** in the toolbar until the whole link is selected
-2. Select **Item actions** in the toolbar
+2. Select **Item actions** in the toolbar. It shows only when the whole link is selected
 3. Choose **Move up**, **Move down**, **Duplicate** or **Remove…**
 4. If you chose to remove it, select **Remove item** to confirm
 :::
@@ -136,7 +132,7 @@ Full-width rows, each with an icon, a heading link and a short description.
 
 ::: details Move, duplicate or remove a row
 1. Select the row's heading or text, then **Select parent block** in the toolbar until the whole row is selected
-2. Select **Item actions** in the toolbar
+2. Select **Item actions** in the toolbar. It shows only when the whole row is selected
 3. Choose **Move up**, **Move down**, **Duplicate** or **Remove…**
 4. If you chose to remove it, select **Remove item** to confirm
 :::
