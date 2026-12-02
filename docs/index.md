@@ -1,7 +1,3 @@
-\---
-
-## title: "Content patterns"
-
 # Content patterns
 
 See what each pattern looks like, when to use it and how to change it. To find anything in the guide, use Search the guide at the top of the page.
