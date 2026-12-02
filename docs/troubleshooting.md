@@ -12,6 +12,10 @@ For a theme pattern, select **Component settings** in the toolbar. Check what yo
 If the toolbars are hidden, you may be in distraction free mode. Open **Options (⋮)** at the top right and turn off **Distraction free**.
 :::
 
+::: details I don't know how to use or edit a pattern
+This guide walks you through how to edit each pattern. [**Find the pattern instructions**](./index.md#pattern-finder) to learn what you can modify on a pattern, and how to make those changes.
+:::
+
 ::: details Someone else is editing this page
 WordPress shows a message when another editor has the page open. Contact them before you go further.
 
