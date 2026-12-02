@@ -2,6 +2,15 @@
 
 Add headings, paragraphs and lists on their own, without a pattern. Use a pattern when you need a set layout, like cards, steps or a [notice](./notices-and-callouts.md#notice).
 
+## Blocks and patterns {#blocks-and-patterns}
+
+<div class="table-wrap"><table class="change ref-table"><thead><tr><th scope="col">Compare</th><th scope="col">Block</th><th scope="col">Pattern</th></tr></thead><tbody><tr><th scope="row">What it is</th><td>One piece of content, like a paragraph, heading, list or image</td><td>A ready-made group of blocks in a set layout, like cards, steps or a <a href="./notices-and-callouts.html#notice">notice</a></td></tr><tr><th scope="row">Where to find it</th><td>The <span class="ui">Blocks</span> tab in the Block inserter, or type / on an empty line</td><td>The <span class="ui">Patterns</span> tab in the Block inserter. Start with <a href="./index.html#common-patterns">Common patterns</a></td></tr><tr><th scope="row">Use it for</th><td>Plain text: paragraphs, headings and lists</td><td>Content that needs a layout or a feature, like tabs or a checklist</td></tr><tr><th scope="row">After you add it</th><td>Edit it in place</td><td>It becomes this page's own copy. Edit it in place. Changes do not affect other pages</td></tr></tbody></table></div>
+
+- A pattern is made of blocks. Select a heading in a card and you have selected a block inside the pattern <span class="src src-theme">Theme</span>
+- Theme updates can still change how a pattern looks. The content and structure you inserted stay as they are <span class="src src-theme">Theme</span>
+- Some blocks are made for this theme, like Steps, [Audience tabs](./tabs-and-accordions.md#audience-tabs) and [Featured update](./news-and-events.md#featured-update). They have their own settings in the Block tab. See [Blocks you can add](./editor-basics.md#blocks-you-can-add) <span class="src src-theme">Theme</span>
+- Patterns depend on their structure. See [Keep patterns working](./keep-patterns-working.md) <span class="src src-theme">Theme</span>
+
 ## Paragraphs {#add-a-paragraph}
 
 ::: details Add a paragraph
@@ -21,7 +30,7 @@ Add headings, paragraphs and lists on their own, without a pattern. Use a patter
 3. In the toolbar, choose the level. The page title is the H1, so main sections use H2 and the sections inside them use H3
 :::
 
-Choose the level by where the section sits in the page, not by how big it looks. The theme sets how each level looks. See [Heading levels](./heading-levels.md). <span class="src src-theme">Theme</span> <span class="src src-wsg">Web Style Guide</span>
+Choose the level by where the section sits in the page, not by how big it looks. The theme sets how each level looks. See [Heading levels](./heading-levels.md). To check every heading on the page at once, see [Check the heading order](./heading-levels.md#check-heading-order). <span class="src src-theme">Theme</span> <span class="src src-wsg">Web Style Guide</span>
 
 ## Lists {#add-a-list}
 

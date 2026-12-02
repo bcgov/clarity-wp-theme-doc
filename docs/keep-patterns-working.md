@@ -25,7 +25,7 @@ Patterns depend on their structure. A small change in the wrong place can break 
 - All placeholder text is replaced, including in copied content
 - Every card, tile, row and task link goes somewhere
 - Placeholder images are replaced, with alternative text where the image adds meaning
-- Heading levels follow the page structure. See [Heading levels](./heading-levels.md)
+- Heading levels follow the page structure. Check them in the [Outline](./heading-levels.md#check-heading-order)
 - There is no more than one [callout](./notices-and-callouts.md#callout) or [notice](./notices-and-callouts.md#notice) on a screen
 - Notices have a plan for when they come down
 - Every link and document opens the right place. Document links show the file type and size

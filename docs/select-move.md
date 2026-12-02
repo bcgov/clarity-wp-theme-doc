@@ -55,11 +55,3 @@ If the new content lands inside a card, step or panel, undo it. Then select the 
 :::
 
 This copies the content and layout only. Set the other page's title, introduction, location and Written for terms separately. See [Page settings](./page-parts.md#page-settings).
-
-## Shared and synced content {#shared-content}
-
-Most content belongs to one page. Some is shared, so a change shows on every page that uses it.
-
-<div class="table-wrap"><table class="change ref-table"><thead><tr><th scope="col">Content</th><th scope="col">When you edit it</th></tr></thead><tbody><tr><th scope="row">A pattern you inserted from the theme</th><td>Only that copy changes</td></tr><tr><th scope="row">A pattern you copied or duplicated</th><td>Only that copy changes</td></tr><tr><th scope="row">A synced pattern. It has a purple outline and icon</th><td>Every page that uses it changes</td></tr><tr><th scope="row">The header, footer or site notice</th><td>Every page changes. Only site admins can edit these. See <a href="./notices-and-callouts.html#notice">Notices</a> for the site <a href="./notices-and-callouts.html#notice">notice</a></td></tr></tbody></table></div>
-
-To change a synced pattern on one page only, select it, then **Detach** in the toolbar. That page gets its own copy, and later changes to the synced pattern do not reach it.

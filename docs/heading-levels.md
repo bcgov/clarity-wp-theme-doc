@@ -33,6 +33,20 @@ Tab labels, resource tab names, event dates and featured update titles also star
 - In boxes and cards, the first heading keeps the box's heading size at any level. Changing its level does not change how it looks <span class="src src-theme">Theme</span>
 - [On this page](./page-parts.md#on-this-page) lists H2 headings only. It skips headings inside accordion panels, tab labels and event dates <span class="src src-theme">Theme</span>
 
+## Check the heading order {#check-heading-order}
+
+The Outline shows every heading on the page in order, so you can check the levels at once.
+
+::: details Check the heading order with the Outline
+1. Select **List View** at the top left. Some versions call it **Document overview**
+2. Select the **Outline** tab
+3. Check that each heading is indented under the one it belongs to, and that no level is skipped. WordPress marks skipped levels
+4. Select a heading in the Outline to go to it, then change its level in the toolbar
+:::
+
+- The Outline lists heading blocks only. Tab labels, resource tab names, event dates and featured update titles use the Heading level setting, so they do not show. Check those by hand <span class="src src-theme">Theme</span>
+- Accordion panel titles are not headings, so they do not show either. [On this page](./page-parts.md#on-this-page) skips them too <span class="src src-theme">Theme</span>
+
 ## How to change a heading level {#change-heading-level}
 
 To add a new heading, see [Add a heading](./write-text.md#add-a-heading). To link to a heading, see [Link to a section of a page](./links-anchors.md#link-to-section).

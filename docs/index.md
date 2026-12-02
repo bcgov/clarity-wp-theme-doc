@@ -109,9 +109,9 @@ Start with these. They're in the **Common patterns** category, just below **All*
 
   Add images, link to documents and show video. Upload new files, or reuse files already in the Media Library.
 
-- [Find and manage pages](./find-pages.md)
+- [Find, edit and manage pages](./find-pages.md)
 
-  Find a page to edit, and retire pages you no longer need.
+  Find a page and open it to edit. Make quick changes from the Pages list, and retire pages you no longer need.
 
 - [Save, preview and publish](./save-publish.md)
 

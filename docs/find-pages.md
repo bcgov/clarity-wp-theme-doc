@@ -1,6 +1,6 @@
-# Find and manage pages
+# Find, edit and manage pages
 
-Find a page to edit, and retire pages you no longer need.
+Find a page and open it to edit. Make quick changes from the Pages list, and retire pages you no longer need.
 
 ## Find a page {#find-a-page}
 
@@ -12,6 +12,27 @@ Find a page to edit, and retire pages you no longer need.
 :::
 
 Child pages show under their parent, with a dash before the title. Pages with similar titles can be in different sections, so check the parent before you edit.
+
+::: details Edit a page from the live site
+1. Sign in to WordPress
+2. Go to the page on the site
+3. Select **Edit Page** in the black bar at the top of the screen
+:::
+
+## Quick Edit {#quick-edit}
+
+Quick Edit changes a few page details from the Pages list, without opening the editor.
+
+::: details Use Quick Edit
+1. In the dashboard, go to **Pages**
+2. Point at the page title and select **Quick Edit**
+3. Change the **Title** or **Status**
+4. Select **Update**
+:::
+
+- Use Quick Edit for the title and status only <span class="src src-rec">Recommendation</span>
+- Change **Slug**, **Parent** and **Order** in the editor's **Page setup** instead. It warns you when a change affects the page address. See [Where a page sits](./page-parts.md#page-location) <span class="src src-theme">Theme</span>
+- Do not change **Template** in Quick Edit. Use **Page purpose** in **Page setup**. It changes more than the template <span class="src src-theme">Theme</span>
 
 ## Page addresses {#where-pages-sit}
 
