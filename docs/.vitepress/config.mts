@@ -86,7 +86,7 @@ export default defineConfig({
             "link": "/images-documents"
           },
           {
-            "text": "Find and manage pages",
+            "text": "Find, edit and manage pages",
             "link": "/find-pages"
           },
           {
