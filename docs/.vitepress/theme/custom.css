@@ -110,3 +110,8 @@
 .vp-doc .cat-list li p:first-child a:hover { text-decoration: underline; }
 .vp-doc .cat-list li p:nth-child(2) { font-size: .9688rem; }
 .vp-doc .cat-list li p:nth-child(3) { font-size: .875rem; color: #595959; margin-bottom: 0; }
+/* Desktop and Mobile buttons on samples */
+.VPDoc .view-btn { font: inherit; font-size: .8125rem; border: 0; background: transparent; color: #fff; padding: .2rem .65rem; cursor: pointer; }
+.VPDoc .view-btn + .view-btn { border-left: 1px solid #9c9c9c; }
+.VPDoc .view-btn[aria-pressed="true"] { background: #fff; color: #1e1e1e; font-weight: 700; }
+.VPDoc .view-btn:focus-visible { outline: 3px solid #fcba19; outline-offset: -3px; }
