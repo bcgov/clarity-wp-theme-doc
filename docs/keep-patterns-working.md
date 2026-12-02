@@ -1,0 +1,55 @@
+---
+title: "Keep patterns working"
+---
+
+# Keep patterns working
+
+Patterns depend on their structure. A small change in the wrong place can break their layout or settings.
+
+::: tip Do
+- Change text, links, icons and images inside a pattern
+- Use the pattern's own buttons, like **Add card** and **Item actions**, to add, move or remove items <span class="src src-theme">Theme</span>
+- Use **Pattern layout** and other Block tab settings to change the layout <span class="src src-theme">Theme</span>
+- Check the page in **Preview** on desktop and mobile <span class="src src-rec">Recommendation</span>
+:::
+
+::: warning Do not
+- Ungroup a pattern or delete its outer group. Its layout settings and add buttons stop working <span class="src src-theme">Theme</span>
+- Edit **Additional CSS class(es)** in the Advanced settings. The theme uses those classes to style the pattern <span class="src src-theme">Theme</span>
+- Drag an item out of its pattern or into another one <span class="src src-theme">Theme</span>
+- Change colours, fonts or spacing on pattern parts. Your styles override the theme's <span class="src src-theme">Theme</span>
+- Pick a heading level to change its size. See [Heading levels](./heading-levels.md) <span class="src src-wsg">Web Style Guide</span>
+- Publish with placeholder text, images or empty links <span class="src src-theme">Theme</span>
+:::
+
+## Before you publish {#before-you-publish}
+
+- All placeholder text is replaced
+- Every card, tile, row and task link goes somewhere
+- Placeholder images are replaced, with alternative text where the image adds meaning
+- Heading levels follow the page structure. See [Heading levels](./heading-levels.md)
+- There is no more than one [callout](./notices-and-callouts.md#callout) or [notice](./notices-and-callouts.md#notice) on a screen
+- Notices have a plan for when they come down
+- The page looks right in **Preview** on desktop and mobile
+
+## Fixes {#pattern-fixes}
+
+::: details A pattern lost its layout or buttons
+Press Ctrl+Z (Cmd+Z on a Mac) to undo the last change.
+
+If that does not work, insert a fresh copy of the pattern, move your content into it, then delete the broken one.
+:::
+
+::: details I need an earlier version of the page
+1. Open **Settings**, then the **Page** tab
+2. Select **Revisions**
+3. Choose the version you want, then select **Restore**
+:::
+
+::: details Pattern layout or the add button is missing
+You have a heading or paragraph selected. Select **Component settings** in the toolbar instead. <span class="src src-theme">Theme</span>
+:::
+
+::: details An item will not move where I want it
+Use **Item actions** to move it up or down within its pattern. Items cannot move between patterns. <span class="src src-theme">Theme</span>
+:::

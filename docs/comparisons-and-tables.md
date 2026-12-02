@@ -1,0 +1,166 @@
+---
+title: "Comparisons and tables"
+---
+
+# Comparisons and tables
+
+Patterns for comparing options and showing data.
+
+<div class="table-wrap"><table class="choose"><thead><tr><th scope="col">If you need</th><th scope="col">Use</th></tr></thead><tbody><tr><td>2 or 3 options side by side, described in words</td><td><a href="#comparison-cards">Comparison cards</a></td></tr><tr><td>Data in rows and columns</td><td><a href="#data-table">Data table</a></td></tr></tbody></table></div>
+
+## Comparison cards {#comparison-cards}
+
+Cards side by side, each describing an option. Starts with two. Show or hide icons, and choose a header colour for each card.
+
+<div class="variants"> <figure class="sample" data-slug="comparison-cards"><div class="sample-frame"><div class="sample-bar"><span class="sample-tag">Sample</span><span class="sample-label">Comparison cards (icons hidden, default)</span><span aria-label="Preview width for Comparison cards (icons hidden, default)" class="sample-views" role="group"><button aria-pressed="true" class="view-btn" data-width="" type="button">Desktop</button><button aria-pressed="false" class="view-btn" data-width="375" type="button">Mobile</button></span></div><div class="sample-stage"><iframe loading="lazy" src="samples/comparison-cards-1.html" title="Sample: Comparison cards (icons hidden, default)"></iframe></div></div></figure> <figure class="sample" data-slug="comparison-cards"><div class="sample-frame"><div class="sample-bar"><span class="sample-tag">Sample</span><span class="sample-label">Comparison cards (icons shown)</span><span aria-label="Preview width for Comparison cards (icons shown)" class="sample-views" role="group"><button aria-pressed="true" class="view-btn" data-width="" type="button">Desktop</button><button aria-pressed="false" class="view-btn" data-width="375" type="button">Mobile</button></span></div><div class="sample-stage"><iframe loading="lazy" src="samples/comparison-cards-2.html" title="Sample: Comparison cards (icons shown)"></iframe></div></div></figure> <figure class="sample" data-slug="comparison-cards"><div class="sample-frame"><div class="sample-bar"><span class="sample-tag">Sample</span><span class="sample-label">Comparison cards (green and red headers)</span><span aria-label="Preview width for Comparison cards (green and red headers)" class="sample-views" role="group"><button aria-pressed="true" class="view-btn" data-width="" type="button">Desktop</button><button aria-pressed="false" class="view-btn" data-width="375" type="button">Mobile</button></span></div><div class="sample-stage"><iframe loading="lazy" src="samples/comparison-cards-3.html" title="Sample: Comparison cards (green and red headers)"></iframe></div></div><figcaption>The headings say Do and Do not, so the meaning does not depend on colour.</figcaption></figure> </div>
+
+### When to use it {#cc-when}
+
+::: tip Use it for
+- 2 or 3 options people choose between <span class="src src-rec">Recommendation</span>
+:::
+
+::: warning Use something else for
+- Many options or exact figures: [Data table](#data-table) <span class="src src-rec">Recommendation</span>
+- Paths with one main action each: [Panels: icon links](./cards-and-panels.md#panels) <span class="src src-rec">Recommendation</span>
+:::
+
+### Rules {#cc-rules}
+
+- Use the same subheadings in each card so people can compare <span class="src src-rec">Recommendation</span>
+- Put the same kind of fact in the same order in each card <span class="src src-rec">Recommendation</span>
+- Keep icons off unless they help people tell the options apart <span class="src src-rec">Recommendation</span>
+- Use header colours to support the headings, not replace them. Write headings like Do and Do not so the meaning does not depend on colour <span class="src src-theme">Theme</span> <span class="src src-wsg">Web Style Guide</span>
+- Match the colour to its meaning: blue for information, green for positive, red for negative or avoid, yellow for caution, grey for neutral <span class="src src-theme">Theme</span>
+
+### What you can change {#cc-change}
+
+<div class="table-wrap"><table class="change"><thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead><tbody><tr><th scope="row">Icons</th><td>Show or hide</td><td><span class="ui">Pattern layout</span> in the block settings, then <span class="ui">Show icons</span> <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Header colour</th><td>Blue, green, red, yellow or grey, for each card</td><td>Select the card, then <span class="ui">Pattern layout</span> and <span class="ui">Header colour</span> <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Cards</th><td>Add, duplicate, move or remove</td><td><span class="ui">Add card</span>, or <span class="ui">Item actions</span> in the toolbar <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Card content</th><td>Paragraphs, subheadings, lists</td><td>Type in each card</td></tr></tbody></table></div>
+
+### How to {#cc-how}
+
+::: details Add the pattern to a page
+1. Select **+** (Block inserter) at the top of the editor
+2. Select the **Patterns** tab
+3. Choose **Comparisons and tables**, or search for "comparison"
+4. Select **Comparison cards**
+5. Replace the placeholder text
+:::
+
+::: details Show or hide icons
+1. Click any text in "Comparison cards", then select **Component settings** in the toolbar. The block settings open on the right
+2. Under **Pattern layout**, set **Show icons** to on or off
+:::
+
+::: details Change a card's header colour
+1. Click any text in the card, then select **Component settings** in the toolbar
+2. Under **Pattern layout**, choose a **Header colour**
+3. Repeat for each card. Each card has its own colour
+:::
+
+::: details Add an option
+1. Select the pattern
+2. Select **Add card** below the last option
+3. Fill in the heading, introduction and Requirements list
+:::
+
+::: details Move, duplicate or remove a card
+1. Select the card's heading or text, then **Select parent block** in the toolbar until the whole card is selected
+2. Select **Item actions** in the toolbar
+3. Choose **Move up**, **Move down**, **Duplicate** or **Remove…**
+4. If you chose to remove it, select **Remove item** to confirm
+:::
+
+::: details Add a subheading
+1. Click at the end of the last paragraph in the card, then press Enter
+2. Type "/heading" and press Enter
+3. In the toolbar, set the level one below the heading above it. For example, under an H2, choose H3
+:::
+
+::: details Remove the whole pattern
+1. Open **List View** (Document overview) at the top of the editor
+2. Find "Comparison cards"
+3. Select **Options** (⋮) beside it, then **Delete**
+:::
+
+### Fixes {#cc-fixes}
+
+::: details Three cards show in two columns
+Three cards need a wide space. On topic pages, comparisons can use extra width beside the text. In narrower spaces, and on phones, the cards wrap to two columns or one. <span class="src src-theme">Theme</span>
+:::
+
+::: details I turned icons off but they come back
+Turning icons off hides them and keeps them for later. They do not show on the page while off. <span class="src src-theme">Theme</span>
+:::
+
+## Data table {#data-table}
+
+A simple table with a title and column headings. The editor checks it before you publish.
+
+<div class="variants"> <figure class="sample" data-slug="reference-table"><div class="sample-frame"><div class="sample-bar"><span class="sample-tag">Sample</span><span class="sample-label">Data table</span><span aria-label="Preview width for Data table" class="sample-views" role="group"><button aria-pressed="true" class="view-btn" data-width="" type="button">Desktop</button><button aria-pressed="false" class="view-btn" data-width="375" type="button">Mobile</button></span></div><div class="sample-stage"><iframe loading="lazy" src="samples/reference-table-1.html" title="Sample: Data table"></iframe></div></div></figure> </div>
+
+### When to use it {#dt-when}
+
+::: tip Use it for
+- Data people compare across rows and columns <span class="src src-wsg">Web Style Guide</span>
+:::
+
+::: warning Use something else for
+- Layout or lists. Use tables for tabular data only <span class="src src-wsg">Web Style Guide</span>
+- Two options described in words: [Comparison cards](#comparison-cards) <span class="src src-rec">Recommendation</span>
+:::
+
+### Rules {#dt-rules}
+
+- Give the table a title that says what it shows <span class="src src-theme">Theme</span>
+- Use one row of column headings <span class="src src-theme">Theme</span>
+- Do not merge cells or put a table inside another table <span class="src src-theme">Theme</span>
+- Never put a table in an accordion or a right-hand column box <span class="src src-wsg">Web Style Guide</span>
+- Turn on row headings if the first column names each row <span class="src src-theme">Theme</span>
+
+### What you can change {#dt-change}
+
+<div class="table-wrap"><table class="change"><thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead><tbody><tr><th scope="row">Title</th><td>Required</td><td>Type in <span class="ui">Table title (required)</span>, above the table <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Row headings</th><td>On or off</td><td><span class="ui">Table headings</span>, then <span class="ui">First column contains row headings</span> <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Rows and columns</th><td>Add or delete</td><td>Select a cell, then <span class="ui">Edit table</span> in the toolbar</td></tr><tr><th scope="row">Cell text</th><td>Any text or numbers</td><td>Click a cell and type</td></tr></tbody></table></div>
+
+### How to {#dt-how}
+
+::: details Add the pattern to a page
+1. Select **+** (Block inserter) at the top of the editor
+2. Select the **Patterns** tab
+3. Choose **Comparisons and tables**, or search for "table"
+4. Select **Data table**
+5. Replace the placeholder text
+:::
+
+::: details Add a row or column
+1. Click in a cell next to where you want it
+2. Select **Edit table** in the toolbar
+3. Choose **Insert row before**, **Insert row after**, **Insert column before** or **Insert column after**
+:::
+
+::: details Set the title
+1. Select the table
+2. Type the title in **Table title (required)**, above the table
+:::
+
+::: details Turn row headings on or off
+1. Select the table
+2. Open **Settings**, then the **Block** tab
+3. Under **Table headings**, turn **First column contains row headings** on or off
+:::
+
+::: details Remove the whole pattern
+1. Open **List View** (Document overview) at the top of the editor
+2. Find "Data table"
+3. Select **Options** (⋮) beside it, then **Delete**
+:::
+
+### Fixes {#dt-fixes}
+
+::: details I see "Before publishing" warnings
+The editor checks the table. Fix each item it lists, like a missing title or an empty heading. <span class="src src-theme">Theme</span>
+:::
+
+::: details I cannot turn off the heading row
+That is expected. Data tables need one row of column headings. <span class="src src-theme">Theme</span>
+:::
