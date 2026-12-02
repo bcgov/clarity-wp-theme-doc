@@ -67,6 +67,35 @@ export default defineConfig({
         ]
       },
       {
+        "text": "Editing content",
+        "items": [
+          {
+            "text": "Write and format text",
+            "link": "/write-text"
+          },
+          {
+            "text": "Select, move and copy",
+            "link": "/select-move"
+          },
+          {
+            "text": "Links and anchors",
+            "link": "/links-anchors"
+          },
+          {
+            "text": "Images, documents and video",
+            "link": "/images-documents"
+          },
+          {
+            "text": "Find and manage pages",
+            "link": "/find-pages"
+          },
+          {
+            "text": "Save, preview and publish",
+            "link": "/save-publish"
+          }
+        ]
+      },
+      {
         "text": "Reference",
         "items": [
           {
@@ -92,6 +121,15 @@ export default defineConfig({
           {
             "text": "Sources",
             "link": "/sources"
+          }
+        ]
+      },
+      {
+        "text": "Help",
+        "items": [
+          {
+            "text": "Troubleshooting and help",
+            "link": "/troubleshooting"
           }
         ]
       },
