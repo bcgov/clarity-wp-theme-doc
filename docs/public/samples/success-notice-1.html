@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notice: success</title>
+<link rel="stylesheet" href="../theme/css/fonts.css">
+<link rel="stylesheet" href="../theme/css/wp-global.css">
+<link rel="stylesheet" href="../theme/css/design-tokens.css">
+<link rel="stylesheet" href="../theme/css/theme.css">
+<link rel="stylesheet" href="../theme/css/page-templates.css">
+<link rel="stylesheet" href="../theme/css/components.css">
+<link rel="stylesheet" href="../theme/css/audience-tabs.css">
+<link rel="stylesheet" href="../theme/css/banners.css">
+<link rel="stylesheet" href="../theme/css/page-framework.css">
+<link rel="stylesheet" href="../theme/css/pattern-components.css">
+<link rel="stylesheet" href="../theme/css/reading-navigation.css">
+<link rel="stylesheet" href="../theme/css/refinements.css">
+<link rel="stylesheet" href="../theme/css/page-layouts.css">
+<style>body { padding: 1.5rem clamp(1rem, 3vw, 2rem); background: transparent; } .wp-site-blocks { min-height: 0 !important; }</style>
+</head><body>
+<div class="wp-site-blocks"><main><div class="entry-content wp-block-post-content is-layout-constrained">
+<div class="wp-block-group is-layout-flow wp-block-group-is-layout-flow bc-pattern"><div class="wp-block-group is-layout-flow wp-block-group-is-layout-flow bc-icon-text bc-notice bc-notice-success"><div class="wp-block-bcgov-clarity-icon bc-component-icon" aria-hidden="true"><svg viewBox="0 0 512 512" width="32" height="32" fill="currentColor" stroke="none" overflow="visible" aria-hidden="true" focusable="false" data-fa-icon="circle-check"><path d="M256 512a256 256 0 1 1 0-512 256 256 0 1 1 0 512zM374 145.7c-10.7-7.8-25.7-5.4-33.5 5.3L221.1 315.2 169 263.1c-9.4-9.4-24.6-9.4-33.9 0s-9.4 24.6 0 33.9l72 72c5 5 11.8 7.5 18.8 7s13.4-4.1 17.5-9.8L379.3 179.2c7.8-10.7 5.4-25.7-5.3-33.5z"/></svg></div><div class="wp-block-group is-layout-flow wp-block-group-is-layout-flow bc-icon-text-body"><h3 class="wp-block-heading">Applications are open for 2027</h3><p>Apply by June 30, 2027. <a href="#">Start your application</a>.</p></div></div></div>
+</div></main></div>
+<script src="../theme/js/components.js"></script>
+<script src="../theme/js/audience-tabs.js"></script>
+<script>
+(function () {
+  function send() { parent.postMessage({ clarityHeight: Math.ceil(document.querySelector('.wp-site-blocks').getBoundingClientRect().height + parseFloat(getComputedStyle(document.body).paddingTop) + parseFloat(getComputedStyle(document.body).paddingBottom)), id: location.pathname }, '*'); }
+  new ResizeObserver(send).observe(document.body);
+  window.addEventListener('load', send);
+  window.addEventListener('message', function (e) { if (e.data === 'clarityMeasure') send(); });
+})();
+</script>
+</body></html>

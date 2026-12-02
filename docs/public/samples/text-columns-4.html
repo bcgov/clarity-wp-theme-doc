@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Text columns</title>
+<link rel="stylesheet" href="../theme/css/fonts.css">
+<link rel="stylesheet" href="../theme/css/wp-global.css">
+<link rel="stylesheet" href="../theme/css/design-tokens.css">
+<link rel="stylesheet" href="../theme/css/theme.css">
+<link rel="stylesheet" href="../theme/css/page-templates.css">
+<link rel="stylesheet" href="../theme/css/components.css">
+<link rel="stylesheet" href="../theme/css/audience-tabs.css">
+<link rel="stylesheet" href="../theme/css/banners.css">
+<link rel="stylesheet" href="../theme/css/page-framework.css">
+<link rel="stylesheet" href="../theme/css/pattern-components.css">
+<link rel="stylesheet" href="../theme/css/reading-navigation.css">
+<link rel="stylesheet" href="../theme/css/refinements.css">
+<link rel="stylesheet" href="../theme/css/page-layouts.css">
+<style>body { padding: 1.5rem clamp(1rem, 3vw, 2rem); background: transparent; } .wp-site-blocks { min-height: 0 !important; }</style>
+</head><body>
+<div class="wp-site-blocks"><main><div class="entry-content wp-block-post-content is-layout-constrained">
+<div class="wp-block-group is-layout-flow wp-block-group-is-layout-flow bc-pattern bc-responsive-pattern"><h2 class="wp-block-heading">Before you apply</h2><p>Check these four things first.</p><div class="wp-block-group is-layout-flow wp-block-group-is-layout-flow bc-three-column-grid bc-text-columns-2 bc-text-ruled"><div class="wp-block-group is-layout-flow wp-block-group-is-layout-flow bc-text-column"><h3 class="wp-block-heading">Who can apply</h3><p>You must live in B.C. and be 19 or older.</p></div><div class="wp-block-group is-layout-flow wp-block-group-is-layout-flow bc-text-column"><h3 class="wp-block-heading">What you need</h3><p>You need photo ID and proof of address.</p></div><div class="wp-block-group is-layout-flow wp-block-group-is-layout-flow bc-text-column"><h3 class="wp-block-heading">How long it takes</h3><p>Most applications take about 6 weeks.</p></div><div class="wp-block-group is-layout-flow wp-block-group-is-layout-flow bc-text-column"><h3 class="wp-block-heading">What happens next</h3><p>We email you when we make a decision.</p></div></div></div>
+</div></main></div>
+<script src="../theme/js/components.js"></script>
+<script src="../theme/js/audience-tabs.js"></script>
+<script>
+(function () {
+  function send() { parent.postMessage({ clarityHeight: Math.ceil(document.querySelector('.wp-site-blocks').getBoundingClientRect().height + parseFloat(getComputedStyle(document.body).paddingTop) + parseFloat(getComputedStyle(document.body).paddingBottom)), id: location.pathname }, '*'); }
+  new ResizeObserver(send).observe(document.body);
+  window.addEventListener('load', send);
+  window.addEventListener('message', function (e) { if (e.data === 'clarityMeasure') send(); });
+})();
+</script>
+</body></html>

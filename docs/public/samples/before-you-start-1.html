@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checklist: before you start</title>
+<link rel="stylesheet" href="../theme/css/fonts.css">
+<link rel="stylesheet" href="../theme/css/wp-global.css">
+<link rel="stylesheet" href="../theme/css/design-tokens.css">
+<link rel="stylesheet" href="../theme/css/theme.css">
+<link rel="stylesheet" href="../theme/css/page-templates.css">
+<link rel="stylesheet" href="../theme/css/components.css">
+<link rel="stylesheet" href="../theme/css/audience-tabs.css">
+<link rel="stylesheet" href="../theme/css/banners.css">
+<link rel="stylesheet" href="../theme/css/page-framework.css">
+<link rel="stylesheet" href="../theme/css/pattern-components.css">
+<link rel="stylesheet" href="../theme/css/reading-navigation.css">
+<link rel="stylesheet" href="../theme/css/refinements.css">
+<link rel="stylesheet" href="../theme/css/page-layouts.css">
+<style>body { padding: 1.5rem clamp(1rem, 3vw, 2rem); background: transparent; } .wp-site-blocks { min-height: 0 !important; }</style>
+</head><body>
+<div class="wp-site-blocks"><main><div class="entry-content wp-block-post-content is-layout-constrained">
+<div class="wp-block-group is-layout-flow wp-block-group-is-layout-flow bc-pattern bc-responsive-pattern"><h2 class="wp-block-heading">Before you start</h2><div class="wp-block-group is-layout-flow wp-block-group-is-layout-flow bc-before-start"><div class="wp-block-bcgov-clarity-icon bc-component-icon" aria-hidden="true"><svg viewBox="0 0 384 512" width="32" height="32" fill="currentColor" stroke="none" overflow="visible" aria-hidden="true" focusable="false" data-fa-icon="clipboard-list"><path d="M311.4 32l8.6 0c35.3 0 64 28.7 64 64l0 352c0 35.3-28.7 64-64 64L64 512c-35.3 0-64-28.7-64-64L0 96C0 60.7 28.7 32 64 32l8.6 0C83.6 12.9 104.3 0 128 0L256 0c23.7 0 44.4 12.9 55.4 32zM248 112c13.3 0 24-10.7 24-24s-10.7-24-24-24L136 64c-13.3 0-24 10.7-24 24s10.7 24 24 24l112 0zM128 256a32 32 0 1 0 -64 0 32 32 0 1 0 64 0zm32 0c0 13.3 10.7 24 24 24l112 0c13.3 0 24-10.7 24-24s-10.7-24-24-24l-112 0c-13.3 0-24 10.7-24 24zm0 128c0 13.3 10.7 24 24 24l112 0c13.3 0 24-10.7 24-24s-10.7-24-24-24l-112 0c-13.3 0-24 10.7-24 24zM96 416a32 32 0 1 0 0-64 32 32 0 1 0 0 64z"/></svg></div><div class="wp-block-group is-layout-flow wp-block-group-is-layout-flow bc-before-start-body"><h3 class="wp-block-heading">Have these ready</h3><ul class="wp-block-list bc-preparation-list"><li>Your social insurance number</li><li>Your most recent tax return</li><li>Proof of address, like a utility bill</li></ul></div></div></div>
+</div></main></div>
+<script src="../theme/js/components.js"></script>
+<script src="../theme/js/audience-tabs.js"></script>
+<script>
+(function () {
+  function send() { parent.postMessage({ clarityHeight: Math.ceil(document.querySelector('.wp-site-blocks').getBoundingClientRect().height + parseFloat(getComputedStyle(document.body).paddingTop) + parseFloat(getComputedStyle(document.body).paddingBottom)), id: location.pathname }, '*'); }
+  new ResizeObserver(send).observe(document.body);
+  window.addEventListener('load', send);
+  window.addEventListener('message', function (e) { if (e.data === 'clarityMeasure') send(); });
+})();
+</script>
+</body></html>

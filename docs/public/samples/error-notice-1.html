@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notice: error</title>
+<link rel="stylesheet" href="../theme/css/fonts.css">
+<link rel="stylesheet" href="../theme/css/wp-global.css">
+<link rel="stylesheet" href="../theme/css/design-tokens.css">
+<link rel="stylesheet" href="../theme/css/theme.css">
+<link rel="stylesheet" href="../theme/css/page-templates.css">
+<link rel="stylesheet" href="../theme/css/components.css">
+<link rel="stylesheet" href="../theme/css/audience-tabs.css">
+<link rel="stylesheet" href="../theme/css/banners.css">
+<link rel="stylesheet" href="../theme/css/page-framework.css">
+<link rel="stylesheet" href="../theme/css/pattern-components.css">
+<link rel="stylesheet" href="../theme/css/reading-navigation.css">
+<link rel="stylesheet" href="../theme/css/refinements.css">
+<link rel="stylesheet" href="../theme/css/page-layouts.css">
+<style>body { padding: 1.5rem clamp(1rem, 3vw, 2rem); background: transparent; } .wp-site-blocks { min-height: 0 !important; }</style>
+</head><body>
+<div class="wp-site-blocks"><main><div class="entry-content wp-block-post-content is-layout-constrained">
+<div class="wp-block-group is-layout-flow wp-block-group-is-layout-flow bc-pattern"><div class="wp-block-group is-layout-flow wp-block-group-is-layout-flow bc-icon-text bc-notice bc-notice-error"><div class="wp-block-bcgov-clarity-icon bc-component-icon" aria-hidden="true"><svg viewBox="0 0 512 512" width="32" height="32" fill="currentColor" stroke="none" overflow="visible" aria-hidden="true" focusable="false" data-fa-icon="circle-xmark"><path d="M256 512a256 256 0 1 0 0-512 256 256 0 1 0 0 512zM167 167c9.4-9.4 24.6-9.4 33.9 0l55 55 55-55c9.4-9.4 24.6-9.4 33.9 0s9.4 24.6 0 33.9l-55 55 55 55c9.4 9.4 9.4 24.6 0 33.9s-24.6 9.4-33.9 0l-55-55-55 55c-9.4 9.4-24.6 9.4-33.9 0s-9.4-24.6 0-33.9l55-55-55-55c-9.4-9.4-9.4-24.6 0-33.9z"/></svg></div><div class="wp-block-group is-layout-flow wp-block-group-is-layout-flow bc-icon-text-body"><h3 class="wp-block-heading">Online applications are unavailable</h3><p>We are fixing a problem with the online form. To apply now, <a href="#">call the contact centre</a>.</p></div></div></div>
+</div></main></div>
+<script src="../theme/js/components.js"></script>
+<script src="../theme/js/audience-tabs.js"></script>
+<script>
+(function () {
+  function send() { parent.postMessage({ clarityHeight: Math.ceil(document.querySelector('.wp-site-blocks').getBoundingClientRect().height + parseFloat(getComputedStyle(document.body).paddingTop) + parseFloat(getComputedStyle(document.body).paddingBottom)), id: location.pathname }, '*'); }
+  new ResizeObserver(send).observe(document.body);
+  window.addEventListener('load', send);
+  window.addEventListener('message', function (e) { if (e.data === 'clarityMeasure') send(); });
+})();
+</script>
+</body></html>

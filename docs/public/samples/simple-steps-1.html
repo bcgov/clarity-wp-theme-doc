@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Steps: simple</title>
+<link rel="stylesheet" href="../theme/css/fonts.css">
+<link rel="stylesheet" href="../theme/css/wp-global.css">
+<link rel="stylesheet" href="../theme/css/design-tokens.css">
+<link rel="stylesheet" href="../theme/css/theme.css">
+<link rel="stylesheet" href="../theme/css/page-templates.css">
+<link rel="stylesheet" href="../theme/css/components.css">
+<link rel="stylesheet" href="../theme/css/audience-tabs.css">
+<link rel="stylesheet" href="../theme/css/banners.css">
+<link rel="stylesheet" href="../theme/css/page-framework.css">
+<link rel="stylesheet" href="../theme/css/pattern-components.css">
+<link rel="stylesheet" href="../theme/css/reading-navigation.css">
+<link rel="stylesheet" href="../theme/css/refinements.css">
+<link rel="stylesheet" href="../theme/css/page-layouts.css">
+<style>body { padding: 1.5rem clamp(1rem, 3vw, 2rem); background: transparent; } .wp-site-blocks { min-height: 0 !important; }</style>
+</head><body>
+<div class="wp-site-blocks"><main><div class="entry-content wp-block-post-content is-layout-constrained">
+<div class="wp-block-group is-layout-flow wp-block-group-is-layout-flow bc-pattern bc-responsive-pattern"><h2 class="wp-block-heading">How to reset your password</h2><ol role="list" class="wp-block-bcgov-clarity-steps bc-steps bc-steps-simple"><li class="wp-block-bcgov-clarity-step bc-step"><h3 class="wp-block-heading">Select Forgot password</h3><p>It is under the sign-in button.</p></li><li class="wp-block-bcgov-clarity-step bc-step"><h3 class="wp-block-heading">Check your email</h3><p>We send a link that works for 1 hour.</p></li><li class="wp-block-bcgov-clarity-step bc-step"><h3 class="wp-block-heading">Choose a new password</h3><p>Use at least 12 characters.</p></li></ol></div>
+</div></main></div>
+<script src="../theme/js/components.js"></script>
+<script src="../theme/js/audience-tabs.js"></script>
+<script>
+(function () {
+  function send() { parent.postMessage({ clarityHeight: Math.ceil(document.querySelector('.wp-site-blocks').getBoundingClientRect().height + parseFloat(getComputedStyle(document.body).paddingTop) + parseFloat(getComputedStyle(document.body).paddingBottom)), id: location.pathname }, '*'); }
+  new ResizeObserver(send).observe(document.body);
+  window.addEventListener('load', send);
+  window.addEventListener('message', function (e) { if (e.data === 'clarityMeasure') send(); });
+})();
+</script>
+</body></html>
