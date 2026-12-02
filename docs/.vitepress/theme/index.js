@@ -111,7 +111,7 @@ const Layout = defineComponent({
     const refresh = () => nextTick(() => { initGuide(); setTimeout(initGuide, 150) })
     onMounted(refresh)
     watch(() => route.path, refresh)
-    return () => h(DefaultTheme.Layout, null, { 'doc-before': () => h(DraftNotice) })
+    return () => h(DefaultTheme.Layout)
   }
 })
 
