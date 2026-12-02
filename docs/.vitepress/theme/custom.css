@@ -102,3 +102,11 @@
 .VPDoc .ui { font-weight: 700; }
 .VPDoc .questions li { margin-bottom: .6rem; }
 .VPDoc .sources li { margin-bottom: .35rem; }
+/* Home page cards: each list item in a cat-list box is a card */
+.vp-doc .cat-list ul { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: .75rem; }
+.vp-doc .cat-list li { border: 1px solid #d8d8d8; border-radius: 6px; padding: .8rem 1rem; margin: 0; }
+.vp-doc .cat-list li p { margin: 0 0 .35rem; line-height: 1.5; }
+.vp-doc .cat-list li p:first-child a { font-weight: 700; font-size: 1.125rem; text-decoration: none; color: #013366; }
+.vp-doc .cat-list li p:first-child a:hover { text-decoration: underline; }
+.vp-doc .cat-list li p:nth-child(2) { font-size: .9688rem; }
+.vp-doc .cat-list li p:nth-child(3) { font-size: .875rem; color: #595959; margin-bottom: 0; }
