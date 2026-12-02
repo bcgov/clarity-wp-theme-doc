@@ -46,23 +46,7 @@ A section heading with an intro. It starts a new section of a page.
 3. Type the new paragraph
 :::
 
-::: details Add a list
-1. Click at the end of the last paragraph below the heading, then press Enter
-2. Type "- " (a hyphen and a space) for a bulleted list, or "1. " for a numbered list
-3. Type each item and press Enter after it. Press Enter twice to end the list
-:::
-
-::: details Add a subheading
-1. Click at the end of the last paragraph below the heading, then press Enter
-2. Type "/heading" and press Enter
-3. In the toolbar, set the level one below the heading this part belongs to. For example, under an H2 section heading, choose H3
-:::
-
-::: details Add a link
-1. Select the words you want to link
-2. Select **Link** in the toolbar, or press Ctrl+K (Cmd+K on a Mac)
-3. Paste the web address or search for a page, then press Enter
-:::
+For lists, headings and links, see [Add a list](./write-text.md#add-a-list), [Add a heading](./write-text.md#add-a-heading) and [Add a link](./links-anchors.md#add-a-link). The steps are the same as anywhere else.
 
 ::: details Remove a heading and paragraph
 1. Open **List View** (Document overview) at the top of the editor
@@ -124,17 +108,7 @@ An icon beside a heading and short text. It draws the eye to one point.
 3. Type the new paragraph
 :::
 
-::: details Add a list
-1. Click at the end of the last paragraph beside the icon, then press Enter
-2. Type "- " (a hyphen and a space) for a bulleted list, or "1. " for a numbered list
-3. Type each item and press Enter after it. Press Enter twice to end the list
-:::
-
-::: details Add a link
-1. Select the words you want to link
-2. Select **Link** in the toolbar, or press Ctrl+K (Cmd+K on a Mac)
-3. Paste the web address or search for a page, then press Enter
-:::
+For lists and links, see [Add a list](./write-text.md#add-a-list) and [Add a link](./links-anchors.md#add-a-link). The steps are the same as anywhere else.
 
 ::: details Remove an icon and text
 1. Open **List View** (Document overview) at the top of the editor
@@ -201,11 +175,7 @@ A few short points that people can read in any order. Each has an icon, heading 
 4. If you chose to remove it, select **Remove item** to confirm
 :::
 
-::: details Add a link
-1. Select the words you want to link in a point
-2. Select **Link** in the toolbar, or press Ctrl+K (Cmd+K on a Mac)
-3. Paste the web address or search for a page, then press Enter
-:::
+For links, see [Add a link](./links-anchors.md#add-a-link). The steps are the same as anywhere else.
 
 ::: details Switch to an accordion, tabs or icon summaries
 You can change this pattern into one of the others and keep your content. See [Switch layouts](./tabs-and-accordions.md#switch-layouts). <span class="src src-theme">Theme</span>
@@ -289,17 +259,7 @@ A section heading and intro, with short summaries side by side.
 4. If you chose to remove it, select **Remove item** to confirm
 :::
 
-::: details Add a list
-1. Click at the end of the last paragraph in the summary, then press Enter
-2. Type "- " (a hyphen and a space) for a bulleted list, or "1. " for a numbered list
-3. Type each item and press Enter after it. Press Enter twice to end the list
-:::
-
-::: details Add a link
-1. Select the words you want to link
-2. Select **Link** in the toolbar, or press Ctrl+K (Cmd+K on a Mac)
-3. Paste the web address or search for a page, then press Enter
-:::
+For lists and links, see [Add a list](./write-text.md#add-a-list) and [Add a link](./links-anchors.md#add-a-link). The steps are the same as anywhere else.
 
 ::: details Remove text columns
 1. Open **List View** (Document overview) at the top of the editor

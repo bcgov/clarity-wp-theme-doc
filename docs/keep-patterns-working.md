@@ -20,13 +20,23 @@ Patterns depend on their structure. A small change in the wrong place can break 
 
 ## Before you publish {#before-you-publish}
 
-- All placeholder text is replaced
+- The page title, Short introduction and location are right
+- Written for and Applies to terms are right
+- All placeholder text is replaced, including in copied content
 - Every card, tile, row and task link goes somewhere
 - Placeholder images are replaced, with alternative text where the image adds meaning
 - Heading levels follow the page structure. See [Heading levels](./heading-levels.md)
 - There is no more than one [callout](./notices-and-callouts.md#callout) or [notice](./notices-and-callouts.md#notice) on a screen
 - Notices have a plan for when they come down
+- Every link and document opens the right place. Document links show the file type and size
+- HTML anchors are unique on the page, and links to them work
+- Images have alternative text where they add meaning. Videos with speech have captions
+- Data tables have a title
+- Related pages and the site menu show what you expect
 - The page looks right in **Preview** on desktop and mobile
+- Your team's content review is done
+
+To publish, see [Save, preview and publish](./save-publish.md). For other problems, see [Troubleshooting and help](./troubleshooting.md).
 
 ## Fixes {#pattern-fixes}
 
@@ -40,6 +50,7 @@ If that does not work, insert a fresh copy of the pattern, move your content int
 1. Open **Settings**, then the **Page** tab
 2. Select **Revisions**
 3. Choose the version you want, then select **Restore**
+4. Check the page settings. Restoring does not bring back settings like the parent page or Related pages
 :::
 
 ::: details Pattern layout or the add button is missing

@@ -68,11 +68,7 @@ Cards side by side, each describing an option. Starts with two. Show or hide ico
 4. If you chose to remove it, select **Remove item** to confirm
 :::
 
-::: details Add a subheading
-1. Click at the end of the last paragraph in the card, then press Enter
-2. Type "/heading" and press Enter
-3. In the toolbar, set the level one below the heading this part belongs to. For example, under an H3 card heading, choose H4
-:::
+For headings, see [Add a heading](./write-text.md#add-a-heading). The steps are the same as anywhere else.
 
 ::: details Remove the whole pattern
 1. Open **List View** (Document overview) at the top of the editor

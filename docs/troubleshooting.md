@@ -1,0 +1,66 @@
+# Troubleshooting and help
+
+Fixes for common problems in the editor, and how to get help.
+
+## Editor problems {#editor-problems}
+
+::: details I cannot find the settings
+Select **Settings**, the square icon at the top right, to open the sidebar. Use the **Page** tab for the whole page and the **Block** tab for what you selected.
+
+For a theme pattern, select **Component settings** in the toolbar. Check what you selected in **List View**. <span class="src src-theme">Theme</span>
+
+If the toolbars are hidden, you may be in distraction free mode. Open **Options (⋮)** at the top right and turn off **Distraction free**.
+:::
+
+::: details Someone else is editing this page
+WordPress shows a message when another editor has the page open. Contact them before you go further.
+
+Selecting **Take over** stops their editing, and they may lose unsaved work.
+:::
+
+::: details New content landed inside a card or panel
+Undo it with Ctrl+Z (Cmd+Z on a Mac). Then see [Add content between blocks](./select-move.md#add-between).
+:::
+
+::: details A block says it has unexpected or invalid content
+Copy the block's text somewhere safe first, and note the exact message.
+
+Then try **Attempt recovery**. If that does not fix it, ask your site admin. For theme patterns, see [Keep patterns working](./keep-patterns-working.md#pattern-fixes).
+:::
+
+## Saving and publishing problems {#saving-problems}
+
+::: details My changes are not showing on the live page
+Check that you saved, and that the page is published, not a draft. Check you're looking at the right page.
+
+Press Ctrl+F5 to reload. If the old content still shows, send your site admin the page address and what should have changed.
+:::
+
+::: details The page will not save
+Keep the editor open. Do not refresh or sign out yet.
+
+Copy your new content somewhere safe, and note the error message. Check your internet connection, then try again.
+
+If it still fails, contact your site admin.
+:::
+
+### I need an earlier version {#earlier-version}
+
+See [I need an earlier version of the page](./keep-patterns-working.md#pattern-fixes). Restoring brings back the title, content and Short introduction. It does not bring back other page settings, like the parent page, Related pages or Written for terms. Check those afterwards. <span class="src src-theme">Theme</span>
+
+## Get help {#get-help}
+
+Contact your site admin. They can help with:
+
+- Content and publishing questions
+- New Written for and Applies to terms
+- Permissions and access
+- Redirects and retired pages
+- Technical errors
+
+Include:
+
+- The page address
+- What you were trying to do
+- What happened, and the exact error message
+- A screenshot, if it helps

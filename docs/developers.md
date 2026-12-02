@@ -1,7 +1,3 @@
----
-title: "Maintaining the theme"
----
-
 # Maintaining the theme
 
 What developers need to know to look after Clarity, beyond what the code shows. Written for theme version 2.15.1.
@@ -54,6 +50,10 @@ To offer a banner on other pages, these are the options. They have not been test
 - Avoid Additional CSS for this. It is not tested, and it is easy to lose in an update <span class="src src-rec">Recommendation</span>
 
 Whatever you choose, keep text on a solid background, and keep the heading level right for the page. <span class="src src-wsg">Web Style Guide</span>
+
+## Optional page workflow {#dev-workflow}
+
+The theme works with the B.C. page workflow plugin. When the plugin is active, **Create a page** is turned off and some page settings are not available. The guide's [Save, preview and publish](./save-publish.md) steps assume the plugin is not active. Update them if a site turns it on. <span class="src src-theme">Theme</span>
 
 ## Header, footer, site menu and site notice {#dev-site-parts}
 

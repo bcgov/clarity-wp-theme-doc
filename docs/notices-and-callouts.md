@@ -1,7 +1,3 @@
----
-title: "Notices and callouts"
----
-
 # Notices and callouts
 
 Both patterns put text in a box so it stands out. Use one box per screen at most. <span class="src src-bcds">Design System</span> <span class="src src-wsg">Web Style Guide</span>
@@ -55,17 +51,7 @@ A grey box with a gold bar. It makes one lasting point stand out.
 3. Type the new paragraph
 :::
 
-::: details Add a list
-1. Click at the end of the last paragraph in the callout, then press Enter
-2. Type "- " (a hyphen and a space) for a bulleted list, or "1. " for a numbered list
-3. Type each item and press Enter after it. Press Enter twice to end the list
-:::
-
-::: details Add a link
-1. Select the words you want to link
-2. Select **Link** in the toolbar, or press Ctrl+K (Cmd+K on a Mac)
-3. Paste the web address or search for a page, then press Enter
-:::
+For lists and links, see [Add a list](./write-text.md#add-a-list) and [Add a link](./links-anchors.md#add-a-link). The steps are the same as anywhere else.
 
 ::: details Remove a callout
 1. Open **List View** (Document overview) at the top of the editor
@@ -137,11 +123,7 @@ A coloured box with an icon. It tells people about a status, a risk or a problem
 3. Type the new paragraph
 :::
 
-::: details Add a link
-1. Select the words you want to link
-2. Select **Link** in the toolbar, or press Ctrl+K (Cmd+K on a Mac)
-3. Paste the web address or search for a page, then press Enter
-:::
+For links, see [Add a link](./links-anchors.md#add-a-link). The steps are the same as anywhere else.
 
 ::: details Remove a notice
 1. Open **List View** (Document overview) at the top of the editor

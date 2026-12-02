@@ -56,11 +56,7 @@ A boxed list of things people need before they start a task, with an icon.
 3. Pick an icon from the list. See [Icons](./icons.md) for ideas
 :::
 
-::: details Add a link
-1. Select the words in an item that you want to link
-2. Select **Link** in the toolbar, or press Ctrl+K (Cmd+K on a Mac)
-3. Paste the web address or search for a page, then press Enter
-:::
+For links, see [Add a link](./links-anchors.md#add-a-link). The steps are the same as anywhere else.
 
 ::: details Remove the whole pattern
 1. Open **List View** (Document overview) at the top of the editor

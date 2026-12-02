@@ -1,7 +1,3 @@
----
-title: "Images and introductions"
----
-
 # Images and introductions
 
 Introductions that open a page or section with more visual weight.
@@ -53,17 +49,7 @@ A pale blue panel with an image beside a heading and short text.
 2. Under **Pattern layout**, set **Images** to **Overlapping images** or **One image**
 :::
 
-::: details Change an image
-1. Select the image
-2. Select **Replace** in the toolbar, then choose an image from the Media Library or upload one
-3. Open **Settings**, then the **Block** tab. Under **Alternative text**, describe what the image shows. Leave it blank if the heading already says it all
-:::
-
-::: details Add a link
-1. Select the words you want to link
-2. Select **Link** in the toolbar, or press Ctrl+K (Cmd+K on a Mac)
-3. Paste the web address or search for a page, then press Enter
-:::
+For images and links, see [Replace an image](./images-documents.md#replace-an-image) and [Add a link](./links-anchors.md#add-a-link). The steps are the same as anywhere else.
 
 ::: details Remove the whole pattern
 1. Open **List View** (Document overview) at the top of the editor

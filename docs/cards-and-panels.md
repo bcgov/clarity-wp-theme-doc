@@ -47,17 +47,7 @@ A box with a plain border and no fill. It groups related content without adding 
 3. Type the new paragraph
 :::
 
-::: details Add a list
-1. Click at the end of the last paragraph in the card, then press Enter
-2. Type "- " (a hyphen and a space) for a bulleted list, or "1. " for a numbered list
-3. Type each item and press Enter after it. Press Enter twice to end the list
-:::
-
-::: details Add a link
-1. Select the words you want to link
-2. Select **Link** in the toolbar, or press Ctrl+K (Cmd+K on a Mac)
-3. Paste the web address or search for a page, then press Enter
-:::
+For lists and links, see [Add a list](./write-text.md#add-a-list) and [Add a link](./links-anchors.md#add-a-link). The steps are the same as anywhere else.
 
 ::: details Remove an outlined text card
 1. Open **List View** (Document overview) at the top of the editor
@@ -203,11 +193,7 @@ Cards that each lead to one page, with a heading link and a short description. C
 3. Paste the web address or search for a page, then press Enter
 :::
 
-::: details Change an image
-1. Select the image
-2. Select **Replace** in the toolbar, then choose an image from the Media Library or upload one
-3. Open **Settings**, then the **Block** tab. Under **Alternative text**, describe what the image shows. Leave it blank if the heading already says it all
-:::
+For images, see [Replace an image](./images-documents.md#replace-an-image). The steps are the same as anywhere else.
 
 ::: details Add a card
 1. Select the pattern
@@ -310,11 +296,7 @@ Cards that each introduce a topic, with a short list of links. Choose an icon or
 3. Pick an icon from the list. See [Icons](./icons.md) for ideas
 :::
 
-::: details Change an image
-1. Select the image
-2. Select **Replace** in the toolbar, then choose an image from the Media Library or upload one
-3. Open **Settings**, then the **Block** tab. Under **Alternative text**, describe what the image shows. Leave it blank if the heading already says it all
-:::
+For images, see [Replace an image](./images-documents.md#replace-an-image). The steps are the same as anywhere else.
 
 ::: details Add a card
 1. Select the pattern

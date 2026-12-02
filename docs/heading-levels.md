@@ -35,6 +35,8 @@ Tab labels, resource tab names, event dates and featured update titles also star
 
 ## How to change a heading level {#change-heading-level}
 
+To add a new heading, see [Add a heading](./write-text.md#add-a-heading). To link to a heading, see [Link to a section of a page](./links-anchors.md#link-to-section).
+
 ::: details Change a heading level
 1. Select the heading
 2. In the toolbar, select the heading level button

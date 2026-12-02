@@ -56,6 +56,8 @@ The **Create a page** window walks you through 3 steps before the editor opens. 
 - **Cancel** returns to Pages without saving your choices <span class="src src-theme">Theme</span>
 - Sites that use the B.C. page workflow plugin open the regular editor instead <span class="src src-theme">Theme</span>
 
+To save, preview and publish the new page, see [Save, preview and publish](./save-publish.md). To find an existing page, see [Find a page](./find-pages.md#find-a-page).
+
 ## Page introduction {#page-introduction}
 
 You write it once in the **Short introduction** panel. It shows in these places: <span class="src src-theme">Theme</span>
@@ -138,9 +140,9 @@ The page needs at least 2 H2 headings, and **Show a contents list for this page*
 :::
 
 ::: details A link to a section stopped working
-If a heading has no HTML anchor, the theme makes its section address from the heading text, like #section-apply-online. Changing the heading text changes that address, so old links to it stop working. <span class="src src-theme">Theme</span>
+If a heading has no HTML anchor, the theme makes its section address from the heading text. Changing the text changes the address, so old links stop working. <span class="src src-theme">Theme</span>
 
-To keep an address the same, give the heading an HTML anchor. Select the heading, open **Advanced** in the **Block** tab, and type a short anchor in **HTML anchor**, like apply-online. The theme keeps it even if the heading text changes. Set it before you share links to the section. <span class="src src-theme">Theme</span>
+To keep the address the same, give the heading an HTML anchor. See [Link to a section of a page](./links-anchors.md#link-to-section).
 :::
 
 ## Section pages and Guide contents {#section-pages}
@@ -226,3 +228,5 @@ The main menu in the header at the top of every page. It lists the site's main t
 - **Hide page and subpages**: neither shows
 
 Pages below follow their parent's setting. Hidden pages still show in search, breadcrumbs and guide links. <span class="src src-theme">Theme</span>
+
+Hiding a page from the menu does not take it off the site. To retire a page, see [Retire a page](./find-pages.md#retire-a-page).

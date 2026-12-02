@@ -68,11 +68,7 @@ Numbered steps in order. Choose a layout and whether each step shows a number or
 3. If you chose to remove it, select **Remove item** to confirm
 :::
 
-::: details Add a list
-1. Click at the end of the last paragraph in the step, then press Enter
-2. Type "- " (a hyphen and a space) for a bulleted list, or "1. " for a numbered list
-3. Type each item and press Enter after it. Press Enter twice to end the list
-:::
+For lists, see [Add a list](./write-text.md#add-a-list). The steps are the same as anywhere else.
 
 ::: details Remove the whole pattern
 1. Open **List View** (Document overview) at the top of the editor
