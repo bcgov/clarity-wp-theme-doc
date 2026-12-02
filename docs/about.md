@@ -6,11 +6,12 @@ Clarity is the WordPress theme for B.C. Public Service information and services.
  
 A theme controls how a WordPress site looks and works. Clarity gives your site: <span class="src src-theme">Theme</span>
  
-- Page layouts: Topic pages, Navigation pages and guides. See [Page types](./page-parts.md#page-types)
-- Content patterns: ready-made layouts like cards, steps, tabs and notices. See [Common patterns](./index.md#common-patterns)
-- Page parts it fills in for you, like breadcrumbs, On this page, section menus and related pages. See [Page parts](./page-parts.md)
-- Colours, spacing and parts from the B.C. Design System, and the BC Sans font
-You look after the content: the words, headings, links and the patterns you choose. The theme looks after fonts, colours and spacing, so pages across the site look and work the same. <span class="src src-theme">Theme</span>
+- [**Page layouts:**](./page-parts.md#page-types) Topic pages, Navigation pages and guides
+- [**Content patterns:**](./index.md#common-patterns) ready-made layouts like cards, steps, tabs and notices
+- [**Page parts**](./page-parts.md): filled in for you, like breadcrumbs, On this page, section menus and related pages
+- **Colours, spacing, BC Sans font and parts from the B.C. Design System:**
+    - You look after the content: the words, headings, links and the patterns you choose
+    - The theme looks after fonts, colours and spacing, so pages across the site look and work the same <span class="src src-theme">Theme</span>
  
 ## How Clarity pages work {#how-pages-work}
  
@@ -20,13 +21,14 @@ You look after the content: the words, headings, links and the patterns you choo
 - You build the content from blocks and patterns. See [Blocks and patterns](./write-text.md#blocks-and-patterns) <span class="src src-theme">Theme</span>
 ## What this guide covers {#what-the-guide-covers}
  
-<div class="table-wrap"><table class="change ref-table"><thead><tr><th scope="col">Section</th><th scope="col">What's in it</th></tr></thead><tbody><tr><th scope="row">Patterns</th><td>Each pattern: what it looks like, when to use it, its rules, what you can change, and how to fix common problems. Start with <a href="./index.html#common-patterns">Common patterns</a></td></tr><tr><th scope="row">Editing content</th><td>Everyday WordPress tasks, like adding text, links and images, and publishing. Start with <a href="./write-text.html">Write and format text</a></td></tr><tr><th scope="row">Reference</th><td>How the editor and pages work: <a href="./editor-basics.html">Editor basics</a>, <a href="./page-parts.html">Page parts</a>, <a href="./keep-patterns-working.html">Keep patterns working</a>, <a href="./heading-levels.html">Heading levels</a> and <a href="./icons.html">Icons</a></td></tr><tr><th scope="row">Help</th><td>Fixes for common problems, and who to ask. See <a href="./troubleshooting.html">Troubleshooting and help</a></td></tr><tr><th scope="row">For developers</th><td>How the theme is built and maintained. See <a href="./developers.html">Maintaining the theme</a></td></tr></tbody></table></div>
+<div class="table-wrap"><table class="change ref-table"><thead><tr><th scope="col">Section</th><th scope="col">What's in it</th></tr></thead><tbody><tr><th scope="row">Patterns</th><td>Each pattern: what it looks like, when to use it, its rules, what you can change, and how to fix common problems. Start with <a href="./index.html#common-patterns">Common patterns</a></td></tr><tr><th scope="row">Editing content</th><td>Everyday WordPress tasks, like adding text, links and images, and publishing. Start with <a href="./write-text.html">Write and format text</a></td></tr><tr><th scope="row">Reference</th><td>How the editor and pages work: <a href="./editor-basics.html">Editor basics</a>, <a href="./page-parts.html">Page parts</a>, <a href="./keep-patterns-working.html">Keep patterns working</a>, <a href="./heading-levels.html">Heading levels</a> and <a href="./icons.html">Icons</a></td></tr><tr><th scope="row">Help</th><td>Fixes for common problems, and who to ask. First, search the component or task in this guide.<br>
+ If you can't find the answer, see: <a href="./troubleshooting.html">Troubleshooting and help</a></td></tr><tr><th scope="row">For developers</th><td>How the theme is built and maintained. See: <a href="./developers.html">Maintaining the theme</a></td></tr></tbody></table></div>
 ## How to read this guide {#reading-the-guide}
  
 - Samples are made from the theme's own pattern code, so they look like your pages. Their text is made up
 - Use the Desktop and Mobile buttons on a sample to see it at each size
 - Button and setting names are in bold, like **Component settings**. Labels can vary a little between WordPress versions
-- Each rule comes from the theme, the B.C. Web Style Guide, the B.C. Design System or the guide's own advice. See [Sources](./sources.md)
+- Each rule comes from the theme, the B.C. Web Style Guide, the B.C. Design System or the guide's own advice. See: [Sources](./sources.md)
 - To find anything, use Search the guide at the top of the page
 - The guide is written for Clarity version 2.15.1
 ## Get help {#about-help}
