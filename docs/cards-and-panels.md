@@ -243,7 +243,7 @@ The whole card works as a link only when the heading has the card's only link. A
 :::
 
 ::: details Only the heading is clickable
-That is expected for text link cards. Image link cards are clickable as a whole when the heading is their only link. This difference is in the [question tracker](https://claude.ai/artifact/PkfhWfF6god6bbortkL6kr). <span class="src src-theme">Theme</span>
+That is expected for text link cards. Image link cards are clickable as a whole when the heading is their only link. <span class="src src-theme">Theme</span>
 :::
 
 ::: details The Links panel says to add a link
@@ -429,7 +429,7 @@ Put the link on its own line, with no other words on that line. <span class="src
 :::
 
 ::: details The Links panel asks me to link the heading
-Panels have their main link on the last line, so you can leave the heading unlinked. This message is in the [question tracker](https://claude.ai/artifact/PkfhWfF6god6bbortkL6kr). <span class="src src-theme">Theme</span>
+Panels have their main link on the last line, so you can leave the heading unlinked.  <span class="src src-theme">Theme</span>
 :::
 
 ::: details I cannot find Pattern layout in the settings
