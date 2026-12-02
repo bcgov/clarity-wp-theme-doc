@@ -1,7 +1,8 @@
 ## Where to start {#where-to-start}
-New to Clarity? Start with [About Clarity and this guide](./about.md).<div>
-To find anything in the guide, use Search the guide at the top of the page.
- 
+New to Clarity? Start with [About Clarity and this guide](./about.md).
+<br><br>
+To find anything in the guide, use **Search the guide** at the top of the page.
+ <br>
 <div class="table-wrap"><table class="change ref-table"><thead><tr><th scope="col">If you want to</th><th scope="col">Start with</th></tr></thead><tbody><tr><th scope="row">Learn your way around the editor</th><td><a href="./editor-basics.html">Editor basics</a></td></tr><tr><th scope="row">Make a new page</th><td><a href="./page-parts.html#add-page">Create a page</a>, then <a href="./write-text.html">Write and format text</a></td></tr><tr><th scope="row">Choose a pattern</th><td><a href="#common-patterns">Common patterns</a>, or <a href="#pattern-finder">Find a pattern</a> further down this page</td></tr><tr><th scope="row">Understand a part of a page</th><td><a href="./page-parts.html">Page parts</a></td></tr><tr><th scope="row">Check a page before it goes live</th><td><a href="./keep-patterns-working.html#before-you-publish">Before you publish</a></td></tr><tr><th scope="row">Fix a problem</th><td><a href="./troubleshooting.html">Troubleshooting and help</a></td></tr></tbody></table></div>
 
 # Content patterns
@@ -25,6 +26,7 @@ Start with these. They're in the **Common patterns** category, just below **All*
 ## Pattern categories
  
 <div class="cat-list">
+ 
 - [Cards and panels](./cards-and-panels.md)
   Boxes that group content or lead people to other pages.
   [Outlined text card](./cards-and-panels.md#outlined-text-card) · [Cards: icon links](./cards-and-panels.md#icon-link-cards) · [Link cards](./cards-and-panels.md#link-cards) · [Cards with sublinks](./cards-and-panels.md#sublink-cards) · [Panels: icon links](./cards-and-panels.md#panels)
@@ -58,10 +60,13 @@ Start with these. They're in the **Common patterns** category, just below **All*
 - [Contact and support](./contact-and-support.md)
   A pattern for telling people how to get help.
   [Contact and support](./contact-and-support.md#contact) · [Contact: structured details](./contact-and-support.md#contact-details)
+ 
 </div>
+
 ## Editing content
  
 <div class="cat-list">
+ 
 - [Write and format text](./write-text.md)
   Add headings, paragraphs and lists on their own, without a pattern. Use a pattern when you need a set layout, like cards, steps or a notice.
 - [Select, move and copy](./select-move.md)
@@ -74,10 +79,13 @@ Start with these. They're in the **Common patterns** category, just below **All*
   Find a page and open it to edit. Make quick changes from the Pages list, and retire pages you no longer need.
 - [Save, preview and publish](./save-publish.md)
   Check the page's status before you save. Saving a draft keeps it off the public site. On a published page, saving makes your changes live right away.
+  
 </div>
+
 ## Reference
  
 <div class="cat-list">
+ 
 - [Editor basics](./editor-basics.md)
   The parts of the WordPress editor this guide refers to. Where they sit can vary a little between WordPress versions.
 - [Page parts](./page-parts.md)
@@ -88,19 +96,27 @@ Start with these. They're in the **Common patterns** category, just below **All*
   Headings show how a page is organized. People who use screen readers move around the page by heading, so the levels need to be right.
 - [Icons](./icons.md)
   Every icon you can pick with **Change icon**. Names, groups and search words match the icon picker.
+  
 </div>
+
 ## Help
  
 <div class="cat-list">
+ 
 - [Troubleshooting and help](./troubleshooting.md)
   Fixes for common problems in the editor, and how to get help.
+  
 </div>
+
 ## For developers
  
 <div class="cat-list">
+ 
 - [Maintaining the theme](./developers.md)
   What developers need to know to look after Clarity, beyond what the code shows. Written for theme version 2.15.1.
+  
 </div>
+
 ## Find a pattern {#pattern-finder}
  
 Every pattern in the block inserter, A to Z. The search words find the pattern in the inserter.
