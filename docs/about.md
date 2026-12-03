@@ -1,6 +1,6 @@
 # About Clarity and this guide
 
-Clarity is the WordPress theme for B.C. Public Service information and services. This guide shows content editors how to use it.
+Clarity is a WordPress theme for B.C. Public Service information and services. This guide shows content editors how to use it.
 
 ## What Clarity does {#what-clarity-does}
 
