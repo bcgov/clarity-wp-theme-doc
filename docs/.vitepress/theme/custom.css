@@ -119,3 +119,7 @@
 .VPDoc .ui { font-weight: 700; }
 .VPDoc .questions li { margin-bottom: .6rem; }
 .VPDoc .sources li { margin-bottom: .35rem; }
+/* Remove alternating table row backgrounds */
+.vp-doc tr:nth-child(2n) {
+  background-color: var(--vp-c-bg);
+}
