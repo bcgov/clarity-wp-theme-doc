@@ -20,13 +20,13 @@ To select a whole pattern, or one item in it, see [Select a pattern or its parts
 :::
 
 ::: details Add content before or after a pattern
-1. Select the whole pattern with **Select entire pattern**. See [Select a pattern or its parts](./editor-basics.md#select-a-pattern)
+1. Click any text in the pattern, then select **Select entire pattern** in the toolbar. See [Select a pattern or its parts](./editor-basics.md#select-a-pattern)
 2. Open **Options (⋮)** in the block toolbar
 3. Choose **Add before** or **Add after**
 4. Type your text, or type "/" to choose a block
 :::
 
-If the new content lands inside a card, step or panel, undo it. Then select the whole pattern and try again. List View shows where it went.
+If the new content lands inside a card, step or panel, undo it. Then select the whole pattern and try again. List View shows where it went. If you added a whole pattern there, see [A pattern ended up inside another pattern](./troubleshooting.md#nested-pattern).
 
 ## Move, duplicate or delete a block {#move-blocks}
 
@@ -47,7 +47,7 @@ If the new content lands inside a card, step or panel, undo it. Then select the 
 ## Copy a pattern to another page {#copy-to-page}
 
 ::: details Copy a pattern to another page
-1. Select the whole pattern with **Select entire pattern**
+1. Click any text in the pattern, then select **Select entire pattern** in the toolbar
 2. Open **Options (⋮)** and choose **Copy**
 3. Open the other page
 4. Click an empty paragraph that is not inside another pattern
