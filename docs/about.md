@@ -26,7 +26,7 @@ You look after the content: the words, headings, links and the patterns you choo
 
 ## Where to start {#where-to-start}
 
-<div class="table-wrap"><table class="change ref-table"><thead><tr><th scope="col">If you want to</th><th scope="col">Start with</th></tr></thead><tbody><tr><th scope="row">Learn your way around the editor</th><td><a href="./editor-basics.html">Editor basics</a></td></tr><tr><th scope="row">Make a new page</th><td><a href="./page-parts.html#add-page">Create a page</a>, then <a href="./write-text.html">Write and format text</a></td></tr><tr><th scope="row">Choose a pattern</th><td><a href="./index.html#pattern-finder">Find a pattern</a> on the guide home</td></tr><tr><th scope="row">Understand a part of a page</th><td><a href="./page-parts.html">Page parts</a></td></tr><tr><th scope="row">Check a page before it goes live</th><td><a href="./keep-patterns-working.html#before-you-publish">Before you publish</a></td></tr><tr><th scope="row">Fix a problem</th><td><a href="./troubleshooting.html">Troubleshooting and help</a></td></tr></tbody></table></div>
+<div class="table-wrap"><table class="change ref-table"><thead><tr><th scope="col">If you want to</th><th scope="col">Start with</th></tr></thead><tbody><tr><th scope="row">Learn your way around the editor</th><td><a href="./editor-basics.html">Editor basics</a></td></tr><tr><th scope="row">Make a new page</th><td><a href="./page-parts.html#add-page">Create a page</a>, then <a href="./write-text.html">Write and format text</a></td></tr><tr><th scope="row">Choose a pattern</th><td><a href="./index.html#common-patterns">Common patterns</a>, or <a href="./index.html#pattern-finder">Find a pattern</a> on the guide home</td></tr><tr><th scope="row">Understand a part of a page</th><td><a href="./page-parts.html">Page parts</a></td></tr><tr><th scope="row">Check a page before it goes live</th><td><a href="./keep-patterns-working.html#before-you-publish">Before you publish</a></td></tr><tr><th scope="row">Fix a problem</th><td><a href="./troubleshooting.html">Troubleshooting and help</a></td></tr></tbody></table></div>
 
 ## How to read this guide {#reading-the-guide}
 
@@ -35,7 +35,7 @@ You look after the content: the words, headings, links and the patterns you choo
 - Button and setting names are in bold, like **Component settings**. Labels can vary a little between WordPress versions
 - Each rule comes from the theme, the B.C. Web Style Guide, the B.C. Design System or the guide's own advice. See [Sources](./sources.md)
 - To find anything, use Search the guide at the top of the page
-- The guide is written for Clarity version 2.15.1
+- The guide is written for Clarity version 2.15.10
 
 ## Get help {#about-help}
 

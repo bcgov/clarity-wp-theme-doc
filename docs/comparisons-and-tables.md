@@ -110,10 +110,11 @@ A simple table with a title and column headings. The editor checks it before you
 - Do not merge cells or put a table inside another table <span class="src src-theme">Theme</span>
 - Never put a table in an accordion or a right-hand column box <span class="src src-wsg">Web Style Guide</span>
 - Turn on row headings if the first column names each row <span class="src src-theme">Theme</span>
+- A table you paste from another document becomes a Data table. Check its title and headings <span class="src src-theme">Theme</span>
 
 ### What you can change {#dt-change}
 
-<div class="table-wrap"><table class="change"><thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead><tbody><tr><th scope="row">Title</th><td>Required</td><td>Type in <span class="ui">Table title (required)</span>, above the table <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Row headings</th><td>On or off</td><td><span class="ui">Table headings</span>, then <span class="ui">First column contains row headings</span> <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Rows and columns</th><td>Add or delete</td><td>Select a cell, then <span class="ui">Edit table</span> in the toolbar</td></tr><tr><th scope="row">Cell text</th><td>Any text or numbers</td><td>Click a cell and type</td></tr></tbody></table></div>
+<div class="table-wrap"><table class="change"><thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead><tbody><tr><th scope="row">Title</th><td>Required</td><td>Type in <span class="ui">Table title (required)</span>, above the table <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Row headings</th><td>On or off</td><td><span class="ui">Table headings</span>, then <span class="ui">First column contains row headings</span> <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Rows and columns</th><td>Add or delete</td><td>Select a cell, then <span class="ui">Component settings</span>. Use <span class="ui">Table editing</span> at the top of the Block tab <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Cell text</th><td>Any text or numbers</td><td>Click a cell and type. Press Tab to go to the next cell and Shift+Tab to go back <span class="src src-theme">Theme</span></td></tr></tbody></table></div>
 
 ### How to {#dt-how}
 
@@ -127,8 +128,23 @@ A simple table with a title and column headings. The editor checks it before you
 
 ::: details Add a row or column
 1. Click in a cell next to where you want it
-2. Select **Edit table** in the toolbar
-3. Choose **Insert row before**, **Insert row after**, **Insert column before** or **Insert column after**
+2. Select **Component settings** in the toolbar. **Table editing** opens at the top of the Block tab
+3. To add more than one row, type how many in **Rows to insert**, from 1 to 100
+4. Choose **Insert row before**, **Insert row after**, **Insert column before** or **Insert column after**
+:::
+
+::: details Delete a row or column
+1. Click in a cell in the row or column
+2. Select **Component settings** in the toolbar
+3. Under **Table editing**, choose **Delete row** or **Delete column**. Delete row removes one row at a time
+:::
+
+::: details Paste a table from another document
+1. Copy the table from Word, Excel or a web page
+2. Click an empty line in the page and paste. It becomes a Data table
+3. Type a title in **Table title (required)**
+4. Check the heading row. If the table had no headings, the theme adds an empty heading row. Fill it in
+5. Fix anything the editor lists under Before publishing, like merged cells
 :::
 
 ::: details Set the title
@@ -156,4 +172,16 @@ The editor checks the table. Fix each item it lists, like a missing title or an 
 
 ::: details I cannot turn off the heading row
 That is expected. Data tables need one row of column headings. <span class="src src-theme">Theme</span>
+:::
+
+::: details I cannot delete the heading row or the last column
+That is expected. A Data table always keeps its heading row and at least one column. <span class="src src-theme">Theme</span>
+:::
+
+::: details Table editing is missing, or the table has no checks
+Older tables, and tables copied from other WordPress blocks, may use the standard WordPress table. Select the table, then under **Table headings**, select **Use Data table checks**. <span class="src src-theme">Theme</span>
+:::
+
+::: details Table editing buttons are greyed out
+The buttons need even rows and no merged cells. Fix those first, or use the table toolbar instead. <span class="src src-theme">Theme</span>
 :::

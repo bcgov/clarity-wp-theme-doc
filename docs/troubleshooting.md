@@ -18,8 +18,8 @@ WordPress shows a message when another editor has the page open. Contact them be
 Selecting **Take over** stops their editing, and they may lose unsaved work.
 :::
 
-::: details I don't know how to use or edit a pattern
-This guide walks you through how to edit each pattern. [**Find the pattern instructions**](./index.md#pattern-finder) to learn what you can modify on a pattern, and how to make those changes.
+::: details I do not know how to use or edit a pattern
+This guide walks you through how to edit each pattern. **[Find the pattern instructions](./index.md#pattern-finder)** to learn what you can modify on a pattern, and how to make those changes.
 :::
 
 ::: details New content landed inside a card or panel

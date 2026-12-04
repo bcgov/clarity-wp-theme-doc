@@ -64,3 +64,5 @@ This works for plain headings, paragraphs and lists. To change how a pattern is 
 :::
 
 Pasting this way leaves out the fonts, colours and spacing from the other document. The theme's styles apply instead. <span class="src src-theme">Theme</span> Long pasted text may need to be split into separate paragraphs.
+
+A table you paste becomes a [Data table](./comparisons-and-tables.md#data-table). See [Data table](./comparisons-and-tables.md#data-table). <span class="src src-theme">Theme</span>
