@@ -33,6 +33,28 @@ body { margin: 0; background: var(--wp--preset--color--white); color: var(--wp--
 :root :where(a:hover) { color: var(--wp--preset--color--primary); }
 :root :where(p) { font-size: var(--wp--preset--font-size--large); }
 :root :where(ul, ol) { font-size: var(--wp--preset--font-size--large); }
+.has-primary-color { color: var(--wp--preset--color--primary) !important; }
+.has-primary-background-color { background-color: var(--wp--preset--color--primary) !important; }
+.has-gold-color { color: var(--wp--preset--color--gold) !important; }
+.has-gold-background-color { background-color: var(--wp--preset--color--gold) !important; }
+.has-white-color { color: var(--wp--preset--color--white) !important; }
+.has-white-background-color { background-color: var(--wp--preset--color--white) !important; }
+.has-body-text-color { color: var(--wp--preset--color--body-text) !important; }
+.has-body-text-background-color { background-color: var(--wp--preset--color--body-text) !important; }
+.has-link-color { color: var(--wp--preset--color--link) !important; }
+.has-link-background-color { background-color: var(--wp--preset--color--link) !important; }
+.has-muted-color { color: var(--wp--preset--color--muted) !important; }
+.has-muted-background-color { background-color: var(--wp--preset--color--muted) !important; }
+.has-pale-blue-color { color: var(--wp--preset--color--pale-blue) !important; }
+.has-pale-blue-background-color { background-color: var(--wp--preset--color--pale-blue) !important; }
+.has-border-color { color: var(--wp--preset--color--border) !important; }
+.has-border-background-color { background-color: var(--wp--preset--color--border) !important; }
+.has-small-font-size { font-size: var(--wp--preset--font-size--small) !important; }
+.has-medium-font-size { font-size: var(--wp--preset--font-size--medium) !important; }
+.has-large-font-size { font-size: var(--wp--preset--font-size--large) !important; }
+.has-heading-three-font-size { font-size: var(--wp--preset--font-size--heading-three) !important; }
+.has-heading-two-font-size { font-size: var(--wp--preset--font-size--heading-two) !important; }
+.has-heading-one-font-size { font-size: var(--wp--preset--font-size--heading-one) !important; }
 .wp-block-group { box-sizing: border-box; }
 .wp-block-buttons { display: flex; flex-wrap: wrap; gap: .5em; }
 .wp-element-button { display: inline-block; text-decoration: none; cursor: pointer; background: var(--wp--preset--color--primary); color: var(--wp--preset--color--white); border-radius: 4px; padding: .75rem 1.5rem; font-family: inherit; font-weight: 700; font-size: 1rem; line-height: 1.5; }
