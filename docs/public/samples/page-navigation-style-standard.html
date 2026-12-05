@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Standard cards</title>
+<link rel="stylesheet" href="../theme/css/fonts.css">
+<link rel="stylesheet" href="../theme/css/wp-global.css">
+<link rel="stylesheet" href="../theme/css/design-tokens.css">
+<link rel="stylesheet" href="../theme/css/theme.css">
+<link rel="stylesheet" href="../theme/css/page-templates.css">
+<link rel="stylesheet" href="../theme/css/components.css">
+<link rel="stylesheet" href="../theme/css/audience-tabs.css">
+<link rel="stylesheet" href="../theme/css/banners.css">
+<link rel="stylesheet" href="../theme/css/page-framework.css">
+<link rel="stylesheet" href="../theme/css/pattern-components.css">
+<link rel="stylesheet" href="../theme/css/reading-navigation.css">
+<link rel="stylesheet" href="../theme/css/refinements.css">
+<link rel="stylesheet" href="../theme/css/page-layouts.css">
+<style>
+body { margin: 0; padding: 1.25rem 0 0; background: #fff; }
+.wp-site-blocks { min-height: 0 !important; }
+/* Added by the guide, not the theme: numbered outlines and a stand-in for the feedback plugin */
+[data-part] { position: relative; outline: 2px dashed #b3261e; outline-offset: 3px; }
+[data-part]::before { content: attr(data-part); position: absolute; z-index: 60; top: -.85rem; left: -.85rem; width: 1.6rem; height: 1.6rem; border-radius: 50%; background: #b3261e; color: #fff; font: 700 .9rem/1.6rem "BC Sans", sans-serif; text-align: center; }
+.guide-standin { border: 1px dashed #9c9c9c; background: #f3f2f1; padding: 1.25rem; margin: 1.5rem 0; font-size: 1rem; color: #313132; }
+</style>
+</head><body>
+<div class="wp-site-blocks">
+<main id="main-content" class="wp-block-group alignfull bc-template bc-layout-consistent bc-template-topic"><div class="wp-block-group bc-page-shell"><div class="wp-block-group bc-reading-layout bc-navigation-reading-layout"><aside class="wp-block-group bc-reading-rail"></aside><div class="wp-block-group bc-reading-body"><div class="wp-block-bcgov-clarity-child-page-cards bc-child-page-cards bc-navigation-cards-frame bc-navigation-style-standard"><div class="bc-navigation-cards"><section class="bc-topic-card bc-navigation-card" aria-labelledby="cp1"><div class="bc-topic-card-summary"><div class="bc-topic-card-copy"><h2 id="cp1"><a class="bc-auto-topic-heading" href="#"><span>Starting a business</span><svg viewBox="0 0 512 512" width="20" height="20" fill="currentColor" stroke="none" overflow="visible" aria-hidden="true" focusable="false" data-fa-icon="arrow-right"><path d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></h2><p class="bc-topic-card-excerpt">Plan, register and get the permits you need.</p></div></div><ul class="bc-grandchild-links"><li><a href="#">Choose a business structure</a></li><li><a href="#">Apply for a business permit</a></li></ul></section><section class="bc-topic-card bc-navigation-card" aria-labelledby="cp2"><div class="bc-topic-card-summary"><div class="bc-topic-card-copy"><h2 id="cp2"><a class="bc-auto-topic-heading" href="#"><span>Hiring employees</span><svg viewBox="0 0 512 512" width="20" height="20" fill="currentColor" stroke="none" overflow="visible" aria-hidden="true" focusable="false" data-fa-icon="arrow-right"><path d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></h2><p class="bc-topic-card-excerpt">Find, hire and pay the people you need.</p></div></div><ul class="bc-grandchild-links"><li><a href="#">Hire your first employee</a></li><li><a href="#">Set up payroll</a></li></ul></section><section class="bc-topic-card bc-navigation-card" aria-labelledby="cp3"><div class="bc-topic-card-summary"><div class="bc-topic-card-copy"><h2 id="cp3"><a class="bc-auto-topic-heading" href="#"><span>Taxes</span><svg viewBox="0 0 512 512" width="20" height="20" fill="currentColor" stroke="none" overflow="visible" aria-hidden="true" focusable="false" data-fa-icon="arrow-right"><path d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></h2><p class="bc-topic-card-excerpt">Register for, file and pay business taxes.</p></div></div></section></div></div></div></div></div></main>
+</div>
+<script src="../theme/js/components.js"></script>
+<script src="../theme/js/page-navigation.js"></script>
+<script src="../theme/js/reading-navigation.js"></script>
+<script>
+(function () {
+  document.addEventListener('click', function (e) { var a = e.target.closest('a[href^="#"]'); if (a) e.preventDefault(); });
+  function send() { parent.postMessage({ clarityHeight: Math.ceil(document.querySelector('.wp-site-blocks').getBoundingClientRect().height + 20), id: location.pathname }, '*'); }
+  new ResizeObserver(send).observe(document.body);
+  window.addEventListener('load', send);
+  window.addEventListener('message', function (e) { if (e.data === 'clarityMeasure') send(); });
+})();
+</script>
+</body></html>
