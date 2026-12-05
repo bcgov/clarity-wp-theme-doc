@@ -64,12 +64,6 @@ For links, see [Add a link](./links-anchors.md#add-a-link). The steps are the sa
 3. Select **Options** (⋮) beside it, then **Delete**
 :::
 
-### Fixes {#bs-fixes}
-
-::: details The list shows empty boxes, not bullets
-The pattern was added before the theme switched to bullets. Remove it and add it again, or leave it. The boxes are only a visual style and cannot be ticked. <span class="src src-theme">Theme</span>
-:::
-
 ## Checklist: with icon {#icon-checklist}
 
 Items with an icon, heading, short intro and a two-column checklist.
