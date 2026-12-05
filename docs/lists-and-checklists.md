@@ -28,7 +28,7 @@ A boxed list of things people need before they start a task, with an icon.
 - Put it before the task or form it supports <span class="src src-rec">Recommendation</span>
 - Start each item with the thing people need, not a verb <span class="src src-rec">Recommendation</span>
 - Keep the list to what everyone needs. Put rare cases in regular text <span class="src src-rec">Recommendation</span>
-- Keep the H2 "Before you start" or change it to fit your page <span class="src src-theme">Theme</span>
+- Type a section heading that fits your page, like "Before you start." If the box sits inside a section that already has a heading, delete the empty one <span class="src src-rec">Recommendation</span>
 
 ### What you can change {#bs-change}
 
@@ -41,7 +41,7 @@ A boxed list of things people need before they start a task, with an icon.
 2. Select the **Patterns** tab
 3. Choose **Lists and checklists**, or search for "checklist"
 4. Select **Checklist: before you start**
-5. Replace the placeholder text
+5. Type in each empty field. The grey prompt says what goes there
 :::
 
 ::: details Add an item
@@ -95,7 +95,7 @@ Items with an icon, heading, short intro and a two-column checklist.
 
 ### What you can change {#ic-change}
 
-<div class="table-wrap"><table class="change"><thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead><tbody><tr><th scope="row">Items</th><td>Add, duplicate, move or remove</td><td><span class="ui">Add checklist</span>, or <span class="ui">Item actions</span> in the toolbar <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Icons</th><td>Any <a href="./icons.html">theme icon</a></td><td>Select an icon, then <span class="ui">Change icon</span> in the toolbar <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Checklist</th><td>Any number of items</td><td>Press Enter at the end of an item to add one</td></tr><tr><th scope="row">Heading level</th><td>Depends on where the pattern sits</td><td>See <a href="./heading-levels.html">Heading levels</a></td></tr></tbody></table></div>
+<div class="table-wrap"><table class="change"><thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead><tbody><tr><th scope="row">Items</th><td>Add, duplicate, move or remove</td><td><span class="ui">Add checklist</span> and the buttons beside it <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Icons</th><td>Any <a href="./icons.html">theme icon</a></td><td>Select an icon, then <span class="ui">Change icon</span> in the toolbar <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Checklist</th><td>Any number of items</td><td>Press Enter at the end of an item to add one</td></tr><tr><th scope="row">Heading level</th><td>Depends on where the pattern sits</td><td>See <a href="./heading-levels.html">Heading levels</a></td></tr></tbody></table></div>
 
 ### How to {#ic-how}
 
@@ -104,7 +104,7 @@ Items with an icon, heading, short intro and a two-column checklist.
 2. Select the **Patterns** tab
 3. Choose **Lists and checklists**, or search for "checklist"
 4. Select **Checklist: with icon**
-5. Replace the placeholder text
+5. Type in each empty field. The grey prompt says what goes there
 :::
 
 ::: details Add an item
@@ -114,10 +114,12 @@ Items with an icon, heading, short intro and a two-column checklist.
 :::
 
 ::: details Move, duplicate or remove an item
-1. Select the item's heading or text, then **Select parent block** in the toolbar until the whole item is selected
-2. Select **Item actions** in the toolbar. It shows only when the whole item is selected
-3. Choose **Move up**, **Move down**, **Duplicate** or **Remove…**
+1. Click any text or image in the item
+2. Below the last item, beside **Add checklist**, buttons for that item appear. A label like "Item 2 of 4" shows which one they change
+3. Select **Move up**, **Move down**, **Duplicate** or **Remove…**
 4. If you chose to remove it, select **Remove item** to confirm
+
+The same buttons are in **Item actions** in the block toolbar. It shows while you work in the item.
 :::
 
 ::: details Change an icon
@@ -163,7 +165,7 @@ A section heading and intro, with named bulleted lists side by side.
 
 ### What you can change {#lcol-change}
 
-<div class="table-wrap"><table class="change"><thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead><tbody><tr><th scope="row">Columns</th><td>Two, three or fit available space</td><td><span class="ui">Pattern layout</span> in the block settings <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Separators</th><td>On or off</td><td><span class="ui">Pattern layout</span> in the block settings <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Lists</th><td>Add, duplicate, move or remove</td><td><span class="ui">Add column</span>, or <span class="ui">Item actions</span> in the toolbar <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Section heading and intro</th><td>Keep or delete</td><td>Select them and delete</td></tr></tbody></table></div>
+<div class="table-wrap"><table class="change"><thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead><tbody><tr><th scope="row">Columns</th><td>Two, three or fit available space</td><td><span class="ui">Pattern layout</span> in the block settings <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Separators</th><td>On or off</td><td><span class="ui">Pattern layout</span> in the block settings <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Lists</th><td>Add, duplicate, move or remove</td><td><span class="ui">Add column</span> and the buttons beside it <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Section heading and intro</th><td>Keep or delete</td><td>Select them and delete</td></tr></tbody></table></div>
 
 ### How to {#lcol-how}
 
@@ -172,7 +174,7 @@ A section heading and intro, with named bulleted lists side by side.
 2. Select the **Patterns** tab
 3. Choose **Lists and checklists**, or search for "lists"
 4. Select **Lists: columns**
-5. Replace the placeholder text
+5. Type in each empty field. The grey prompt says what goes there
 :::
 
 ::: details Change the number of columns
@@ -187,10 +189,12 @@ A section heading and intro, with named bulleted lists side by side.
 :::
 
 ::: details Move, duplicate or remove a list
-1. Select the list's heading or text, then **Select parent block** in the toolbar until the whole list is selected
-2. Select **Item actions** in the toolbar. It shows only when the whole list is selected
-3. Choose **Move up**, **Move down**, **Duplicate** or **Remove…**
+1. Click any text or image in the list
+2. Below the last list, beside **Add column**, buttons for that list appear. A label like "Column 2 of 4" shows which one they change
+3. Select **Move up**, **Move down**, **Duplicate column** or **Remove column…**
 4. If you chose to remove it, select **Remove item** to confirm
+
+The same buttons are in **Item actions** in the block toolbar. It shows while you work in the list.
 :::
 
 ::: details Remove the whole pattern

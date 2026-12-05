@@ -15,16 +15,17 @@ Patterns depend on their structure. A small change in the wrong place can break 
 - Drag an item out of its pattern or into another one <span class="src src-theme">Theme</span>
 - Change colours, fonts or spacing on pattern parts. Your styles override the theme's <span class="src src-theme">Theme</span>
 - Pick a heading level to change its size. See [Heading levels](./heading-levels.md) <span class="src src-wsg">Web Style Guide</span>
-- Publish with placeholder text, images or empty links <span class="src src-theme">Theme</span>
+- Publish with empty fields, placeholder images or empty links <span class="src src-theme">Theme</span>
 :::
 
 ## Before you publish {#before-you-publish}
 
 - The page title, Short introduction and location are right
 - Written for and Applies to terms are right
-- All placeholder text is replaced, including in copied content
+- No empty fields remain, including in copied content
 - Every card, tile, row and task link goes somewhere
 - Placeholder images are replaced, with alternative text where the image adds meaning
+- No [red exclamation marks](./editor-basics.md#editing-suggestions) are left in the editor
 - Heading levels follow the page structure. Check them in the [Outline](./heading-levels.md#check-heading-order)
 - There is no more than one [callout](./notices-and-callouts.md#callout) or [notice](./notices-and-callouts.md#notice) on a screen
 - Notices have a plan for when they come down
@@ -58,5 +59,5 @@ You have a heading or paragraph selected. Select **Component settings** in the t
 :::
 
 ::: details An item will not move where I want it
-Use **Item actions** in the toolbar, or the **Move up** and **Move down** buttons at the bottom of the item. Each pattern's How to section says which. Items cannot move between patterns. <span class="src src-theme">Theme</span>
+Use the pattern's own **Move up** and **Move down** buttons. For cards, tiles, rows and columns, they show beside the Add button below the last item. For steps, tabs, accordion panels and sections, they show at the bottom of each item. Each pattern's How to section says which. Items cannot move between patterns. <span class="src src-theme">Theme</span>
 :::

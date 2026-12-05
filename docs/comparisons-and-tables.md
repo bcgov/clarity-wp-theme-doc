@@ -31,7 +31,7 @@ Cards side by side, each describing an option. Starts with two. Show or hide ico
 
 ### What you can change {#cc-change}
 
-<div class="table-wrap"><table class="change"><thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead><tbody><tr><th scope="row">Icons</th><td>Show or hide, for all cards at once</td><td>Select the comparison group, not a card. Then <span class="ui">Pattern layout</span> and <span class="ui">Show icons</span> <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Header colour</th><td>Blue, green, red, yellow or grey, for each card</td><td>Select the card, then <span class="ui">Pattern layout</span> and <span class="ui">Header colour</span> <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Cards</th><td>Add, duplicate, move or remove</td><td><span class="ui">Add card</span>, or <span class="ui">Item actions</span> in the toolbar <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Card content</th><td>Paragraphs, subheadings, lists</td><td>Type in each card</td></tr></tbody></table></div>
+<div class="table-wrap"><table class="change"><thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead><tbody><tr><th scope="row">Icons</th><td>Show or hide, for all cards at once</td><td>Select the comparison group, not a card. Then <span class="ui">Pattern layout</span> and <span class="ui">Show icons</span> <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Header colour</th><td>Blue, green, red, yellow or grey, for each card</td><td>Select the card, then <span class="ui">Pattern layout</span> and <span class="ui">Header colour</span> <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Cards</th><td>Add, duplicate, move or remove</td><td><span class="ui">Add card</span> and the buttons beside it <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Card content</th><td>Paragraphs, subheadings, lists</td><td>Type in each card</td></tr></tbody></table></div>
 
 ### How to {#cc-how}
 
@@ -40,7 +40,7 @@ Cards side by side, each describing an option. Starts with two. Show or hide ico
 2. Select the **Patterns** tab
 3. Choose **Comparisons and tables**, or search for "comparison"
 4. Select **Comparison cards**
-5. Replace the placeholder text
+5. Type in each empty field. The grey prompt says what goes there
 :::
 
 ::: details Show or hide icons
@@ -62,10 +62,12 @@ Cards side by side, each describing an option. Starts with two. Show or hide ico
 :::
 
 ::: details Move, duplicate or remove a card
-1. Select the card's heading or text, then **Select parent block** in the toolbar until the whole card is selected
-2. Select **Item actions** in the toolbar. It shows only when the whole card is selected
-3. Choose **Move up**, **Move down**, **Duplicate** or **Remove…**
+1. Click any text or image in the card
+2. Below the last card, beside **Add card**, buttons for that card appear. A label like "Card 2 of 4" shows which one they change
+3. Select **Move up**, **Move down**, **Duplicate card** or **Remove card…**
 4. If you chose to remove it, select **Remove item** to confirm
+
+The same buttons are in **Item actions** in the block toolbar. It shows while you work in the card.
 :::
 
 For headings, see [Add a heading](./write-text.md#add-a-heading). The steps are the same as anywhere else.
@@ -106,6 +108,7 @@ A simple table with a title and column headings. The editor checks it before you
 ### Rules {#dt-rules}
 
 - Give the table a title that says what it shows <span class="src src-theme">Theme</span>
+- The pattern is only the table, with no section heading. If it starts a new section, add a heading above it <span class="src src-theme">Theme</span> <span class="src src-rec">Recommendation</span>
 - Use one row of column headings <span class="src src-theme">Theme</span>
 - Do not merge cells or put a table inside another table <span class="src src-theme">Theme</span>
 - Never put a table in an accordion or a right-hand column box <span class="src src-wsg">Web Style Guide</span>
@@ -123,7 +126,7 @@ A simple table with a title and column headings. The editor checks it before you
 2. Select the **Patterns** tab
 3. Choose **Comparisons and tables**, or search for "table"
 4. Select **Data table**
-5. Replace the placeholder text
+5. Type in each empty field. The grey prompt says what goes there
 :::
 
 ::: details Add a row or column

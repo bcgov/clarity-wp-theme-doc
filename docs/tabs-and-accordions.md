@@ -27,6 +27,7 @@ Panels that open and close. A group adds Expand all and Collapse all.
 
 - Write each panel title so people know if it applies to them <span class="src src-rec">Recommendation</span>
 - Use a group when you have 2 or more panels, so people get Expand all <span class="src src-rec">Recommendation</span>
+- The group has no heading. If it starts a new section, add a heading above it <span class="src src-theme">Theme</span> <span class="src src-rec">Recommendation</span>
 - Do not put H2 headings inside a panel. Page contents lists skip headings in panels <span class="src src-theme">Theme</span>
 - Never put an accordion in a right-hand column box <span class="src src-wsg">Web Style Guide</span>
 
@@ -41,7 +42,7 @@ Panels that open and close. A group adds Expand all and Collapse all.
 2. Select the **Patterns** tab
 3. Choose **Tabs and accordions**, or search for "accordion"
 4. Select **Accordion: group** or **Accordion: single panel**
-5. Replace the placeholder text
+5. Type in each empty field. The grey prompt says what goes there
 :::
 
 ::: details Add a panel
@@ -111,7 +112,7 @@ Tabs that show different content for each group of people. Choose underlined or 
 2. Select the **Patterns** tab
 3. Choose **Tabs and accordions**, or search for "tabs"
 4. Select **Audience tabs**
-5. Replace the placeholder text
+5. Type in each empty field. The grey prompt says what goes there
 :::
 
 ::: details Switch between underlined and framed tabs
@@ -184,7 +185,7 @@ Tabs of image link cards. Each tab is a category of resources.
 
 ### What you can change {#rt-change}
 
-<div class="table-wrap"><table class="change"><thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead><tbody><tr><th scope="row">Tabs</th><td>Add, move or remove</td><td><span class="ui">Add tab</span>, or the buttons at the bottom of each tab's content <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Tab name</th><td>Any short text</td><td>Edit the group heading</td></tr><tr><th scope="row">Tab name heading</th><td>H2 to H6</td><td>Select the group, then <span class="ui">Heading level</span> in the block settings <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Cards</th><td>Add, duplicate, move or remove</td><td><span class="ui">Add card</span>, or <span class="ui">Item actions</span> in the toolbar <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Tab group label</th><td>Any short text</td><td><span class="ui">Resource tabs</span> in the block settings <span class="src src-theme">Theme</span></td></tr></tbody></table></div>
+<div class="table-wrap"><table class="change"><thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead><tbody><tr><th scope="row">Tabs</th><td>Add, move or remove</td><td><span class="ui">Add tab</span>, or the buttons at the bottom of each tab's content <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Tab name</th><td>Any short text</td><td>Edit the group heading</td></tr><tr><th scope="row">Tab name heading</th><td>H2 to H6</td><td>Select the group, then <span class="ui">Heading level</span> in the block settings <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Cards</th><td>Add, duplicate, move or remove</td><td><span class="ui">Add card</span> and the buttons beside it <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Tab group label</th><td>Any short text</td><td><span class="ui">Resource tabs</span> in the block settings <span class="src src-theme">Theme</span></td></tr></tbody></table></div>
 
 ### How to {#rt-how}
 
@@ -193,7 +194,7 @@ Tabs of image link cards. Each tab is a category of resources.
 2. Select the **Patterns** tab
 3. Choose **Tabs and accordions**, or search for "tabs"
 4. Select **Tabs: resource cards**
-5. Replace the placeholder text
+5. Type in each empty field. The grey prompt says what goes there
 :::
 
 ::: details Add a tab
@@ -239,7 +240,7 @@ Turn an accordion, tabs or icon summaries into one of the others without retypin
 ### Rules {#sl-rules}
 
 - Works on [Accordion: group](#accordions), [Audience tabs](#audience-tabs), [Tabs: resource cards](#resource-tabs) and [Icon summaries](./text-and-columns.md#icon-summaries) <span class="src src-theme">Theme</span>
-- Your text, links, icons and order stay. The pattern's heading and intro stay above the sections <span class="src src-theme">Theme</span>
+- Your text, links, icons and order stay. If the pattern has a heading and intro, they stay above the sections <span class="src src-theme">Theme</span>
 - Tabs made this way use the [Tabs: resource cards](#resource-tabs) look <span class="src src-theme">Theme</span>
 - Choose the layout by what readers need, not by how it looks. See [Which one?](./tabs-and-accordions.md) <span class="src src-rec">Recommendation</span>
 

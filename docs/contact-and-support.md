@@ -1,7 +1,3 @@
----
-title: "Contact and support"
----
-
 # Contact and support
 
 A pattern for telling people how to get help.
@@ -43,7 +39,7 @@ A pale blue box with an icon, heading and contact details.
 2. Select the **Patterns** tab
 3. Choose **Contact and support**, or search for "contact"
 4. Select **Contact and support**
-5. Replace the placeholder text
+5. Type in each empty field. The grey prompt says what goes there
 :::
 
 ::: details Link a phone number
@@ -78,7 +74,7 @@ Select the icon, then **Change icon**. Pick Phone, Contact (email) or Chat / fee
 
 ## Contact: structured details {#contact-details}
 
-A contact box with a separate, labelled line for email, phone, address and hours.
+A contact box with a separate line for each way to reach the team, like email, phone, address and hours.
 
 <div class="variants"> <figure class="sample" data-slug="contact-details"><div class="sample-frame"><div class="sample-bar"><span class="sample-tag">Sample</span><span class="sample-label">Contact: structured details</span><span aria-label="Preview width for Contact: structured details" class="sample-views" role="group"><button aria-pressed="true" class="view-btn" data-width="" type="button">Desktop</button><button aria-pressed="false" class="view-btn" data-width="375" type="button">Mobile</button></span></div><div class="sample-stage"><iframe loading="lazy" src="samples/contact-details-1.html" title="Sample: Contact: structured details"></iframe></div></div></figure> </div>
 
@@ -96,14 +92,14 @@ A contact box with a separate, labelled line for email, phone, address and hours
 ### Rules {#cd-rules}
 
 - Keep only the ways people can really use. Remove the rest <span class="src src-rec">Recommendation</span>
-- Keep each line's label, like Email or Phone. The icons are decorative <span class="src src-theme">Theme</span>
+- Start each line with a label, like Email or Phone. The icons are decorative, so the label says what the line is <span class="src src-theme">Theme</span> <span class="src src-rec">Recommendation</span>
 - When you change an email or phone number, change the link too <span class="src src-theme">Theme</span>
 - Link phone numbers so people can call with one tap <span class="src src-wsg">Web Style Guide</span>
 - Use a generic email address, and use the address itself as the link text <span class="src src-wsg">Web Style Guide</span>
 
 ### What you can change {#cd-change}
 
-<div class="table-wrap"><table class="change"><thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead><tbody><tr><th scope="row">Heading and introduction</th><td>Any text</td><td>Type over the placeholder</td></tr><tr><th scope="row">Contact lines</th><td>Email, Phone, Address and Hours to start</td><td>Edit, remove or duplicate a line</td></tr><tr><th scope="row">Icons</th><td>Any <a href="./icons.html">theme icon</a></td><td>Select the icon, then <span class="ui">Change icon</span> in the toolbar <span class="src src-theme">Theme</span></td></tr></tbody></table></div>
+<div class="table-wrap"><table class="change"><thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead><tbody><tr><th scope="row">Heading and introduction</th><td>Any text</td><td>Type in the empty fields</td></tr><tr><th scope="row">Contact lines</th><td>Email, Phone, Address and Hours to start, each empty with a prompt</td><td><span class="ui">Add contact method</span> and the buttons beside it <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Icons</th><td>Any <a href="./icons.html">theme icon</a></td><td>Select the icon, then <span class="ui">Change icon</span> in the toolbar <span class="src src-theme">Theme</span></td></tr></tbody></table></div>
 
 ### How to {#cd-how}
 
@@ -112,23 +108,36 @@ A contact box with a separate, labelled line for email, phone, address and hours
 2. Select the **Patterns** tab
 3. Choose **Contact and support**, or search for "contact"
 4. Select **Contact: structured details**
-5. Replace the placeholder text
+5. Type in each empty field. The grey prompt says what goes there
 :::
 
-::: details Change the email or phone number
-1. Select the email address or phone number and type the new one
-2. Keep it selected, then select **Link** in the toolbar
-3. Change the link to match. Use mailto: before an email address, or tel: before a phone number with no spaces
+::: details Fill in a contact line
+1. Click the empty line. Its prompt says what goes there, like "Email address"
+2. Type the label, like Email. Press Shift+Enter to start a new line in the same paragraph
+3. Type the details, like the email address
+4. Delete any line you do not need. See "Move, duplicate or remove a contact line" below
 :::
 
-::: details Remove a contact line
-1. Click the line's label, then **Select parent block** until the whole line is outlined
-2. Select **Options** (⋮) in the toolbar, then **Delete**
+::: details Link an email address or phone number
+1. Select the email address or phone number
+2. Select **Link** in the toolbar
+3. Type mailto: before an email address, or tel: before a phone number with no spaces, like tel:18005550100. Press Enter
+4. If you change the text later, change the link too
 :::
 
-::: details Add another contact line
-1. Select a whole line, as above, then **Options** (⋮) and **Duplicate**
-2. Change the label, details and link. Change the icon to match
+::: details Add a contact line
+1. Select the pattern
+2. Select **Add contact method** below the last line
+3. Type the label and details, add the link, and change the icon to match. See "Fill in a contact line" above
+:::
+
+::: details Move, duplicate or remove a contact line
+1. Click any text or image in the line
+2. Below the last line, beside **Add contact method**, buttons for that line appear. A label like "Item 2 of 4" shows which one they change
+3. Select **Move up**, **Move down**, **Duplicate** or **Remove…**
+4. If you chose to remove it, select **Remove item** to confirm
+
+The same buttons are in **Item actions** in the block toolbar. It shows while you work in the line.
 :::
 
 ::: details Remove the whole pattern

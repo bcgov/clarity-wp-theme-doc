@@ -1,7 +1,3 @@
----
-title: "News and events"
----
-
 # News and events
 
 Patterns for dated content that changes over time.
@@ -44,7 +40,7 @@ One linked update with a short description. Choose an icon, a photo, a solid col
 2. Select the **Patterns** tab
 3. Choose **News and events**, or search for "update"
 4. Select **Featured update**
-5. Replace the placeholder text
+5. Type in each empty field. The grey prompt says what goes there
 :::
 
 ::: details Add the link
@@ -126,7 +122,7 @@ Event sessions grouped under dates. Add dates and sessions with buttons.
 2. Select the **Patterns** tab
 3. Choose **News and events**, or search for "event"
 4. Select **Event agenda**
-5. Replace the placeholder text
+5. Type in each empty field. The grey prompt says what goes there
 :::
 
 ::: details Add a date

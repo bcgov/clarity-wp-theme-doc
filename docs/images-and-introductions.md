@@ -41,7 +41,7 @@ A pale blue panel with an image beside a heading and short text.
 2. Select the **Patterns** tab
 3. Choose **Images and introductions**, or search for "introduction"
 4. Select **Introduction: image and text**
-5. Replace the placeholder text
+5. Type in each empty field. The grey prompt says what goes there
 :::
 
 ::: details Switch between one image and overlapping images
@@ -102,7 +102,7 @@ A heading and short intro on the left, with more detail and an optional button o
 2. Select the **Patterns** tab
 3. Choose **Images and introductions**, or search for "introduction"
 4. Select **Introduction: split text**
-5. Replace the placeholder text
+5. Type in each empty field. The grey prompt says what goes there
 :::
 
 ::: details Change the button

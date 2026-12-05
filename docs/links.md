@@ -29,10 +29,11 @@ A boxed list of links, each with a small icon. Show one or two columns.
 - For files, add the file type and size with no space: (PDF, 94KB) <span class="src src-wsg">Web Style Guide</span>
 - Use the external link icon for other websites, and say so in the link text <span class="src src-wsg">Web Style Guide</span> <span class="src src-theme">Theme</span>
 - Use the document icon for files and the arrow for pages on this site <span class="src src-theme">Theme</span> <span class="src src-rec">Recommendation</span>
+- For a link only some people can open, say who in the link text <span class="src src-theme">Theme</span>
 
 ### What you can change {#lk-change}
 
-<div class="table-wrap"><table class="change"><thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead><tbody><tr><th scope="row">Columns</th><td>One or two</td><td><span class="ui">Pattern layout</span> in the block settings <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Links</th><td>Add, duplicate, move or remove</td><td><span class="ui">Add link</span>, or <span class="ui">Item actions</span> in the toolbar <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Icons</th><td>Any <a href="./icons.html">theme icon</a></td><td>Select an icon, then <span class="ui">Change icon</span> in the toolbar <span class="src src-theme">Theme</span></td></tr></tbody></table></div>
+<div class="table-wrap"><table class="change"><thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead><tbody><tr><th scope="row">Columns</th><td>One or two</td><td><span class="ui">Pattern layout</span> in the block settings <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Links</th><td>Add, duplicate, move or remove</td><td><span class="ui">Add link</span> and the buttons beside it <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Icons</th><td>Any <a href="./icons.html">theme icon</a></td><td>Select an icon, then <span class="ui">Change icon</span> in the toolbar <span class="src src-theme">Theme</span></td></tr></tbody></table></div>
 
 ### How to {#lk-how}
 
@@ -41,7 +42,14 @@ A boxed list of links, each with a small icon. Show one or two columns.
 2. Select the **Patterns** tab
 3. Choose **Links**, or search for "links"
 4. Select **Links: compact list**
-5. Replace the placeholder text
+5. Type in each empty field. The grey prompt says what goes there
+:::
+
+::: details Fill in the starting rows
+1. The pattern starts with 4 rows: a page on this site, another website, a link only some people can open, and a document
+2. Type the link text where each prompt says. Document prompts ask for the file type and size, like (PDF, 1.2MB)
+3. Add the real link to each row
+4. Remove any row you do not need. See "Move, duplicate or remove a link" below
 :::
 
 ::: details Link an item
@@ -62,10 +70,12 @@ A boxed list of links, each with a small icon. Show one or two columns.
 :::
 
 ::: details Move, duplicate or remove a link
-1. Select the link's heading or text, then **Select parent block** in the toolbar until the whole link is selected
-2. Select **Item actions** in the toolbar. It shows only when the whole link is selected
-3. Choose **Move up**, **Move down**, **Duplicate** or **Remove…**
+1. Click any text or image in the link
+2. Below the last link, beside **Add link**, buttons for that link appear. A label like "Item 2 of 4" shows which one they change
+3. Select **Move up**, **Move down**, **Duplicate** or **Remove…**
 4. If you chose to remove it, select **Remove item** to confirm
+
+The same buttons are in **Item actions** in the block toolbar. It shows while you work in the link.
 :::
 
 ::: details Remove the whole pattern
@@ -106,7 +116,7 @@ Full-width rows, each with an icon, a heading link and a short description.
 
 ### What you can change {#lr-change}
 
-<div class="table-wrap"><table class="change"><thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead><tbody><tr><th scope="row">Rows</th><td>Add, duplicate, move or remove</td><td><span class="ui">Add link</span>, or <span class="ui">Item actions</span> in the toolbar <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Icons</th><td>Any <a href="./icons.html">theme icon</a></td><td>Select an icon, then <span class="ui">Change icon</span> in the toolbar <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Heading link</th><td>Any page</td><td>Select the heading text, then add a link</td></tr></tbody></table></div>
+<div class="table-wrap"><table class="change"><thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead><tbody><tr><th scope="row">Rows</th><td>Add, duplicate, move or remove</td><td><span class="ui">Add link</span> and the buttons beside it <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Icons</th><td>Any <a href="./icons.html">theme icon</a></td><td>Select an icon, then <span class="ui">Change icon</span> in the toolbar <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Heading link</th><td>Any page</td><td>Select the heading text, then add a link</td></tr></tbody></table></div>
 
 ### How to {#lr-how}
 
@@ -115,7 +125,7 @@ Full-width rows, each with an icon, a heading link and a short description.
 2. Select the **Patterns** tab
 3. Choose **Links**, or search for "icon rows"
 4. Select **Links: icon rows**
-5. Replace the placeholder text
+5. Type in each empty field. The grey prompt says what goes there
 :::
 
 ::: details Link a row heading
@@ -131,10 +141,12 @@ Full-width rows, each with an icon, a heading link and a short description.
 :::
 
 ::: details Move, duplicate or remove a row
-1. Select the row's heading or text, then **Select parent block** in the toolbar until the whole row is selected
-2. Select **Item actions** in the toolbar. It shows only when the whole row is selected
-3. Choose **Move up**, **Move down**, **Duplicate** or **Remove…**
+1. Click any text or image in the row
+2. Below the last row, beside **Add link**, buttons for that row appear. A label like "Item 2 of 4" shows which one they change
+3. Select **Move up**, **Move down**, **Duplicate** or **Remove…**
 4. If you chose to remove it, select **Remove item** to confirm
+
+The same buttons are in **Item actions** in the block toolbar. It shows while you work in the row.
 :::
 
 ::: details Change an icon
@@ -190,7 +202,7 @@ A pale blue panel with a short introduction beside a list of task links.
 2. Select the **Patterns** tab
 3. Choose **Links**, or search for "task"
 4. Select **Links: task list with introduction**
-5. Replace the placeholder text
+5. Type in each empty field. The grey prompt says what goes there
 :::
 
 ::: details Add a task

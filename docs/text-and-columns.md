@@ -37,7 +37,7 @@ A section heading with an intro. It starts a new section of a page.
 2. Select the **Patterns** tab
 3. Choose **Text and columns**, or search for "heading"
 4. Select **Heading and paragraph**
-5. Replace the placeholder text
+5. Type in each empty field. The grey prompt says what goes there
 :::
 
 ::: details Add another paragraph
@@ -93,7 +93,7 @@ An icon beside a heading and short text. It draws the eye to one point.
 2. Select the **Patterns** tab
 3. Choose **Text and columns**, or search for "icon"
 4. Select **Icon and text**
-5. Replace the placeholder text
+5. Type in each empty field. The grey prompt says what goes there
 :::
 
 ::: details Change the icon
@@ -145,7 +145,7 @@ A few short points that people can read in any order. Each has an icon, heading 
 
 ### What you can change {#is-change}
 
-<div class="table-wrap"> <table class="change"> <thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead> <tbody> <tr><th scope="row">Layout</th><td>List or two columns</td><td><span class="ui">Pattern layout</span> in the block settings <span class="src src-theme">Theme</span></td></tr> <tr><th scope="row">Points</th><td>Add, duplicate, move or remove</td><td><span class="ui">Add summary</span>, or <span class="ui">Item actions</span> in the toolbar <span class="src src-theme">Theme</span></td></tr> <tr><th scope="row">Icons</th><td>Any <a href="./icons.html">theme icon</a></td><td>Select an icon, then <span class="ui">Change icon</span> in the toolbar <span class="src src-theme">Theme</span></td></tr> <tr><th scope="row">Heading level</th><td>Depends on where the pattern sits</td><td>See <a href="./heading-levels.html">Heading levels</a></td></tr> <tr><th scope="row">Text</th><td>Paragraphs, lists, links</td><td>Type in each point</td></tr> </tbody> </table> </div>
+<div class="table-wrap"> <table class="change"> <thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead> <tbody> <tr><th scope="row">Layout</th><td>List or two columns</td><td><span class="ui">Pattern layout</span> in the block settings <span class="src src-theme">Theme</span></td></tr> <tr><th scope="row">Points</th><td>Add, duplicate, move or remove</td><td><span class="ui">Add summary</span> and the buttons beside it <span class="src src-theme">Theme</span></td></tr> <tr><th scope="row">Icons</th><td>Any <a href="./icons.html">theme icon</a></td><td>Select an icon, then <span class="ui">Change icon</span> in the toolbar <span class="src src-theme">Theme</span></td></tr> <tr><th scope="row">Heading level</th><td>Depends on where the pattern sits</td><td>See <a href="./heading-levels.html">Heading levels</a></td></tr> <tr><th scope="row">Text</th><td>Paragraphs, lists, links</td><td>Type in each point</td></tr> </tbody> </table> </div>
 
 ### How to {#is-how}
 
@@ -153,8 +153,9 @@ A few short points that people can read in any order. Each has an icon, heading 
 1. Select **+** (Block inserter) at the top of the editor
 2. Select the **Patterns** tab
 3. Choose **Text and columns**, or search for "icon"
-4. Select **Icon summaries**. It starts with 2 points
-5. Replace the placeholder text and icons
+4. Select **Icon summaries**. It starts with 2 empty points
+5. Type in each empty field. The grey prompt says what goes there
+6. Change each icon to match its point
 :::
 
 ::: details Switch between a list and two columns
@@ -169,10 +170,12 @@ A few short points that people can read in any order. Each has an icon, heading 
 :::
 
 ::: details Move, duplicate or remove a point
-1. Select the point's heading, then **Select parent block** in the toolbar. The first click selects only the heading and text. Keep selecting it until the whole point, with its icon, is outlined
-2. Select **Item actions** in the toolbar. It shows only when the whole point is selected
-3. Choose **Move up**, **Move down**, **Duplicate** or **Remove…**
+1. Click any text or image in the point
+2. Below the last point, beside **Add summary**, buttons for that point appear. A label like "Item 2 of 4" shows which one they change
+3. Select **Move up**, **Move down**, **Duplicate** or **Remove…**
 4. If you chose to remove it, select **Remove item** to confirm
+
+The same buttons are in **Item actions** in the block toolbar. It shows while you work in the point.
 :::
 
 For links, see [Add a link](./links-anchors.md#add-a-link). The steps are the same as anywhere else.
@@ -228,7 +231,7 @@ A section heading and intro, with short summaries side by side.
 
 ### What you can change {#tc-change}
 
-<div class="table-wrap"> <table class="change"> <thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead> <tbody> <tr><th scope="row">Columns</th><td>Two, three or fit available space</td><td><span class="ui">Pattern layout</span> in the block settings <span class="src src-theme">Theme</span></td></tr> <tr><th scope="row">Separators</th><td>On or off</td><td><span class="ui">Pattern layout</span> in the block settings <span class="src src-theme">Theme</span></td></tr> <tr><th scope="row">Summaries</th><td>Add, duplicate, move or remove</td><td><span class="ui">Add column</span>, or <span class="ui">Item actions</span> in the toolbar <span class="src src-theme">Theme</span></td></tr> <tr><th scope="row">Section heading and intro</th><td>Keep or delete</td><td>Select them and delete</td></tr> <tr><th scope="row">Heading level</th><td>Depends on where the pattern sits</td><td>See <a href="./heading-levels.html">Heading levels</a></td></tr> </tbody> </table> </div>
+<div class="table-wrap"> <table class="change"> <thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead> <tbody> <tr><th scope="row">Columns</th><td>Two, three or fit available space</td><td><span class="ui">Pattern layout</span> in the block settings <span class="src src-theme">Theme</span></td></tr> <tr><th scope="row">Separators</th><td>On or off</td><td><span class="ui">Pattern layout</span> in the block settings <span class="src src-theme">Theme</span></td></tr> <tr><th scope="row">Summaries</th><td>Add, duplicate, move or remove</td><td><span class="ui">Add column</span> and the buttons beside it <span class="src src-theme">Theme</span></td></tr> <tr><th scope="row">Section heading and intro</th><td>Keep or delete</td><td>Select them and delete</td></tr> <tr><th scope="row">Heading level</th><td>Depends on where the pattern sits</td><td>See <a href="./heading-levels.html">Heading levels</a></td></tr> </tbody> </table> </div>
 
 ### How to {#tc-how}
 
@@ -237,7 +240,7 @@ A section heading and intro, with short summaries side by side.
 2. Select the **Patterns** tab
 3. Choose **Text and columns**, or search for "columns"
 4. Select **Text columns**
-5. Replace the placeholder text
+5. Type in each empty field. The grey prompt says what goes there
 :::
 
 ::: details Change the number of columns or add separators
@@ -253,10 +256,12 @@ A section heading and intro, with short summaries side by side.
 :::
 
 ::: details Move, duplicate or remove a summary
-1. Select the summary's heading, then **Select parent block** in the toolbar. The whole summary is now selected
-2. Select **Item actions** in the toolbar. It shows only when the whole summary is selected
-3. Choose **Move up**, **Move down**, **Duplicate** or **Remove…**
+1. Click any text or image in the summary
+2. Below the last summary, beside **Add column**, buttons for that summary appear. A label like "Column 2 of 4" shows which one they change
+3. Select **Move up**, **Move down**, **Duplicate column** or **Remove column…**
 4. If you chose to remove it, select **Remove item** to confirm
+
+The same buttons are in **Item actions** in the block toolbar. It shows while you work in the summary.
 :::
 
 For lists and links, see [Add a list](./write-text.md#add-a-list) and [Add a link](./links-anchors.md#add-a-link). The steps are the same as anywhere else.

@@ -38,7 +38,7 @@ A box with a plain border and no fill. It groups related content without adding 
 2. Select the **Patterns** tab
 3. Choose **Cards and panels**, or search for "card"
 4. Select **Outlined text card**
-5. Replace the placeholder text
+5. Type in each empty field. The grey prompt says what goes there
 :::
 
 ::: details Add another paragraph
@@ -86,7 +86,7 @@ Small tiles with an icon and a short link. They give quick access to common task
 
 ### What you can change {#ilc-change}
 
-<div class="table-wrap"><table class="change"><thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead><tbody><tr><th scope="row">Tiles</th><td>Add, duplicate, move or remove</td><td><span class="ui">Add card</span>, or <span class="ui">Item actions</span> in the toolbar <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Label and link</th><td>Any short text</td><td>Type the label, then add a link to it</td></tr><tr><th scope="row">Icons</th><td>Any <a href="./icons.html">theme icon</a></td><td>Select an icon, then <span class="ui">Change icon</span> in the toolbar <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Tiles per row</th><td>Set by the screen width</td><td>Set by the theme <span class="src src-theme">Theme</span></td></tr></tbody></table></div>
+<div class="table-wrap"><table class="change"><thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead><tbody><tr><th scope="row">Tiles</th><td>Add, duplicate, move or remove</td><td><span class="ui">Add card</span> and the buttons beside it <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Label and link</th><td>Any short text</td><td>Type the label, then add a link to it</td></tr><tr><th scope="row">Icons</th><td>Any <a href="./icons.html">theme icon</a></td><td>Select an icon, then <span class="ui">Change icon</span> in the toolbar <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Tiles per row</th><td>Set by the screen width</td><td>Set by the theme <span class="src src-theme">Theme</span></td></tr></tbody></table></div>
 
 ### How to {#ilc-how}
 
@@ -95,7 +95,7 @@ Small tiles with an icon and a short link. They give quick access to common task
 2. Select the **Patterns** tab
 3. Choose **Cards and panels**, or search for "icon links"
 4. Select **Cards: icon links**
-5. Replace the placeholder text
+5. Type in each empty field. The grey prompt says what goes there
 :::
 
 ::: details Link a tile
@@ -117,10 +117,12 @@ Small tiles with an icon and a short link. They give quick access to common task
 :::
 
 ::: details Move, duplicate or remove a tile
-1. Select the tile's heading or text, then **Select parent block** in the toolbar until the whole tile is selected
-2. Select **Item actions** in the toolbar. It shows only when the whole tile is selected
-3. Choose **Move up**, **Move down**, **Duplicate** or **Remove…**
+1. Click any text or image in the tile
+2. Below the last tile, beside **Add card**, buttons for that tile appear. A label like "Card 2 of 4" shows which one they change
+3. Select **Move up**, **Move down**, **Duplicate card** or **Remove card…**
 4. If you chose to remove it, select **Remove item** to confirm
+
+The same buttons are in **Item actions** in the block toolbar. It shows while you work in the tile.
 :::
 
 ::: details Remove the whole pattern
@@ -175,7 +177,7 @@ Cards that each lead to one page, with a heading link and a short description. C
 
 ### What you can change {#lc-change}
 
-<div class="table-wrap"><table class="change"><thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead><tbody><tr><th scope="row">Image</th><td>Text only or with an image</td><td>Insert the version you need</td></tr><tr><th scope="row">Cards</th><td>Add, duplicate, move or remove</td><td><span class="ui">Add card</span>, or <span class="ui">Item actions</span> in the toolbar <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Heading link</th><td>Any page</td><td>Select the heading text, then add a link</td></tr><tr><th scope="row">Picture and alternative text</th><td>Any image</td><td>Select the image, then <span class="ui">Replace</span> <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Cards per row</th><td>Set by the space available</td><td>Set by the theme <span class="src src-theme">Theme</span></td></tr></tbody></table></div>
+<div class="table-wrap"><table class="change"><thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead><tbody><tr><th scope="row">Image</th><td>Text only or with an image</td><td>Insert the version you need</td></tr><tr><th scope="row">Cards</th><td>Add, duplicate, move or remove</td><td><span class="ui">Add card</span> and the buttons beside it <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Heading link</th><td>Any page</td><td>Select the heading text, then add a link</td></tr><tr><th scope="row">Picture and alternative text</th><td>Any image</td><td>Select the image, then <span class="ui">Replace</span> <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Cards per row</th><td>Set by the space available</td><td>Set by the theme <span class="src src-theme">Theme</span></td></tr></tbody></table></div>
 
 ### How to {#lc-how}
 
@@ -184,7 +186,7 @@ Cards that each lead to one page, with a heading link and a short description. C
 2. Select the **Patterns** tab
 3. Choose **Cards and panels**, or search for "cards"
 4. Select **Cards: text links** or **Cards: image links**
-5. Replace the placeholder text
+5. Type in each empty field. The grey prompt says what goes there
 :::
 
 ::: details Link a card heading
@@ -202,10 +204,12 @@ For images, see [Replace an image](./images-documents.md#replace-an-image). The 
 :::
 
 ::: details Move, duplicate or remove a card
-1. Select the card's heading or text, then **Select parent block** in the toolbar until the whole card is selected
-2. Select **Item actions** in the toolbar. It shows only when the whole card is selected
-3. Choose **Move up**, **Move down**, **Duplicate** or **Remove…**
+1. Click any text or image in the card
+2. Below the last card, beside **Add card**, buttons for that card appear. A label like "Card 2 of 4" shows which one they change
+3. Select **Move up**, **Move down**, **Duplicate card** or **Remove card…**
 4. If you chose to remove it, select **Remove item** to confirm
+
+The same buttons are in **Item actions** in the block toolbar. It shows while you work in the card.
 :::
 
 ::: details Remove the whole pattern
@@ -266,7 +270,7 @@ Cards that each introduce a topic, with a short list of links. Choose an icon or
 
 ### What you can change {#sc-change}
 
-<div class="table-wrap"><table class="change"><thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead><tbody><tr><th scope="row">Columns</th><td>Two, three or fit available space</td><td><span class="ui">Pattern layout</span> in the block settings <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Cards</th><td>Add, duplicate, move or remove</td><td><span class="ui">Add card</span>, or <span class="ui">Item actions</span> in the toolbar <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Links</th><td>Any number</td><td>Edit the list in each card</td></tr><tr><th scope="row">Icon or image</th><td>Any <a href="./icons.html">theme icon</a>, or any image</td><td><span class="ui">Change icon</span> or <span class="ui">Replace</span> in the toolbar <span class="src src-theme">Theme</span></td></tr></tbody></table></div>
+<div class="table-wrap"><table class="change"><thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead><tbody><tr><th scope="row">Columns</th><td>Two, three or fit available space</td><td><span class="ui">Pattern layout</span> in the block settings <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Cards</th><td>Add, duplicate, move or remove</td><td><span class="ui">Add card</span> and the buttons beside it <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Links</th><td>Any number</td><td>Edit the list in each card</td></tr><tr><th scope="row">Icon or image</th><td>Any <a href="./icons.html">theme icon</a>, or any image</td><td><span class="ui">Change icon</span> or <span class="ui">Replace</span> in the toolbar <span class="src src-theme">Theme</span></td></tr></tbody></table></div>
 
 ### How to {#sc-how}
 
@@ -275,7 +279,7 @@ Cards that each introduce a topic, with a short list of links. Choose an icon or
 2. Select the **Patterns** tab
 3. Choose **Cards and panels**, or search for "sublinks"
 4. Select **Cards: icons and sublinks** or **Cards: images and sublinks**
-5. Replace the placeholder text
+5. Type in each empty field. The grey prompt says what goes there
 :::
 
 ::: details Change the number of columns
@@ -305,10 +309,12 @@ For images, see [Replace an image](./images-documents.md#replace-an-image). The 
 :::
 
 ::: details Move, duplicate or remove a card
-1. Select the card's heading or text, then **Select parent block** in the toolbar until the whole card is selected
-2. Select **Item actions** in the toolbar. It shows only when the whole card is selected
-3. Choose **Move up**, **Move down**, **Duplicate** or **Remove…**
+1. Click any text or image in the card
+2. Below the last card, beside **Add card**, buttons for that card appear. A label like "Card 2 of 4" shows which one they change
+3. Select **Move up**, **Move down**, **Duplicate card** or **Remove card…**
 4. If you chose to remove it, select **Remove item** to confirm
+
+The same buttons are in **Item actions** in the block toolbar. It shows while you work in the card.
 :::
 
 ::: details Remove the whole pattern
@@ -358,7 +364,7 @@ Pale blue panels with an icon, heading, short text and one main link.
 
 ### What you can change {#pn-change}
 
-<div class="table-wrap"><table class="change"><thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead><tbody><tr><th scope="row">Columns</th><td>Two, three or fit available space</td><td><span class="ui">Pattern layout</span> in the block settings <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Panels</th><td>Add, duplicate, move or remove</td><td><span class="ui">Add panel</span>, or <span class="ui">Item actions</span> in the toolbar <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Main link</th><td>Any page</td><td>Select the last line, then add a link</td></tr><tr><th scope="row">Icons</th><td>Any <a href="./icons.html">theme icon</a></td><td>Select an icon, then <span class="ui">Change icon</span> in the toolbar <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Colour</th><td>Fixed</td><td>Set by the theme <span class="src src-theme">Theme</span></td></tr></tbody></table></div>
+<div class="table-wrap"><table class="change"><thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead><tbody><tr><th scope="row">Columns</th><td>Two, three or fit available space</td><td><span class="ui">Pattern layout</span> in the block settings <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Panels</th><td>Add, duplicate, move or remove</td><td><span class="ui">Add panel</span> and the buttons beside it <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Main link</th><td>Any page</td><td>Select the last line, then add a link</td></tr><tr><th scope="row">Icons</th><td>Any <a href="./icons.html">theme icon</a></td><td>Select an icon, then <span class="ui">Change icon</span> in the toolbar <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Colour</th><td>Fixed</td><td>Set by the theme <span class="src src-theme">Theme</span></td></tr></tbody></table></div>
 
 ### How to {#pn-how}
 
@@ -367,7 +373,7 @@ Pale blue panels with an icon, heading, short text and one main link.
 2. Select the **Patterns** tab
 3. Choose **Cards and panels**, or search for "panels"
 4. Select **Panels: icon links**
-5. Replace the placeholder text
+5. Type in each empty field. The grey prompt says what goes there
 :::
 
 ::: details Add the main link
@@ -394,10 +400,12 @@ Pale blue panels with an icon, heading, short text and one main link.
 :::
 
 ::: details Move, duplicate or remove a panel
-1. Select the panel's heading or text, then **Select parent block** in the toolbar until the whole panel is selected
-2. Select **Item actions** in the toolbar. It shows only when the whole panel is selected
-3. Choose **Move up**, **Move down**, **Duplicate** or **Remove…**
+1. Click any text or image in the panel
+2. Below the last panel, beside **Add panel**, buttons for that panel appear. A label like "Item 2 of 4" shows which one they change
+3. Select **Move up**, **Move down**, **Duplicate** or **Remove…**
 4. If you chose to remove it, select **Remove item** to confirm
+
+The same buttons are in **Item actions** in the block toolbar. It shows while you work in the panel.
 :::
 
 ::: details Remove the whole pattern

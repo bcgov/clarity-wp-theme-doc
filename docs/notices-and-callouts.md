@@ -8,7 +8,7 @@ Both patterns put text in a box so it stands out. Use one box per screen at most
 
 A grey box with a gold bar. It makes one lasting point stand out.
 
-<div class="variants"> <figure class="sample" data-slug="callout-paragraph"><div class="sample-frame"><div class="sample-bar"><span class="sample-tag">Sample</span><span class="sample-label">Callout: text only</span><span aria-label="Preview width for Callout: text only" class="sample-views" role="group"><button aria-pressed="true" class="view-btn" data-width="" type="button">Desktop</button><button aria-pressed="false" class="view-btn" data-width="375" type="button">Mobile</button></span></div><div class="sample-stage"><iframe loading="lazy" src="samples/callout-paragraph-1.html" title="Sample: Callout: text only"></iframe></div></div><figcaption>Use for one or two sentences that make sense without a heading.</figcaption></figure> <figure class="sample" data-slug="callout-box"><div class="sample-frame"><div class="sample-bar"><span class="sample-tag">Sample</span><span class="sample-label">Callout: with heading</span><span aria-label="Preview width for Callout: with heading" class="sample-views" role="group"><button aria-pressed="true" class="view-btn" data-width="" type="button">Desktop</button><button aria-pressed="false" class="view-btn" data-width="375" type="button">Mobile</button></span></div><div class="sample-stage"><iframe loading="lazy" src="samples/callout-box-1.html" title="Sample: Callout: with heading"></iframe></div></div><figcaption>Use when the point needs a label or takes more than one sentence.</figcaption></figure> </div>
+<div class="variants"> <figure class="sample" data-slug="callout-paragraph"><div class="sample-frame"><div class="sample-bar"><span class="sample-tag">Sample</span><span class="sample-label">Callout: text only</span><span aria-label="Preview width for Callout: text only" class="sample-views" role="group"><button aria-pressed="true" class="view-btn" data-width="" type="button">Desktop</button><button aria-pressed="false" class="view-btn" data-width="375" type="button">Mobile</button></span></div><div class="sample-stage"><iframe loading="lazy" src="samples/callout-paragraph-1.html" title="Sample: Callout: text only"></iframe></div></div><figcaption>Use for one or two sentences that make sense without a heading.</figcaption></figure> <figure class="sample" data-slug="callout-box"><div class="sample-frame"><div class="sample-bar"><span class="sample-tag">Sample</span><span class="sample-label">Callout: main point</span><span aria-label="Preview width for Callout: main point" class="sample-views" role="group"><button aria-pressed="true" class="view-btn" data-width="" type="button">Desktop</button><button aria-pressed="false" class="view-btn" data-width="375" type="button">Mobile</button></span></div><div class="sample-stage"><iframe loading="lazy" src="samples/callout-box-1.html" title="Sample: Callout: main point"></iframe></div></div><figcaption>Use when the main point needs supporting information.</figcaption></figure> </div>
 
 ### When to use it {#callout-when}
 
@@ -26,14 +26,14 @@ A grey box with a gold bar. It makes one lasting point stand out.
 
 - Use only one callout or [notice](#notice) on a screen <span class="src src-bcds">Design System</span>
 - Keep it to one idea, in one to three short sentences <span class="src src-rec">Recommendation</span>
-- Make the heading say the point: "Have your documents ready," not "Note" <span class="src src-rec">Recommendation</span>
-- Set heading levels to fit the page. See [Heading levels](./heading-levels.md) <span class="src src-wsg">Web Style Guide</span>
-- Do not bold the text inside. The box already adds emphasis <span class="src src-wsg">Web Style Guide</span>
+- Make the main point say the point: "Have your documents ready," not "Note" <span class="src src-rec">Recommendation</span>
+- The main point is bold, large text, not a heading. It does not add a heading level to the page <span class="src src-theme">Theme</span>
+- Do not bold the supporting text. The box already adds emphasis <span class="src src-wsg">Web Style Guide</span>
 - Write it so it makes sense without the box. Screen readers do not announce the box <span class="src src-theme">Theme</span>
 
 ### What you can change {#callout-change}
 
-<div class="table-wrap"> <table class="change"> <thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead> <tbody> <tr><th scope="row">Heading</th><td>With or without</td><td>Insert the version you need</td></tr> <tr><th scope="row">Heading level</th><td>Depends on where the pattern sits</td><td>See <a href="./heading-levels.html">Heading levels</a></td></tr> <tr><th scope="row">Text</th><td>Paragraphs, lists, links</td><td>Type in the box</td></tr> <tr><th scope="row">Colour and style</th><td>Fixed</td><td>Set by the theme <span class="src src-theme">Theme</span></td></tr> </tbody> </table> </div>
+<div class="table-wrap"> <table class="change"> <thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead> <tbody> <tr><th scope="row">Version</th><td>Text only, or with a main point</td><td>Insert the one you need</td></tr> <tr><th scope="row">Main point</th><td>One short sentence</td><td>Type it where it says "Summarize main point"</td></tr> <tr><th scope="row">Text</th><td>Paragraphs, lists, links</td><td>Type in the box</td></tr> <tr><th scope="row">Colour and style</th><td>Fixed</td><td>Set by the theme <span class="src src-theme">Theme</span></td></tr> </tbody> </table> </div>
 
 ### How to {#callout-how}
 
@@ -41,8 +41,8 @@ A grey box with a gold bar. It makes one lasting point stand out.
 1. Select **+** (Block inserter) at the top of the editor
 2. Select the **Patterns** tab
 3. Choose **Notices and callouts**, or search for "callout"
-4. Select **Callout: text only** or **Callout: with heading**
-5. Replace the placeholder text
+4. Select **Callout: text only** or **Callout: main point**
+5. Type in the empty fields. In Callout: main point, type the main point where it says "Summarize main point." Type the details where it says "Add supporting information"
 :::
 
 ::: details Add another paragraph
@@ -55,7 +55,7 @@ For lists and links, see [Add a list](./write-text.md#add-a-list) and [Add a lin
 
 ::: details Remove a callout
 1. Open **List View** (Document overview) at the top of the editor
-2. Find the callout by its name, like "Callout: with heading"
+2. Find the callout by its name, like "Callout: main point"
 3. Select **Options** (⋮) beside it, then **Delete**
 :::
 
@@ -63,6 +63,14 @@ For lists and links, see [Add a list](./write-text.md#add-a-list) and [Add a lin
 
 ::: details I cannot find callouts in the inserter
 Callouts are patterns, not blocks. Check that you are on the **Patterns** tab, then search for "callout." <span class="src src-theme">Theme</span>
+:::
+
+::: details I cannot find Callout: with heading
+It's now called **Callout: main point**. Searching for the old name still finds it. <span class="src src-theme">Theme</span>
+:::
+
+::: details An older callout has a heading
+Callouts added before the change keep their saved heading. Check that its level fits the page, one level below the section heading above it. You can also replace the callout with a new Callout: main point. <span class="src src-theme">Theme</span>
 :::
 
 ## Notice {#notice}
@@ -108,7 +116,7 @@ A coloured box with an icon. It tells people about a status, a risk or a problem
 2. Select the **Patterns** tab
 3. Choose **Notices and callouts**, or search for "notice"
 4. Select the type you need, like **Notice: warning**
-5. Replace the placeholder heading and text
+5. Type the main point in the heading, where it says "Summarized main point." Then type the details in the text below it
 :::
 
 ::: details Change a notice to another type

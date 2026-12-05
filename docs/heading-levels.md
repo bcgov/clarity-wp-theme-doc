@@ -46,6 +46,7 @@ The Outline shows every heading on the page in order, so you can check the level
 
 - The Outline lists heading blocks only. Tab labels, resource tab names, event dates and featured update titles use the Heading level setting, so they do not show. Check those by hand <span class="src src-theme">Theme</span>
 - Accordion panel titles are not headings, so they do not show either. [On this page](./page-parts.md#on-this-page) skips them too <span class="src src-theme">Theme</span>
+- The theme also puts a [red exclamation mark](./editor-basics.md#editing-suggestions) beside a heading that skips a level, right in the page <span class="src src-theme">Theme</span>
 
 ## How to change a heading level {#change-heading-level}
 

@@ -33,7 +33,7 @@ Numbered steps in order. Choose a layout and whether each step shows a number or
 
 ### What you can change {#st-change}
 
-<div class="table-wrap"><table class="change"><thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead><tbody><tr><th scope="row">Layout</th><td>Simple, connected, boxed or horizontal</td><td><span class="ui">Steps</span> in the block settings, then <span class="ui">Layout</span> <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Markers</th><td>Numbers or icons</td><td><span class="ui">Steps</span> in the block settings, then <span class="ui">Markers</span> <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Steps</th><td>Add, duplicate, move or remove</td><td><span class="ui">Add step</span>, or the buttons at the bottom of each step <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Icons</th><td>Any <a href="./icons.html">theme icon</a></td><td>Select an icon, then <span class="ui">Change icon</span> in the toolbar <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Step content</th><td>Paragraphs, lists, links</td><td>Type in each step</td></tr></tbody></table></div>
+<div class="table-wrap"><table class="change"><thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead><tbody><tr><th scope="row">Layout</th><td>Simple, connected, boxed or horizontal</td><td><span class="ui">Steps</span> in the block settings, then <span class="ui">Layout</span> <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Markers</th><td>Numbers or icons</td><td><span class="ui">Steps</span> in the block settings, then <span class="ui">Markers</span> <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Steps</th><td>Add, duplicate, move or remove</td><td><span class="ui">Add step</span>, or the buttons at the bottom of each step <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Icons</th><td>Any <a href="./icons.html">theme icon</a></td><td>Select an icon, then <span class="ui">Change icon</span> in the toolbar <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Step content</th><td>Paragraphs, lists, links. Each step starts with a heading and one paragraph</td><td>Type in each step. Add a list when you need one</td></tr></tbody></table></div>
 
 ### How to {#st-how}
 
@@ -42,7 +42,7 @@ Numbered steps in order. Choose a layout and whether each step shows a number or
 2. Select the **Patterns** tab
 3. Choose **Steps and processes**, or search for "steps"
 4. Select **Steps: connected**, **Steps: simple**, **Steps: cards** or **Steps: horizontal**
-5. Replace the placeholder text
+5. Type in each empty field. The grey prompt says what goes there
 :::
 
 ::: details Change the layout

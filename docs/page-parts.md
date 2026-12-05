@@ -4,9 +4,9 @@ The theme adds these parts to pages. Most fill in from page settings, not from w
 
 ## Page types {#page-types}
 
-Choose the type in **Page setup**, under **Page purpose**. The type sets the page's layout. You cannot change the title style or card style yourself. <span class="src src-theme">Theme</span>
+Choose the type in **Page setup**, under **Page purpose**. The type sets the page's layout. You cannot change the title style yourself. On a Navigation page, you can choose how the links to its child pages look. See [Navigation cards](#child-page-cards). <span class="src src-theme">Theme</span>
 
-<div class="table-wrap"><table class="change ref-table"><thead><tr><th scope="col">Type</th><th scope="col">Use it for</th><th scope="col">What it shows</th></tr></thead><tbody><tr><th scope="row"><span class="ui">Topic page</span></th><td>Explaining a topic or helping someone do a task</td><td>A title with a gold line, and an optional contents list and section menu</td></tr><tr><th scope="row"><span class="ui">Navigation page</span></th><td>Helping people find pages in a section</td><td>A blue title area and a card for each child page</td></tr><tr><th scope="row"><a href="#guides">Guide</a></th><td>Chapters people read in order</td><td>A Navigation page with <span class="ui">This page starts a guide</span> turned on. It lists the chapters in order</td></tr></tbody></table></div>
+<div class="table-wrap"><table class="change ref-table"><thead><tr><th scope="col">Type</th><th scope="col">Use it for</th><th scope="col">What it shows</th></tr></thead><tbody><tr><th scope="row"><span class="ui">Topic page</span></th><td>Explaining a topic or helping someone do a task</td><td>A title with a gold line, and an optional contents list and section menu</td></tr><tr><th scope="row"><span class="ui">Navigation page</span></th><td>Helping people find pages in a section</td><td>A blue title area and a link for each child page, in the <a href="#child-page-cards">style you choose</a></td></tr><tr><th scope="row"><a href="#guides">Guide</a></th><td>Chapters people read in order</td><td>A Navigation page with <span class="ui">This page starts a guide</span> turned on. It lists the chapters in order</td></tr></tbody></table></div>
 
 Pages that used the older Guide and reference template work like Topic pages. Site admins set up the home page. <span class="src src-theme">Theme</span>
 
@@ -36,13 +36,13 @@ Each chapter is a topic page. It shows Guide contents and its chapter number in 
 
 The theme's page settings are in the **Page** tab of **Settings**. They replace some standard WordPress settings, like Parent, Order, Excerpt and Template. <span class="src src-theme">Theme</span>
 
-<div class="table-wrap"><table class="change ref-table"><thead><tr><th scope="col">Panel</th><th scope="col">What it holds</th></tr></thead><tbody><tr><th scope="row"><span class="ui">Short introduction</span></th><td>The text below the title. See <a href="#page-introduction">Page introduction</a></td></tr><tr><th scope="row"><span class="ui">Page setup</span></th><td><span class="ui">Page purpose</span>, <span class="ui">This page starts a guide</span>, <span class="ui">Parent page</span>, <span class="ui">Position in this section</span>, <span class="ui">Page path</span> and <span class="ui">Visibility in the site menu</span></td></tr><tr><th scope="row"><span class="ui">Reading navigation</span></th><td><span class="ui">Show a contents list for this page</span> and <span class="ui">Show section pages</span>, where the page type allows them</td></tr><tr><th scope="row"><span class="ui">Navigation cards</span></th><td>Navigation pages only. <span class="ui">Select navigation cards</span> or <span class="ui">Restore navigation cards</span>. See <a href="#child-page-cards">Navigation cards</a></td></tr><tr><th scope="row"><span class="ui">Navigation page setup</span></th><td>Empty Navigation pages only. <span class="ui">Insert navigation page starter</span> adds the Navigation cards block and space for related links</td></tr><tr><th scope="row"><span class="ui">Page image</span> or <span class="ui">Page icon</span></th><td>The image or icon used when another page lists this one. Shows only where it's used</td></tr><tr><th scope="row"><span class="ui">Related pages</span></th><td>Pages to link at the bottom. See <a href="#related-pages">Related pages</a></td></tr></tbody></table></div>
+<div class="table-wrap"><table class="change ref-table"><thead><tr><th scope="col">Panel</th><th scope="col">What it holds</th></tr></thead><tbody><tr><th scope="row"><span class="ui">Short introduction</span></th><td>The text below the title. See <a href="#page-introduction">Page introduction</a></td></tr><tr><th scope="row"><span class="ui">Page setup</span></th><td><span class="ui">Page purpose</span>, <span class="ui">This page starts a guide</span>, <span class="ui">Parent page</span>, <span class="ui">Position in this section</span>, <span class="ui">Page path</span> and <span class="ui">Visibility in the site menu</span></td></tr><tr><th scope="row"><span class="ui">Reading navigation</span></th><td><span class="ui">Show a contents list for this page</span> and <span class="ui">Show section pages</span>, where the page type allows them</td></tr><tr><th scope="row"><span class="ui">Navigation cards</span></th><td>Navigation pages only. <span class="ui">Child-page links</span> sets how the links to child pages look. <span class="ui">Restore navigation cards</span> shows if the block is missing. See <a href="#child-page-cards">Navigation cards</a></td></tr><tr><th scope="row"><span class="ui">Navigation page setup</span></th><td>Empty Navigation pages only. <span class="ui">Insert navigation page starter</span> adds the Navigation cards block and space for related links</td></tr><tr><th scope="row"><span class="ui">Page image (optional)</span></th><td>The image on this page's card when its parent page uses <span class="ui">Plain cards</span>. The panel shows only then</td></tr><tr><th scope="row"><span class="ui">Page icon (optional)</span></th><td>The icon beside this page when its parent page uses <span class="ui">Icon cards</span> or <span class="ui">Compact icon rows</span>, or when this page is a guide chapter</td></tr><tr><th scope="row"><span class="ui">Related pages</span></th><td>Pages to link at the bottom. See <a href="#related-pages">Related pages</a></td></tr></tbody></table></div>
 
 ## Create a page {#add-page}
 
 The **Create a page** window walks you through 3 steps before the editor opens. <span class="src src-theme">Theme</span>
 
-<div class="table-wrap"><table class="change ref-table"><thead><tr><th scope="col">Step</th><th scope="col">What you set</th></tr></thead><tbody><tr><th scope="row"><span class="ui">Page basics</span></th><td>The title, page type and introduction. A Navigation page can start a guide here</td></tr><tr><th scope="row"><span class="ui">Location and path</span></th><td>The parent page, the position in its section, and the page path</td></tr><tr><th scope="row"><span class="ui">Finish setup</span></th><td>Written for, Applies to, the page icon, and any menu and navigation options. To see the choices, click Written for or Applies to</td></tr></tbody></table></div>
+<div class="table-wrap"><table class="change ref-table"><thead><tr><th scope="col">Step</th><th scope="col">What you set</th></tr></thead><tbody><tr><th scope="row"><span class="ui">Page basics</span></th><td>The title, page type and introduction. The introduction takes up to 300 characters. A Navigation page can start a guide here</td></tr><tr><th scope="row"><span class="ui">Location and path</span></th><td>The parent page, the position in its section, and the page path</td></tr><tr><th scope="row"><span class="ui">Finish setup</span></th><td>Written for, Applies to, the page icon, and any menu and navigation options. To see the choices, click Written for or Applies to</td></tr></tbody></table></div>
 
 ::: details Create a page
 1. In the WordPress dashboard, go to **Pages**, then **Add Page** (or **Add New Page**)
@@ -74,6 +74,13 @@ When you write it:
 - Say what people can find or do on the page <span class="src src-rec">Recommendation</span>
 - Keep it under 35 words so the site menu can show all of it <span class="src src-theme">Theme</span>
 - Use plain text. Links and formatting do not work here <span class="src src-theme">Theme</span>
+- The box takes up to 300 characters. A counter below it shows how many you've used <span class="src src-theme">Theme</span>
+
+::: details I cannot save the introduction
+It's over 300 characters. The counter below the box shows how far over. Shorten it, then save. The theme keeps your text and does not cut it for you. <span class="src src-theme">Theme</span>
+
+An older introduction that's already over 300 characters stays as it is. You can save other changes to the page. If you edit the introduction, shorten it before you save. <span class="src src-theme">Theme</span>
+:::
 
 ## Where a page sits {#page-location}
 
@@ -169,6 +176,7 @@ A guide is a set of pages people read in order, like chapters. The first page li
 - The first page has no contents list, Guide contents or Previous and next links. The first chapter's Previous link goes back to it <span class="src src-theme">Theme</span>
 - Each chapter shows Guide contents and its chapter number in the title area <span class="src src-theme">Theme</span>
 - The chapter list uses each chapter's introduction and page icon <span class="src src-theme">Theme</span>
+- Turning on **This page starts a guide** changes the Navigation cards to a chapter list, in reading order. Turning it off brings back the style the page used before <span class="src src-theme">Theme</span>
 
 ::: details Set up a guide
 1. Create the first page as a **Navigation page**
@@ -180,27 +188,57 @@ A guide is a set of pages people read in order, like chapters. The first page li
 
 ## Navigation cards {#child-page-cards}
 
-Cards on a navigation page that link to the pages below it. The theme makes them for you from the child pages. <span class="src src-theme">Theme</span>
+Links on a navigation page to the pages below it. The theme makes them for you from the child pages. <span class="src src-theme">Theme</span>
 
-- Navigation pages make a card for each published child page <span class="src src-theme">Theme</span>
-- Each card shows the child page's title and [Page introduction](#page-introduction), plus links to its own child pages <span class="src src-theme">Theme</span>
-- All Navigation pages use the same card style. Cards in the same row are the same height <span class="src src-theme">Theme</span>
-- Cards follow each child page's [position in the section](#page-location) <span class="src src-theme">Theme</span>
-- In the editor, the cards are a block called **Navigation cards**. Move it to put your content above or below the cards <span class="src src-theme">Theme</span>
+- Navigation pages make a link for each published child page <span class="src src-theme">Theme</span>
+- Each one shows the child page's title and [Page introduction](#page-introduction), plus text links to its own child pages <span class="src src-theme">Theme</span>
+- They follow each child page's [position in the section](#page-location) <span class="src src-theme">Theme</span>
+- In the editor, the links are a block called **Navigation cards**. Move it to put your content above or below them <span class="src src-theme">Theme</span>
 - You cannot delete the Navigation cards block. It's locked so a Navigation page always lists its child pages <span class="src src-theme">Theme</span>
-- Links in the cards do not work in the editor. They work on the published page <span class="src src-theme">Theme</span>
+- Links in the block do not work in the editor. They work on the published page <span class="src src-theme">Theme</span>
+
+Choose a style in **Navigation cards**, under **Child-page links**. **Standard cards** is the default. <span class="src src-theme">Theme</span>
+
+<div class="table-wrap"><table class="change ref-table"><thead><tr><th scope="col">Style</th><th scope="col">What it shows</th><th scope="col">Columns on wide screens</th></tr></thead><tbody><tr><th scope="row"><span class="ui">Standard cards</span></th><td>The title and introduction in a blue area, with child-page links below it</td><td>2</td></tr><tr><th scope="row"><span class="ui">Plain cards</span></th><td>The title and introduction on white, with child-page links below. Shows the child page's <span class="ui">Page image</span> if it has one</td><td>2</td></tr><tr><th scope="row"><span class="ui">Icon cards</span></th><td>The child page's <span class="ui">Page icon</span> beside its title and introduction, on white, with child-page links below</td><td>2 or 3. Set it in <span class="ui">Columns on wide screens</span></td></tr><tr><th scope="row"><span class="ui">Compact icon rows</span></th><td>A short row for each child page, with its <span class="ui">Page icon</span>, title, introduction and child-page links</td><td>1</td></tr></tbody></table></div>
+
+- Cards in the same row are the same height. Compact icon rows use their natural height <span class="src src-theme">Theme</span>
+- On narrow screens, all styles stack in one column <span class="src src-theme">Theme</span>
+- Guides always use a chapter list, so **Child-page links** does not show. See [Guides](#guides) <span class="src src-theme">Theme</span>
+- Before you choose Icon cards or Compact icon rows, give each child page a **Page icon** that fits it. Every page starts with the document icon <span class="src src-theme">Theme</span> <span class="src src-rec">Recommendation</span>
+
+<figure class="sample sample-page"><div class="sample-frame"><div class="sample-bar"><span class="sample-tag">Sample page</span><span class="sample-label">Standard cards</span><span aria-label="Preview width for Standard cards" class="sample-views" role="group"><button aria-pressed="true" class="view-btn" data-width="" type="button">Desktop</button><button aria-pressed="false" class="view-btn" data-width="375" type="button">Mobile</button></span></div><div class="sample-stage"><div class="scale-box"><iframe loading="lazy" src="samples/page-navigation-style-standard.html" title="Sample page: Standard cards"></iframe></div></div></div><figcaption>The default. Try Mobile to see the cards stack.</figcaption></figure>
+
+<figure class="sample sample-page"><div class="sample-frame"><div class="sample-bar"><span class="sample-tag">Sample page</span><span class="sample-label">Plain cards</span><span aria-label="Preview width for Plain cards" class="sample-views" role="group"><button aria-pressed="true" class="view-btn" data-width="" type="button">Desktop</button><button aria-pressed="false" class="view-btn" data-width="375" type="button">Mobile</button></span></div><div class="sample-stage"><div class="scale-box"><iframe loading="lazy" src="samples/page-navigation-style-image.html" title="Sample page: Plain cards"></iframe></div></div></div><figcaption>The grey boxes stand in for each child page's Page image.</figcaption></figure>
+
+<figure class="sample sample-page"><div class="sample-frame"><div class="sample-bar"><span class="sample-tag">Sample page</span><span class="sample-label">Icon cards, 3 columns</span><span aria-label="Preview width for Icon cards, 3 columns" class="sample-views" role="group"><button aria-pressed="true" class="view-btn" data-width="" type="button">Desktop</button><button aria-pressed="false" class="view-btn" data-width="375" type="button">Mobile</button></span></div><div class="sample-stage"><div class="scale-box"><iframe loading="lazy" src="samples/page-navigation-style-icons.html" title="Sample page: Icon cards, 3 columns"></iframe></div></div></div><figcaption>Each icon is the child page's Page icon.</figcaption></figure>
+
+<figure class="sample sample-page"><div class="sample-frame"><div class="sample-bar"><span class="sample-tag">Sample page</span><span class="sample-label">Compact icon rows</span><span aria-label="Preview width for Compact icon rows" class="sample-views" role="group"><button aria-pressed="true" class="view-btn" data-width="" type="button">Desktop</button><button aria-pressed="false" class="view-btn" data-width="375" type="button">Mobile</button></span></div><div class="sample-stage"><div class="scale-box"><iframe loading="lazy" src="samples/page-navigation-style-rows.html" title="Sample page: Compact icon rows"></iframe></div></div></div><figcaption>One row for each child page.</figcaption></figure>
+
+::: details Change how the child-page links look
+1. Open **Settings**, then the **Page** tab
+2. Open **Navigation cards**. Under **Child-page links**, choose a style
+3. For **Icon cards**, set **Columns on wide screens** to **2 columns** or **3 columns**
+4. Check the preview in the editor, then save the page
+:::
+
+::: details Add an image or icon for a child page
+1. Edit the child page, not the navigation page
+2. Open **Settings**, then the **Page** tab
+3. For an image, open **Page image (optional)** and select **Choose image**. The panel shows only when the parent page uses **Plain cards**
+4. For an icon, open **Page icon (optional)** and pick an icon
+5. Save the child page
+:::
 
 ::: details Move the cards
-1. Open **Settings**, then the **Page** tab
-2. Open **Navigation cards** and select **Select navigation cards**
-3. Select **Move up** or **Move down** in the block toolbar, or drag the block. You can also move it in **List View**
+1. Click the Navigation cards in the editor. You can also open **List View** and select **Navigation cards**
+2. Select **Move up** or **Move down** in the block toolbar, or drag the block
 :::
 
 Pages made before theme version 2.15.6 may not have the block. Their cards still show, after the page content. To choose where they go, add the block: <span class="src src-theme">Theme</span>
 
 ::: details Add the Navigation cards block to an older page
 1. Open **Settings**, then the **Page** tab
-2. Open **Navigation cards** and select **Restore navigation cards**. The block is added at the end of the page. Your content stays as it is
+2. Open **Navigation cards** and select **Restore navigation cards**. The block is added at the end of the page. Your content stays as it is. The button shows only when the block is missing
 3. Move the block where you want the cards
 :::
 
@@ -214,6 +252,16 @@ Check that the child page is published and its **Parent page** is this navigatio
 
 ::: details I cannot delete the cards
 That's expected. The block is locked so it cannot be removed. You can still move it. Ask your site admin if the cards really need to come off the page. <span class="src src-theme">Theme</span>
+:::
+
+::: details Child-page links is missing
+That's expected when the page starts a guide. Guides always list their chapters in reading order. <span class="src src-theme">Theme</span>
+
+Turn off **This page starts a guide** in **Page setup** only if people no longer need to read the pages in order. Saving that change ends the guide. The chapter pages and their content stay. <span class="src src-theme">Theme</span>
+:::
+
+::: details Every card shows the same icon
+The child pages still have the starting document icon. Edit each child page and choose a **Page icon**. <span class="src src-theme">Theme</span>
 :::
 
 ::: details Restore navigation cards is greyed out
@@ -245,6 +293,7 @@ The main menu in the header at the top of every page. It lists the site's main t
 - On narrow screens, it's behind a **Menu** button <span class="src src-theme">Theme</span>
 - On wide screens, a topic's panel shows its [Page introduction](#page-introduction) <span class="src src-theme">Theme</span>
 - Site admins choose the menu's top-level topics and labels in the header <span class="src src-theme">Theme</span>
+- The header and menu slide out of view when people scroll down the page. They come back as soon as people scroll up a little <span class="src src-theme">Theme</span>
 
 **Visibility in the site menu**, in **Page setup**, decides whether a page shows in the menu. You can also set it when you [create a page](#add-page). <span class="src src-theme">Theme</span>
 

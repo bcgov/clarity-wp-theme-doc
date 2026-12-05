@@ -1,7 +1,3 @@
----
-title: "Sources"
----
-
 # Sources
 
 - [B.C. Web Style Guide: Headings](https://www2.gov.bc.ca/gov/content/governments/services-for-government/service-experience-digital-delivery/web-content-development-guides/web-style-guide/writing-guide/headings)

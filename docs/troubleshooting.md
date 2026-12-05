@@ -4,6 +4,10 @@ Fixes for common problems in the editor, and how to get help.
 
 ## Editor problems {#editor-problems}
 
+::: details A red exclamation mark shows beside a block
+The theme found a skipped heading level or a link that goes to "#". Point at the mark to read what it found. See [Red exclamation marks](./editor-basics.md#editing-suggestions). <span class="src src-theme">Theme</span>
+:::
+
 ::: details I cannot find the settings
 Select **Settings**, the square icon at the top right, to open the sidebar. Use the **Page** tab for the whole page and the **Block** tab for what you selected.
 

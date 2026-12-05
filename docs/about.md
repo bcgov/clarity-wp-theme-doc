@@ -35,7 +35,7 @@ You look after the content: the words, headings, links and the patterns you choo
 - Button and setting names are in bold, like **Component settings**. Labels can vary a little between WordPress versions
 - Each rule comes from the theme, the B.C. Web Style Guide, the B.C. Design System or the guide's own advice. See [Sources](./sources.md)
 - To find anything, use Search the guide at the top of the page
-- The guide is written for Clarity version 2.15.10
+- The guide is written for Clarity version 2.15.24
 
 ## Get help {#about-help}
 
