@@ -65,14 +65,6 @@ For lists and links, see [Add a list](./write-text.md#add-a-list) and [Add a lin
 Callouts are patterns, not blocks. Check that you are on the **Patterns** tab, then search for "callout." <span class="src src-theme">Theme</span>
 :::
 
-::: details I cannot find Callout: with heading
-It's now called **Callout: main point**. Searching for the old name still finds it. <span class="src src-theme">Theme</span>
-:::
-
-::: details An older callout has a heading
-Callouts added before the change keep their saved heading. Check that its level fits the page, one level below the section heading above it. You can also replace the callout with a new Callout: main point. <span class="src src-theme">Theme</span>
-:::
-
 ## Notice {#notice}
 
 A coloured box with an icon. It tells people about a status, a risk or a problem for a limited time.

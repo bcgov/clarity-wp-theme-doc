@@ -78,10 +78,6 @@ One linked update with a short description. Choose an icon, a photo, a solid col
 Add a **Link destination** in the block settings. <span class="src src-theme">Theme</span>
 :::
 
-::: details The theme graphic is gone
-The theme graphic was retired. Updates that used it now show the document icon. Pick another icon if it fits better. <span class="src src-theme">Theme</span>
-:::
-
 ::: details My photo does not show
 The image is missing or was removed. The card shows the backup visual instead. Choose the photo again. <span class="src src-theme">Theme</span>
 :::

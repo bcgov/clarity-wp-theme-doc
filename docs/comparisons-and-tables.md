@@ -182,7 +182,7 @@ That is expected. A Data table always keeps its heading row and at least one col
 :::
 
 ::: details Table editing is missing, or the table has no checks
-Older tables, and tables copied from other WordPress blocks, may use the standard WordPress table. Select the table, then under **Table headings**, select **Use Data table checks**. <span class="src src-theme">Theme</span>
+A table copied from another WordPress block may use the standard WordPress table. Select the table, then under **Table headings**, select **Use Data table checks**. <span class="src src-theme">Theme</span>
 :::
 
 ::: details Table editing buttons are greyed out

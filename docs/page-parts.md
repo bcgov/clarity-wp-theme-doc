@@ -8,7 +8,7 @@ Choose the type in **Page setup**, under **Page purpose**. The type sets the pag
 
 <div class="table-wrap"><table class="change ref-table"><thead><tr><th scope="col">Type</th><th scope="col">Use it for</th><th scope="col">What it shows</th></tr></thead><tbody><tr><th scope="row"><span class="ui">Topic page</span></th><td>Explaining a topic or helping someone do a task</td><td>A title with a gold line, and an optional contents list and section menu</td></tr><tr><th scope="row"><span class="ui">Navigation page</span></th><td>Helping people find pages in a section</td><td>A blue title area and a link for each child page, in the <a href="#child-page-cards">style you choose</a></td></tr><tr><th scope="row"><a href="#guides">Guide</a></th><td>Chapters people read in order</td><td>A Navigation page with <span class="ui">This page starts a guide</span> turned on. It lists the chapters in order</td></tr></tbody></table></div>
 
-Pages that used the older Guide and reference template work like Topic pages. Site admins set up the home page. <span class="src src-theme">Theme</span>
+Site admins set up the home page. <span class="src src-theme">Theme</span>
 
 ## Parts of a topic page {#content-page-parts}
 
@@ -78,8 +78,6 @@ When you write it:
 
 ::: details I cannot save the introduction
 It's over 300 characters. The counter below the box shows how far over. Shorten it, then save. The theme keeps your text and does not cut it for you. <span class="src src-theme">Theme</span>
-
-An older introduction that's already over 300 characters stays as it is. You can save other changes to the page. If you edit the introduction, shorten it before you save. <span class="src src-theme">Theme</span>
 :::
 
 ## Where a page sits {#page-location}
@@ -234,9 +232,9 @@ Choose a style in **Navigation cards**, under **Child-page links**. **Standard c
 2. Select **Move up** or **Move down** in the block toolbar, or drag the block
 :::
 
-Pages made before theme version 2.15.6 may not have the block. Their cards still show, after the page content. To choose where they go, add the block: <span class="src src-theme">Theme</span>
+If the Navigation cards block is missing from a Navigation page, the cards still show, after the page content. To choose where they go, add the block back: <span class="src src-theme">Theme</span>
 
-::: details Add the Navigation cards block to an older page
+::: details Add the Navigation cards block back
 1. Open **Settings**, then the **Page** tab
 2. Open **Navigation cards** and select **Restore navigation cards**. The block is added at the end of the page. Your content stays as it is. The button shows only when the block is missing
 3. Move the block where you want the cards

@@ -10,7 +10,7 @@ For how blocks and patterns differ, see [Blocks and patterns](./write-text.md#bl
 
 ## Blocks you can add {#blocks-you-can-add}
 
-The theme limits which blocks you can add to pages, so the inserter is shorter. This is a trial. Blocks already on a page keep working. <span class="src src-theme">Theme</span>
+The theme limits which blocks you can add to pages, so the inserter is shorter. This is a trial. <span class="src src-theme">Theme</span>
 
 <div class="table-wrap"><table class="change ref-table"><thead><tr><th scope="col">Kind</th><th scope="col">Blocks</th></tr></thead><tbody><tr><th scope="row">Everyday content</th><td>Paragraph, Heading, List, Quote, Image, Gallery, Cover, Audio, Video, File, Buttons, Separator, Footnotes, Search</td></tr><tr><th scope="row">Tables and panels</th><td><a href="./comparisons-and-tables.html#data-table">Data table</a> and Accordion panel. For several panels with Expand all, use the <a href="./tabs-and-accordions.html#accordions">Accordion: group</a> pattern</td></tr><tr><th scope="row">Layout</th><td>Group, Row, Stack, Grid and Columns</td></tr><tr><th scope="row">Theme blocks</th><td>Steps, Resource tabs, <a href="./tabs-and-accordions.html#audience-tabs">Audience tabs</a>, Content sections, <a href="./news-and-events.html#featured-update">Featured update</a>, <a href="./news-and-events.html#event-agenda">Event agenda</a> and Component icon</td></tr><tr><th scope="row">Embeds</th><td>Embed, YouTube, Vimeo and WordPress</td></tr><tr><th scope="row">Site admins only</th><td>Custom HTML, Shortcode, Code, Preformatted, Math and Classic</td></tr></tbody></table></div>
 
