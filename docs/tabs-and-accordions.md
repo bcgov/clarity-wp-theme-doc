@@ -33,7 +33,7 @@ Panels that open and close. A group adds Expand all and Collapse all.
 
 ### What you can change {#ac-change}
 
-<div class="table-wrap"><table class="change"><thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead><tbody><tr><th scope="row">Panels</th><td>Add, duplicate, move or remove</td><td><span class="ui">Add accordion panel</span>, or the buttons at the bottom of each panel <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Panel title</th><td>Any short text</td><td>Click the title and type</td></tr><tr><th scope="row">Panel content</th><td>Paragraphs, lists, links</td><td>Open the panel and type</td></tr><tr><th scope="row">Expand all and Collapse all</th><td>Shown in groups only</td><td>Set by the theme <span class="src src-theme">Theme</span></td></tr></tbody></table></div>
+<div class="table-wrap"><table class="change"><thead><tr><th scope="col">Part</th><th scope="col">Options</th><th scope="col">How</th></tr></thead><tbody><tr><th scope="row">Panels</th><td>Add, duplicate, move or remove</td><td><span class="ui">Add accordion panel</span>, or the buttons at the bottom of each panel <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Panel title</th><td>Any short text</td><td>Click the title and type</td></tr><tr><th scope="row">Panel content</th><td>Paragraphs, lists, links</td><td>Click inside the panel and type. Or select the title, then <span class="ui">Edit panel content</span> in the toolbar <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Open or closed</th><td>Closed when the page loads, or open</td><td><span class="ui">Open when the page loads</span> in the panel's settings <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">One open at a time</th><td>Several can be open, or only one</td><td><span class="ui">Exclusive group name (optional)</span> in the panel's settings, if you see it <span class="src src-theme">Theme</span></td></tr><tr><th scope="row">Expand all and Collapse all</th><td>Shown in groups only</td><td>Set by the theme <span class="src src-theme">Theme</span></td></tr></tbody></table></div>
 
 ### How to {#ac-how}
 
@@ -43,6 +43,22 @@ Panels that open and close. A group adds Expand all and Collapse all.
 3. Choose **Tabs and accordions**, or search for "accordion"
 4. Select **Accordion: group** or **Accordion: single panel**
 5. Type in each empty field. The grey prompt says what goes there
+:::
+
+::: details Open a panel when the page loads
+1. Click the panel's title
+2. Open **Settings**, then the **Block** tab
+3. Under **Accordion panel**, turn on **Open when the page loads**
+4. Preview the page to check. In the editor, every panel shows open so you can edit it
+:::
+
+::: details Let only one panel open at a time
+1. Click the first panel's title
+2. Open **Settings**, then the **Block** tab
+3. Under **Accordion panel**, type a short name in **Exclusive group name (optional)**, like "fees"
+4. Type the same name in every panel in the group
+
+On the published page, opening one panel closes the others. In a group, Expand all and Collapse all then do not work. The setting shows only on newer versions of WordPress. <span class="src src-theme">Theme</span>
 :::
 
 ::: details Add a panel

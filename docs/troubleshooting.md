@@ -68,7 +68,7 @@ If it still fails, contact your site admin.
 
 ### I need an earlier version {#earlier-version}
 
-See [I need an earlier version of the page](./keep-patterns-working.md#pattern-fixes). Restoring brings back the title, content and Short introduction. It does not bring back other page settings, like the parent page, Related pages or Written for terms. Check those afterwards. <span class="src src-theme">Theme</span>
+See [I need an earlier version of the page](./keep-patterns-working.md#pattern-fixes). Restoring brings back the title, content and Short introduction. Other page settings, like the parent page, Related pages or Written for terms, may not match the version you restored. Check them afterwards. <span class="src src-theme">Theme</span>
 
 ## Get help {#get-help}
 

@@ -49,9 +49,9 @@ If that does not work, insert a fresh copy of the pattern, move your content int
 
 ::: details I need an earlier version of the page
 1. Open **Settings**, then the **Page** tab
-2. Select **Revisions**
-3. Choose the version you want, then select **Restore**
-4. Check the page settings. Restoring does not bring back settings like the parent page or Related pages
+2. Select **Revisions**. The screen you see depends on your WordPress version
+3. Move through the saved versions with the slider, find the one you want, then select **Restore** or **Restore This Revision**
+4. Check the page settings afterwards, like the parent page, Related pages and Written for terms. Restoring is meant for the title and content
 :::
 
 ::: details Pattern layout or the add button is missing
