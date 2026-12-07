@@ -1,0 +1,143 @@
+{
+ "groups": [
+  {
+   "name": "Status",
+   "note": "Notices use these. Keep them for status messages.",
+   "icons": [
+    "info",
+    "check",
+    "warning",
+    "error"
+   ]
+  },
+  {
+   "name": "Information and documents",
+   "icons": [
+    "document",
+    "clipboard",
+    "folder",
+    "book",
+    "search",
+    "lightbulb"
+   ]
+  },
+  {
+   "name": "Contact and help",
+   "icons": [
+    "contact",
+    "phone",
+    "chat",
+    "help",
+    "location"
+   ]
+  },
+  {
+   "name": "Dates and time",
+   "icons": [
+    "calendar",
+    "clock",
+    "refresh"
+   ]
+  },
+  {
+   "name": "Work and people",
+   "icons": [
+    "people",
+    "person",
+    "briefcase",
+    "building",
+    "award",
+    "graduation",
+    "laptop",
+    "chart"
+   ]
+  },
+  {
+   "name": "Money",
+   "icons": [
+    "wallet",
+    "bank"
+   ]
+  },
+  {
+   "name": "Safety, privacy and access",
+   "icons": [
+    "shield",
+    "lock",
+    "key",
+    "accessibility"
+   ]
+  },
+  {
+   "name": "Links and files",
+   "icons": [
+    "link",
+    "external-link",
+    "download",
+    "upload",
+    "arrow-right",
+    "globe"
+   ]
+  },
+  {
+   "name": "Travel and places"
+  },
+  {
+   "name": "General",
+   "icons": [
+    "home",
+    "heart",
+    "leaf",
+    "settings",
+    "tools",
+    "star"
+   ]
+  }
+ ],
+ "keywords": {
+  "info": "status, information notice, about, details, note",
+  "check": "status, success notice, complete, done, approved, eligible, confirmed",
+  "warning": "status, warning notice, caution, risk, hazard, alert",
+  "error": "status, error notice, problem, denied, cancelled, outage",
+  "document": "form, application, letter, PDF, report, file, paperwork, policy",
+  "clipboard": "checklist, requirements, eligibility, tasks, survey, assessment, inspection",
+  "folder": "resources, files, collection, records, archive, library",
+  "book": "learning, training, course, lesson, manual, guide, handbook, policy, reading",
+  "search": "find, look up, browse, explore, investigate",
+  "lightbulb": "ideas, tips, innovation, suggestions, how it works",
+  "contact": "email, mail, mailing address, letter, inbox, newsletter, subscribe",
+  "phone": "call, contact centre, hotline, telephone, mobile",
+  "chat": "feedback, questions, comments, survey, engagement, consultation, discussion",
+  "help": "support, questions, FAQ, assistance, service desk",
+  "location": "office, address, map, in person, directions, region, service centre",
+  "calendar": "dates, deadlines, events, schedule, appointment, booking, holidays",
+  "clock": "time, hours, wait times, processing time, office hours, duration",
+  "refresh": "updates, renewals, changes, renew, reapply, recent changes",
+  "people": "team, groups, community, staff, families, public, partners",
+  "person": "profile, account, individual, employee, citizen, my information",
+  "briefcase": "jobs, careers, employment, work, hiring, business",
+  "building": "workplace, office, ministry, government, facility, business, organization",
+  "award": "recognition, achievement, awards, certification, excellence",
+  "graduation": "training, education, courses, school, students, post-secondary, apprenticeship",
+  "laptop": "online, telework, remote work, IT, tech, digital, computer, online service",
+  "chart": "performance, reports, data, statistics, results, budget, trends",
+  "wallet": "pay, payments, fees, money, costs, benefits, payroll, financial help",
+  "bank": "pension, banking, savings, government, building, legislature, laws, finance, institution",
+  "shield": "safety, security, protection, emergency, insurance, coverage",
+  "lock": "privacy, secure, confidential, personal information, password",
+  "key": "access, sign in, login, permissions, BCeID, credentials",
+  "accessibility": "accessible formats, accommodations, disability, inclusion, barriers",
+  "link": "related links, resources, connect",
+  "external-link": "other websites, external site, partner site",
+  "download": "files to save, forms, templates, PDF, download",
+  "upload": "submit documents, send files, attach",
+  "arrow-right": "next, go to, start, continue, get started",
+  "globe": "website, international, world, travel, languages, immigration",
+  "home": "home page, housing, rent, residence, family home",
+  "heart": "health, well-being, benefits, care, mental health, wellness, volunteering",
+  "leaf": "environment, sustainability, nature, climate, parks, agriculture",
+  "settings": "options, preferences, account settings, configure",
+  "tools": "tools, maintenance, repairs, resources, toolkit, trades",
+  "star": "featured, popular, favourite, highlights, top tasks"
+ }
+}

@@ -1,0 +1,275 @@
+[
+ [
+  "Accordion: group",
+  "accordion-group",
+  "bc-accordion-group",
+  "",
+  "Add accordion panel"
+ ],
+ [
+  "Accordion: single panel",
+  "accordion-item",
+  "bc-accordion-item",
+  "",
+  ""
+ ],
+ [
+  "Audience tabs",
+  "audience-tabs",
+  "",
+  "bcgov-clarity/audience-tabs",
+  "Add tab"
+ ],
+ [
+  "Callout: text only",
+  "callout-paragraph",
+  "bc-component-callout",
+  "",
+  ""
+ ],
+ [
+  "Callout: main point",
+  "callout-box",
+  "bc-component-callout",
+  "",
+  ""
+ ],
+ [
+  "Cards: icon links",
+  "quick-action-tiles",
+  "bc-quick-tiles",
+  "",
+  "Add card"
+ ],
+ [
+  "Cards: icons and sublinks",
+  "navigation-icons",
+  "bc-navigation-icons-grid",
+  "",
+  "Add card"
+ ],
+ [
+  "Cards: image links",
+  "image-card-grid",
+  "bc-image-card-grid",
+  "",
+  "Add card"
+ ],
+ [
+  "Cards: images and sublinks",
+  "navigation-image",
+  "bc-navigation-image-grid",
+  "",
+  "Add card"
+ ],
+ [
+  "Cards: text links",
+  "related-topics",
+  "bc-component-related",
+  "",
+  "Add card"
+ ],
+ [
+  "Checklist: before you start",
+  "before-you-start",
+  "bc-before-start",
+  "",
+  ""
+ ],
+ [
+  "Checklist: with icon",
+  "icon-and-checklist",
+  "bc-feature-list",
+  "",
+  "Add checklist"
+ ],
+ [
+  "Comparison cards",
+  "comparison-cards",
+  "bc-comparison-cards",
+  "",
+  "Add card"
+ ],
+ [
+  "Contact and support",
+  "contact-and-support",
+  "bc-component-support",
+  "",
+  ""
+ ],
+ [
+  "Contact: structured details",
+  "contact-details",
+  "bc-component-support",
+  "",
+  "Add contact method"
+ ],
+ [
+  "Data table",
+  "reference-table",
+  "bc-reference-table",
+  "",
+  ""
+ ],
+ [
+  "Event agenda",
+  "event-agenda",
+  "",
+  "bcgov-clarity/agenda",
+  "Add date group, Add session"
+ ],
+ [
+  "Featured update",
+  "featured-update",
+  "",
+  "bcgov-clarity/featured-update",
+  ""
+ ],
+ [
+  "Heading and paragraph",
+  "heading-and-paragraph",
+  "bc-heading-paragraph",
+  "",
+  ""
+ ],
+ [
+  "Icon and text",
+  "icon-and-text",
+  "bc-icon-text",
+  "",
+  ""
+ ],
+ [
+  "Icon summaries",
+  "icon-information-list",
+  "bc-icon-list",
+  "",
+  "Add summary"
+ ],
+ [
+  "Introduction: image and text",
+  "image-and-text-introduction",
+  "bc-media-feature",
+  "",
+  ""
+ ],
+ [
+  "Introduction: split text",
+  "split-introduction",
+  "bc-split-introduction",
+  "",
+  ""
+ ],
+ [
+  "Links: compact list",
+  "quick-access-links",
+  "bc-quick-links-list",
+  "",
+  "Add link"
+ ],
+ [
+  "Links: icon rows",
+  "icon-link-rows",
+  "bc-link-rows",
+  "",
+  "Add link"
+ ],
+ [
+  "Links: task list with introduction",
+  "task-links-panel",
+  "bc-task-panel",
+  "",
+  ""
+ ],
+ [
+  "Lists: columns",
+  "three-column-lists",
+  "bc-three-column-grid",
+  "",
+  "Add column"
+ ],
+ [
+  "Notice: error",
+  "error-notice",
+  "bc-notice",
+  "",
+  ""
+ ],
+ [
+  "Notice: information",
+  "information-notice",
+  "bc-notice",
+  "",
+  ""
+ ],
+ [
+  "Notice: success",
+  "success-notice",
+  "bc-notice",
+  "",
+  ""
+ ],
+ [
+  "Notice: warning",
+  "warning-notice",
+  "bc-notice",
+  "",
+  ""
+ ],
+ [
+  "Outlined text card",
+  "outlined-text-card",
+  "bc-component-card",
+  "",
+  ""
+ ],
+ [
+  "Panels: icon links",
+  "navigation-panels",
+  "bc-navigation-panels-grid",
+  "",
+  "Add panel"
+ ],
+ [
+  "Steps: cards",
+  "numbered-step-cards",
+  "",
+  "bcgov-clarity/steps",
+  "Add step"
+ ],
+ [
+  "Steps: connected",
+  "numbered-steps",
+  "",
+  "bcgov-clarity/steps",
+  "Add step"
+ ],
+ [
+  "Steps: horizontal",
+  "icon-roadmap",
+  "",
+  "bcgov-clarity/steps",
+  "Add step"
+ ],
+ [
+  "Steps: simple",
+  "simple-steps",
+  "",
+  "bcgov-clarity/steps",
+  "Add step"
+ ],
+ [
+  "Tabs: resource cards",
+  "tabbed-resource-cards",
+  "bc-image-card-grid",
+  "bcgov-clarity/resource-tabs",
+  "Add tab, Add card"
+ ],
+ [
+  "Text columns",
+  "text-columns",
+  "bc-three-column-grid",
+  "",
+  "Add column"
+ ]
+]
