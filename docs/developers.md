@@ -65,7 +65,7 @@ These are shared template parts. Changing them changes every page. They need acc
 <div class="table-wrap"><table class="change ref-table"><thead><tr><th scope="col">Part</th><th scope="col">What to change</th><th scope="col">Where</th></tr></thead><tbody><tr><th scope="row">Site menu</th><td>The top-level topics, their labels and an optional support link. Select the <span class="ui">Mega menu</span> block, then use <span class="ui">Menu settings</span> and <span class="ui">Add a section</span></td><td><span class="ui">Appearance</span>, <span class="ui">Editor</span>, <span class="ui">Patterns</span>, <span class="ui">Template parts</span>, <span class="ui">Header</span></td></tr><tr><th scope="row">Site notice</th><td>A message at the top of every page. For the steps, see <a href="./notices-and-callouts.html#notice">Notices</a></td><td><span class="ui">Template parts</span>, <span class="ui">Site notice</span></td></tr><tr><th scope="row">Footer</th><td>Footer links and text</td><td><span class="ui">Template parts</span>, <span class="ui">Footer</span></td></tr><tr><th scope="row">Home page</th><td>The banner and home content. See <a href="#dev-full-width">Full-width banners</a></td><td>The home page, and the Home template</td></tr></tbody></table></div>
 
 - Pages appear in the site menu from their parent pages. Editors control each page with Visibility in the site menu <span class="src src-theme">Theme</span>
-- A custom template that leaves out the shared header also leaves out the site menu and site [notice](./notices-and-callouts.md#notice) <span class="src src-theme">Theme</span>
+- A custom template that leaves out the shared header also leaves out the site menu and site notice <span class="src src-theme">Theme</span>
 - The header slides out of view when people scroll down, and comes back when they scroll up. The code is in `assets/js/site-header.js` and `assets/css/site-header.css` <span class="src src-theme">Theme</span>
 
 ## Icons, fonts and design tokens {#dev-icons}
@@ -83,7 +83,7 @@ Check this list for every theme change. If any item applies, update and rebuild 
 - A pattern was added, removed, renamed, hidden or moved to another category, including Common patterns
 - A pattern's starting content changed, like its prompts, headings or number of items
 - An editing indicator was added or changed, or its message changed
-- A pattern's look changed in a way people would [notice](./notices-and-callouts.md#notice)
+- A pattern's look changed in a way people would notice
 - A page setting, page type or page layout changed
 - A rule changed, like when a card is clickable as a whole
 - A block was added to or removed from the blocks editors can add
@@ -120,9 +120,18 @@ These come from the B.C. Web Style Guide and the B.C. Design System. Editors rel
 
 ## Build, install and update the theme {#dev-install}
 
-<div class="table-wrap"><table class="change ref-table"><thead><tr><th scope="col">Task</th><th scope="col">How</th></tr></thead><tbody><tr><th scope="row">Build an installation ZIP</th><td>Run <code>npm run build:theme</code> from a checkout with locked dependencies installed. The ZIP and a file that lists its contents and its SHA-256 checksum go in <code>dist/</code></td></tr><tr><th scope="row">Keep the theme folder name</th><td>An existing site's theme folder must keep its name during an update. The default is <code>bcgov-clarity</code>. If the site uses another name, build with <code>npm run build:theme -- --slug=that-name</code></td></tr><tr><th scope="row">Before updating a live site</th><td>Back up the database and the installed theme files together. Install the new ZIP on a staging site with the same plugins, customizations and real content first</td></tr><tr><th scope="row">Site Editor changes</th><td>Templates and template parts customized in the Site Editor are stored in the database. They can override the updated theme files. Compare them with the new defaults before resetting anything</td></tr><tr><th scope="row">Site-specific changes</th><td>Use a child theme for styles and templates, or a small site plugin for integrations. Keep the theme's <code>bcgov-clarity/</code> names so saved content still works</td></tr></tbody></table></div>
+<div class="table-wrap"><table class="change ref-table"><thead><tr><th scope="col">Task</th><th scope="col">How</th></tr></thead><tbody><tr><th scope="row">Build an installation ZIP</th><td>Run <code>npm run build:theme</code> from a checkout with locked dependencies installed. The ZIP and a file that lists its contents and its SHA-256 checksum go in <code>dist/</code></td></tr><tr><th scope="row">Keep the theme folder name</th><td>An existing site's theme folder must keep its name during an update. The default is <code>bcgov-clarity</code>. If the site uses another name, build with <code>npm run build:theme -- --slug=that-name</code></td></tr><tr><th scope="row">Before updating a live site</th><td>Back up the database and the installed theme files together. Install the new ZIP on a staging site with the same plugins, customizations and real content first</td></tr><tr><th scope="row">Site Editor changes</th><td>Templates and template parts customized in the Site Editor are stored in the database. They can override the updated theme files. Compare them with the new defaults before resetting anything</td></tr><tr><th scope="row">Site-specific changes</th><td>Use a child theme for styles and templates, or a small site plugin for integrations. Keep the theme's <code>bcgov-clarity/</code> names so saved content still works. See <a href="#dev-extend">Extending the theme</a></td></tr></tbody></table></div>
 
 <div class="table-wrap"><table class="change ref-table"><thead><tr><th scope="col">Command</th><th scope="col">What it runs</th></tr></thead><tbody><tr><th scope="row"><code>npm test</code></th><td>PHP and editor checks</td></tr><tr><th scope="row"><code>npm run test:browser</code></th><td>Real browser checks, including automated accessibility scans, the returning header, Navigation cards styles and editing indicators. Run npm run test:browser:install once first</td></tr><tr><th scope="row"><code>npm run test:package</code></th><td>Installs the built ZIP, upgrades from an earlier release and checks that content and settings are kept</td></tr><tr><th scope="row"><code>npm run audit:dependencies</code></th><td>Checks development packages for known security problems</td></tr></tbody></table></div>
+
+## Extending the theme {#dev-extend}
+
+A child theme or site plugin can rely on these five filters. Treat every other PHP function, filter and JavaScript global as internal. Internal code can change in any release, and the theme does not promise a deprecation period yet. <span class="src src-theme">Theme</span>
+
+<div class="table-wrap"><table class="change ref-table"><thead><tr><th scope="col">Filter</th><th scope="col">What it receives</th><th scope="col">Use it to</th></tr></thead><tbody><tr><th scope="row"><code>bcgov_clarity_page_editor_types</code></th><td>A list of post type names. It starts with <code>page</code></td><td>Turn on the page controls for other post types. Each post type needs matching REST metadata and user permissions</td></tr><tr><th scope="row"><code>bcgov_clarity_page_meta</code></th><td>The saved value, the post ID and the meta key</td><td>Supply a page setting value the theme shows. It does not register or save the value</td></tr><tr><th scope="row"><code>bcgov_clarity_page_terms</code></th><td>The terms, an error or false, plus the page and the taxonomy</td><td>Change the Written for and Applies to terms shown in page information and related pages</td></tr><tr><th scope="row"><code>bcgov_clarity_page_image</code></th><td>The image HTML, the page and the image attributes</td><td>Change the page image. Return escaped HTML</td></tr><tr><th scope="row"><code>bcgov_clarity_footer_feedback</code></th><td>The feedback form HTML</td><td>Add the site's own page feedback form. Return escaped HTML</td></tr></tbody></table></div>
+
+- Hook names follow the `bcgov_clarity_` pattern, but other hooks in the code are not on this list. Do not build on them <span class="src src-theme">Theme</span>
+- Before each theme update, check whether the release notes change any of these five filters. Then test the child themes and plugins that use them on staging <span class="src src-rec">Recommendation</span>
 
 ## Testing on the development site {#dev-testing}
 
@@ -134,9 +143,9 @@ The automated accessibility scans cover sample pages and the theme's own editor 
 
 The guide has its own repository, `bcgov/clarity-wp-theme-doc`. The source is in its `docs` folder. When a change reaches the main branch, GitHub builds the site with VitePress and publishes it. <span class="src src-rec">Recommendation</span>
 
-<div class="table-wrap"><table class="change ref-table"><thead><tr><th scope="col">File</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row"><code>docs/*.md</code></th><td>The pages. Edit these to change the guide's text</td></tr><tr><th scope="row"><code>docs/public/samples/</code></th><td>The samples. Scripts make them from the theme's own pattern files</td></tr><tr><th scope="row"><code>docs/.vitepress/config.mts</code></th><td>The menu, search and site address</td></tr><tr><th scope="row"><code>docs/.vitepress/theme/</code></th><td>Styles, the sources button and the sample frames</td></tr><tr><th scope="row"><code>.github/workflows/deploy.yml</code></th><td>Builds and publishes the site</td></tr></tbody></table></div>
+<div class="table-wrap"><table class="change ref-table"><thead><tr><th scope="col">File</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row"><code>docs/*.md</code></th><td>The pages. Scripts write them, and you can also edit them on GitHub</td></tr><tr><th scope="row"><code>docs/public/samples/</code></th><td>The samples. Scripts make them from the theme's own pattern files</td></tr><tr><th scope="row"><code>docs/.vitepress/config.mts</code></th><td>The menu, search and site address</td></tr><tr><th scope="row"><code>docs/.vitepress/theme/</code></th><td>Styles, the sources button and the sample frames</td></tr><tr><th scope="row"><code>.github/workflows/deploy.yml</code></th><td>Builds and publishes the site</td></tr><tr><th scope="row"><code>build/</code></th><td>The scripts that make the samples, the pages and the Copilot version. Its <code>README.md</code> has the full steps</td></tr></tbody></table></div>
 
-The build scripts are not in a repository yet. Put them in one before handing the guide over. `render_patterns.php`, `make_pages.py` and `build.py` make the samples. `vitepress.py` writes the Markdown pages from the same source, and `copilot.py` writes the single-file version for Copilot. <span class="src src-rec">Recommendation</span>
+The build scripts are in the repository's `build` folder. `render_patterns.php`, `make_pages.py` and `build.py` make the samples. `vitepress.py` writes the Markdown pages from the same source, and `copilot.py` writes the single-file version for Copilot. They need Python 3 with Beautiful Soup, PHP 8 and Git. <span class="src src-rec">Recommendation</span>
 
 A rebuild rewrites every page. If someone changes a page on GitHub, copy the change into the script source too, or the next rebuild undoes it. <span class="src src-rec">Recommendation</span>
 
@@ -147,10 +156,10 @@ A rebuild rewrites every page. If someone changes a page on GitHub, copy the cha
 :::
 
 ::: details Update the guide after a theme release
-1. Get the latest theme
-2. Check the [guide impact checklist](#dev-guide-impact) and update the script source for anything that changed
-3. Run `python3 make_pages.py THEME`, then `python3 assemble.py`, `python3 transform.py` and `python3 build.py THEME guide.final.html site`
-4. Run `python3 vitepress.py site OUTPUT` to write the pages
-5. Compare the new `docs` folder with the one on GitHub. Bring across any changes made on GitHub first
-6. Upload the changed pages, plus the changed files in `docs/public/samples/` and `docs/public/theme/`
+1. Get the latest theme, and the latest copy of this repository
+2. Check the [guide impact checklist](#dev-guide-impact). Update the script source in `build/` for anything that changed
+3. Bring any page edits made on GitHub into the script source too
+4. In `build/`, run `./update_guide.sh PATH_TO_THEME`. It makes the samples, checks the guide and writes the pages to `build/out/`
+5. Compare `build/out/docs` with `docs`. Copy across the changed pages, samples and theme files
+6. Commit the changes and open a pull request. The site updates when it's merged
 :::
