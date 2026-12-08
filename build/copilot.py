@@ -164,7 +164,7 @@ out = [
     "[Theme] is how the theme works, [Web Style Guide] is the B.C. Web Style Guide, [Design System] is the B.C. Design System, "
     "and [Recommendation] is advice from the guide's authors.",
     "",
-    "Written for theme version 2.15.24.",
+    "Written for theme version 2.15.25.",
 ]
 for vid in ORDER:
     v = views.get(vid)

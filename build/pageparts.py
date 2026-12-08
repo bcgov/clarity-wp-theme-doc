@@ -77,6 +77,8 @@ pageparts = banner("page parts") + f'''<h2 class="section" id="page-parts">Page 
     (ui("Navigation page"), "Helping people find pages in a section", f"A blue title area and a link for each child page, in the {a('child-page-cards', 'style you choose')}"),
     (f'{a("guides", "Guide")}', "Chapters people read in order", f"A Navigation page with {ui('This page starts a guide')} turned on. It lists the chapters in order"),
 ])}
+<p>On a Navigation page, text uses the full width of the page body, in line with the cards. That includes headings, paragraphs and lists, and the text in patterns like callouts, notices and steps. Topic pages and the first page of a guide keep a narrower column, which is easier to read.{T("theme")}</p>
+<p>The editor shows the same difference. When you change {ui("Page purpose")}, the text width in the editor changes to match.{T("theme")} Keep text on Navigation pages short.{T("rec")}</p>
 <p>Site admins set up the home page.{T("theme")}</p>
 
 <h3 class="ref" id="content-page-parts">Parts of a topic page</h3>

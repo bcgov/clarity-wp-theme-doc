@@ -163,7 +163,7 @@ Start with these. They're in the **Common patterns** category, just below **All*
 
 - [Maintaining the theme](./developers.md)
 
-  What developers need to know to look after Clarity, beyond what the code shows. Written for theme version 2.15.24.
+  What developers need to know to look after Clarity, beyond what the code shows. Written for theme version 2.15.25.
 
 </div>
 

@@ -56,7 +56,7 @@ def banner(title):
 
 
 developers = banner("for developers") + f'''<h2 class="section" id="developers">Maintaining the theme</h2>
-<p class="lead">What developers need to know to look after Clarity, beyond what the code shows. Written for theme version 2.15.24.</p>
+<p class="lead">What developers need to know to look after Clarity, beyond what the code shows. Written for theme version 2.15.25.</p>
 
 <h3 class="ref" id="dev-start">Start here</h3>
 <p>Clarity is a WordPress block theme. There is no compile step. The PHP, CSS and JavaScript in the repository are what WordPress loads. {code('npm run build:theme')} only packages them into a ZIP.{T("theme")}</p>
@@ -65,7 +65,7 @@ developers = banner("for developers") + f'''<h2 class="section" id="developers">
     ("Templates", "Page layouts: Topic page, Navigation page, home page, search and others", f"{code('templates/')}, {code('parts/')}"),
     ("Template blocks", "Parts the theme fills in on the server: page title, breadcrumbs, On this page, Navigation cards, related pages", f"{code('inc/page-*.php')}, {code('inc/reading-navigation.php')}"),
     ("Content blocks", "Steps, Audience tabs, resource tabs, Content sections, Featured update, Event agenda and Component icon", f"{code('inc/components.php')}, {code('inc/content-sections.php')}, {code('assets/js/component-blocks.js')}"),
-    ("Patterns", "67 pattern files. 46 show in the inserter. 21 are hidden from the inserter", code("patterns/")),
+    ("Patterns", "47 pattern files. 46 show in the inserter. The Navigation page starter is hidden. Page settings adds it", code("patterns/")),
     ("Editor tools", "Pattern layout, Item actions, add buttons and the buttons beside them, inserter previews, Component settings, the Links panel, page settings, Create a page and block access", f"{code('assets/js/')}, {code('inc/editor-settings.php')}, {code('inc/block-access.php')}"),
     ("Editing indicators", "The red exclamation marks for skipped heading levels and links to #", f"{code('assets/js/inline-checks.js')}, {code('inc/inline-checks.php')}, {code('assets/css/inline-checks.css')}"),
 ])}
@@ -119,7 +119,7 @@ developers = banner("for developers") + f'''<h2 class="section" id="developers">
     f"For an image presentation, choose an image in {ui('Page image (optional)')}",
     f"Edit the title and {ui('Short introduction')}, then save",
 ])}
-<p>Topic and Navigation pages use fixed title styles, so editors cannot add a banner there. The four Banner patterns are hidden from the inserter.{T("theme")}</p>
+<p>Topic and Navigation pages use fixed title styles, so editors cannot add a banner there.{T("theme")}</p>
 <p>To offer a banner on other pages, these are the options. They have not been tested:</p>
 {ul([
     f"In the Site Editor, make a template without a fixed title. Its {ui('Page title and introduction')} block then offers {ui('Presentation')} and a title image. The banner fits the page width, not the screen" + T("theme"),
@@ -199,9 +199,9 @@ developers = banner("for developers") + f'''<h2 class="section" id="developers">
     ("A second link turns off the whole-card link", "So every link in a card stays clickable for mouse users"),
     ("Editors can add only some blocks", "Fewer choices, and fewer blocks that break the design. It's a trial"),
     ("Topic pages have a fixed reading width", "Long lines are hard to read. Comparisons can still use more width"),
+    ("Navigation pages use the full body width for text", "So text lines up with the cards and other parts of the page. The editor matches it when the page type changes"),
     ("Topic and Navigation pages have fixed title styles", "Pages of the same type look and work the same"),
     ("Common patterns in the inserter", "A short starting set for most editors. Each pattern stays in its own category too"),
-    ("Hidden pattern files are kept", "Deleting a pattern file breaks any page that uses it"),
     ("Patterns stay fully editable in WordPress 7", f"WordPress 7 limits inserted patterns to content edits by default. The theme turns that off in {code('inc/pattern-library.php')}, so editors can move, add and remove parts as this guide describes. Locks set in a pattern still apply"),
     ("Patterns insert empty fields with prompts", "Example text never reaches the public page. Editors fill each field with their own content"),
     ("Editing indicators do not block publishing", "They are suggestions. Editors can still save and publish"),
@@ -242,7 +242,7 @@ developers = banner("for developers") + f'''<h2 class="section" id="developers">
 {table(["Page", "Check"], [
     ("Topic page", "Title, page information, Section pages, On this page, Previous and next, related pages"),
     ("Guide chapter", "Guide contents, chapter number, Previous and next"),
-    ("Navigation page", "Blue title band, each Child-page links style, Navigation cards above and below content, Section pages when turned on"),
+    ("Navigation page", "Blue title band, each Child-page links style, Navigation cards above and below content, text using the full width, Section pages when turned on"),
     ("Home page", "Banner and home content"),
     ("Each pattern", "Desktop and phone widths, keyboard only, and a screen reader"),
 ])}

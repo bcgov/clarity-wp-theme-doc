@@ -8,6 +8,10 @@ Choose the type in **Page setup**, under **Page purpose**. The type sets the pag
 
 <div class="table-wrap"><table class="change ref-table"><thead><tr><th scope="col">Type</th><th scope="col">Use it for</th><th scope="col">What it shows</th></tr></thead><tbody><tr><th scope="row"><span class="ui">Topic page</span></th><td>Explaining a topic or helping someone do a task</td><td>A title with a gold line, and an optional contents list and section menu</td></tr><tr><th scope="row"><span class="ui">Navigation page</span></th><td>Helping people find pages in a section</td><td>A blue title area and a link for each child page, in the <a href="#child-page-cards">style you choose</a></td></tr><tr><th scope="row"><a href="#guides">Guide</a></th><td>Chapters people read in order</td><td>A Navigation page with <span class="ui">This page starts a guide</span> turned on. It lists the chapters in order</td></tr></tbody></table></div>
 
+On a Navigation page, text uses the full width of the page body, in line with the cards. That includes headings, paragraphs and lists, and the text in patterns like callouts, notices and steps. Topic pages and the first page of a guide keep a narrower column, which is easier to read. <span class="src src-theme">Theme</span>
+
+The editor shows the same difference. When you change **Page purpose**, the text width in the editor changes to match. <span class="src src-theme">Theme</span> Keep text on Navigation pages short. <span class="src src-rec">Recommendation</span>
+
 Site admins set up the home page. <span class="src src-theme">Theme</span>
 
 ## Parts of a topic page {#content-page-parts}

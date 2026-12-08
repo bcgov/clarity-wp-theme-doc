@@ -636,7 +636,7 @@ news += entry(
         ("Link", "Any page", f"{ui('Featured update')} in the block settings, then {ui('Link destination')}" + T("theme")),
         ("Visual", "Icon, photo, solid colour or text only", f"{ui('Featured update')} in the block settings, then {ui('Visual')}" + T("theme")),
         ("Icon", 'Any <a href="#icons">theme icon</a>', f"{ui('Featured update')} in the block settings, under {ui('Visual')}" + T("theme")),
-        ("Backup visual", "Icon or solid colour", f"{ui('When the photo is unavailable')}" + T("theme")),
+        ("Backup visual", "Icon or solid colour. Icon to start", f"{ui('When the photo is unavailable')}" + T("theme")),
         ("Date", "Show or hide", f"{ui('Show date')}, then type the date in the card" + T("theme")),
         ("Title heading", "H2 to H6", f"{ui('Featured update')} in the block settings, then {ui('Heading level')}" + T("theme")),
         ("Title and description", "Any text", "Type in the card"),

@@ -68,7 +68,7 @@ ABOUT = f'''<!-- {'=' * 67} -->
     f"Button and setting names are in bold, like {ui('Component settings')}. Labels can vary a little between WordPress versions",
     f"Each rule comes from the theme, the B.C. Web Style Guide, the B.C. Design System or the guide's own advice. See {a('sources', 'Sources')}",
     "To find anything, use Search the guide at the top of the menu",
-    "The guide is written for Clarity version 2.15.24",
+    "The guide is written for Clarity version 2.15.25",
 ])}
 
 <h3 class="ref" id="about-help">Get help</h3>
